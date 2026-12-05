@@ -1,12 +1,10 @@
 {
   "LIB-002": {
     "status": "Not included — Panama, Guyana and French Guiana raw files removed at user request; no completed raw extracts remain",
-    "details": "Only an incomplete Central America download remains on the build host; not usable or included in the image.",
-    "report": "content/metadata/map-gap-sources.json"
+    "details": "Only an incomplete Central America download remains on the build host; not usable or included in the image."
   },
   "LIB-003": {
     "status": "Acquired — 91 Americas regional maps selected; 40 new maps passed ZIP CRC checks; Hawaii excluded; reader test pending",
-    "report": "content/metadata/americas-map-acquisition.json",
     "coverage_gaps": [
       "Panama",
       "Guyana",
@@ -17,12 +15,10 @@
   "LIB-004": {
     "status": "Acquired: 423 regional contour sheets; NOAA ETOPO 2022, 15 arcsec; not street-level topo",
     "offline_index": "content/library/maps/topographic/LIB-004-atlas/index.html",
-    "offline_index_label": "Open North American topographical atlas",
-    "report": "content/metadata/topographic-atlas.json"
+    "offline_index_label": "Open North American topographical atlas"
   },
   "LIB-005": {
-    "status": "Acquired — 50 official public highway-map PDFs covering 49 U.S. states and Puerto Rico; map vintages vary; broader PDF backups pending",
-    "report": "content/metadata/remaining-public.json"
+    "status": "Acquired — 50 official public highway-map PDFs covering 49 U.S. states and Puerto Rico; map vintages vary; broader PDF backups pending"
   },
   "LIB-007": {
     "status": "Acquired — 1 file; inspection pending",
@@ -222,14 +218,13 @@
   },
   "LIB-040": {
     "status": "Acquired — user-provided local edition; reader review pending",
-    "notes": "Existing 368-page color PDF retained and selected. Larger DjVu conversion removed at user request after all 368 pages matched the smaller PDF; no unique page content found. Original DjVu and OCR retained on build host. See lib-040-pdf-comparison.json.",
+    "notes": "Existing 368-page color PDF retained and selected. Larger DjVu conversion removed at user request after all 368 pages matched the smaller PDF; no unique page content found. Original DjVu and OCR retained on build host.",
     "files": [
       "content/source/books/LIB-040/the-foragers-harvest.pdf"
     ]
   },
   "LIB-041": {
-    "status": "Acquired — UC ANR plant-safety PDF replacement; original NCPC download unavailable",
-    "report": "content/metadata/remaining-public.json"
+    "status": "Acquired — UC ANR plant-safety PDF replacement; original NCPC download unavailable"
   },
   "LIB-042": {
     "status": "Acquired — 1 file; inspection pending",
@@ -262,8 +257,7 @@
     "expected_downloads": 15
   },
   "LIB-047": {
-    "status": "Acquired — UAF drying manual PDF replacement; original MSU download blocked by publisher challenge",
-    "report": "content/metadata/remaining-public.json"
+    "status": "Acquired — UAF drying manual PDF replacement; original MSU download blocked by publisher challenge"
   },
   "LIB-048": {
     "status": "Acquired — 1 complete reference pages and 1 publisher images; local links checked; device review pending",
@@ -343,7 +337,6 @@
   "LIB-061": {
     "status": "Acquired — retained bounded equipment collection; further acquisition closed by user",
     "offline_index": "content/library/manuals/LIB-061/index.html",
-    "report": "content/metadata/equipment-manuals.json",
     "remaining": [],
     "acquisition_closed_by_user": true,
     "notes": "All collected material retained; original model, accessory-only and provenance limitations still apply."
@@ -416,8 +409,7 @@
   "LIB-001": {
     "status": "Acquired — 1,176 focused articles; 49.47 MB indexed ZIM verified; full original retained and excluded; Pi reader test pending",
     "progress_file": "content/metadata/wikipedia-progress.json",
-    "selection_file": "content/metadata/wikipedia-selection.json",
-    "focused_summary": "content/metadata/wikipedia-focused-summary.json"
+    "selection_file": "content/metadata/wikipedia-selection.json"
   },
   "LIB-072": {
     "status": "Acquired — UTF-8 text and EPUB checked; device reader test pending",

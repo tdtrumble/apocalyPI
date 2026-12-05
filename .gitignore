@@ -33,6 +33,7 @@ __pycache__/
 /catalog/roms.md
 /content/metadata/rom-inventory.json
 /content/metadata/image-content-plan.json
+/content/metadata/pdf-reader-pages.json
 /content/metadata/local-*.json
 /content/metadata/*progress*.json
 /content/metadata/*stage*.json
