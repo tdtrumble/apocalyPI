@@ -41,7 +41,6 @@
     ],
     "additional_kiwix_acquisition": "authorized; see acquisition-status.json for results",
     "map_coverage": "91 viewer-ready Americas street maps; 423 North American NOAA ETOPO 15-arcsecond contour sheets plus 47 regional overviews, including Greenland, Central America, Caribbean, Bermuda and Aleutians; 50 U.S./Puerto Rico highway PDFs. Terrain resolution is regional (~460m), not local street/trail topo.",
-    "wikipedia_selection_review": "catalog/wikipedia-topics-review.md",
     "wikipedia_pruning": "Non-destructive extraction authorized 2026-11-25; acquired full source retained",
     "include_focused_wikipedia": true,
     "include_focused_wikipedia_html": false,

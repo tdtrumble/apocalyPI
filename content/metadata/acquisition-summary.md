@@ -7,7 +7,7 @@ Updated November 25, 2026. See the working catalog for item-level status.
 - Acquired files: 2038 (1357 selected; remaining files are excluded from the current profile or supplemental downloads).
 - Completed-file storage: 88.09 GB, excluding incomplete downloads.
 
-PDF parser and hash audit: [file-audit.json](file-audit.json). Current coverage and remaining work: [remaining acquisition report](../../catalog/remaining-acquisition-report.md).
+PDF parser and hash audit: [file-audit.json](file-audit.json).
 
 ## Manual work remaining
 

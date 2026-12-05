@@ -1,7 +1,6 @@
 {
   "source": "content/source/wikipedia/LIB-001/wikipedia_en_all_nopic_2026-06.zim",
   "source_date": "2026-06-17",
-  "policy": "catalog/wikipedia-topics-review.md",
   "selection_method": "explicit reviewed allowlist, redirects resolved; no recursive inclusion",
   "articles": [
     {

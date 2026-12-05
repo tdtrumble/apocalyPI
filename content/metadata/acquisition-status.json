@@ -694,14 +694,12 @@
     "status": "Acquired — 8 PDFs plus offline task index and blank worksheet; reader review pending",
     "offline_index": "content/library/manuals/LIB-125/index.html",
     "offline_index_label": "Open workshop task index",
-    "report": "catalog/workshop-radio-acquisition-report.md",
     "notes": "Core packet acquired. Copper handbook candidate inaccessible; product-specific Uponor guide acquired separately."
   },
   "LIB-126": {
     "status": "Acquired — 13 PDFs plus offline task index and blank worksheet; reader review pending",
     "offline_index": "content/library/manuals/LIB-126/index.html",
     "offline_index_label": "Open radio operating packet",
-    "report": "catalog/workshop-radio-acquisition-report.md",
     "notes": "Four example radio models; front-panel references, antennas and original blank interactive ICS forms; local plan remains blank."
   }
 }
