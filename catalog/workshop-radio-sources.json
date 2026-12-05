@@ -1,0 +1,232 @@
+{
+  "selection_date": "2026-11-25",
+  "scope": "User-approved workshop lookup collection (LIB-125) and radio operating packet (LIB-126); example radio models until actual equipment is specified.",
+  "sources": [
+    {
+      "key": "W01",
+      "id": "LIB-125",
+      "name": "NASA Fastener Design Manual, RP-1228 (1990)",
+      "file": "nasa-fastener-design-RP1228.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19900009424/downloads/19900009424.pdf",
+      "topic": "Fastener materials, threads, locking, corrosion and joint design; historical engineering reference, use actual OEM joint specifications",
+      "terms": "NASA record: work of the US Government; public use permitted",
+      "match": "fastener"
+    },
+    {
+      "key": "W02",
+      "id": "LIB-125",
+      "name": "LittleMachineShop Tap and Clearance Drill Sizes",
+      "file": "tap-clearance-drill-sizes.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0671/3157/2405/files/tapdrillsizes.pdf",
+      "publisher_page": "https://littlemachineshop.com/pages/tap-clearance-drill-sizes",
+      "topic": "Printable metric and inch tap/clearance tables; material and thread engagement columns retained",
+      "terms": "Publisher offers chart for printing and shop use; preserve notices",
+      "match": "drill"
+    },
+    {
+      "key": "W03",
+      "id": "LIB-125",
+      "name": "Parker O-Ring Handbook ORD 5700",
+      "file": "parker-oring-handbook-ORD5700.pdf",
+      "url": "https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf",
+      "topic": "Seal identification, sizing, elastomers, fluid compatibility, installation and failure diagnosis",
+      "terms": "Parker copyright; preserve notices; redistribution permission not established",
+      "match": "ring"
+    },
+    {
+      "key": "W04",
+      "id": "LIB-125",
+      "name": "SKF Bearing Maintenance Handbook",
+      "file": "skf-bearing-maintenance-handbook.pdf",
+      "url": "https://www.skf.com/binaries/pub12/Images/0901d1968013be94-SKF-bearing-maintenance-handbook---10001_1-EN%281%29_tcm_12-463040.pdf",
+      "topic": "Bearings, mounting, lubrication, alignment, inspection and failure diagnosis",
+      "terms": "SKF copyright; preserve notices; redistribution permission not established",
+      "match": "bearing"
+    },
+    {
+      "key": "W05",
+      "id": "LIB-125",
+      "name": "Gates Industrial Belt Drive Preventive Maintenance and Safety",
+      "file": "gates-belt-preventive-maintenance.pdf",
+      "url": "https://www.gates.com/content/dam/documents-library/operating-manuals/preventive-maintenance-manual-en.pdf",
+      "topic": "Belt profiles, installation, alignment, tensioning, maintenance and troubleshooting",
+      "terms": "Gates copyright; preserve notices; redistribution permission not established",
+      "match": "belt"
+    },
+    {
+      "key": "W06",
+      "id": "LIB-125",
+      "name": "Copper Development Association Copper Tube Handbook",
+      "file": "copper-tube-handbook.pdf",
+      "url": "https://archive.copper.org/publications/pub_list/pdf/copper_tube_handbook.pdf",
+      "topic": "Copper tube identification, joining, installation and piping reference tables; material-specific",
+      "terms": "Copper Development Association copyright; preserve notices; redistribution permission not established",
+      "match": "copper"
+    },
+    {
+      "key": "W07",
+      "id": "LIB-125",
+      "name": "Fluke ABCs of DMMs: Multimeter Features and Functions Explained",
+      "file": "fluke-abcs-of-dmms.pdf",
+      "url": "https://media.fluke.com/ade6b718-4577-4b57-903b-b10600664c67_original%20file.pdf",
+      "topic": "Meter functions, voltage/resistance/current measurement and interpreting readings",
+      "terms": "Fluke copyright; preserve notices; redistribution permission not established",
+      "match": "multimeter"
+    },
+    {
+      "key": "R01",
+      "id": "LIB-126",
+      "name": "IARU Emergency Telecommunications Guide (1 September 2016)",
+      "file": "iaru-emergency-telecommunications-2016.pdf",
+      "url": "https://www.iaru.org/wp-content/uploads/2020/01/emcommguide_1sept2016.pdf",
+      "publisher_page": "https://www.iaru.org/reference/resources-for-member-societies/iaru-emergency-telecommunications-guide/",
+      "topic": "Net operation, message handling, field organization, equipment and emergency communications; dated edition",
+      "terms": "IARU copyright; preserve notices; redistribution permission not established",
+      "match": "telecommunications"
+    },
+    {
+      "key": "R02",
+      "id": "LIB-126",
+      "name": "Yaesu FT-60R/E Operating Manual EH017M209",
+      "file": "yaesu-FT60RE-operating-manual.pdf",
+      "url": "https://www.yaesu.com/Files/4CB43DCB-1018-01AF-FA59D5B2EDAF2F37/FT-60R_E_OM_USA_EXP_EU_ENG_EH017M209.pdf",
+      "topic": "Example VHF/UHF handheld: front-panel frequency, memory, repeater shift, tones and scanning",
+      "terms": "Yaesu copyright; preserve notices; redistribution permission not established",
+      "match": "FT-60"
+    },
+    {
+      "key": "R03",
+      "id": "LIB-126",
+      "name": "Yaesu FT-891 Operating Manual EH065H201",
+      "file": "yaesu-FT891-operating-manual.pdf",
+      "url": "https://www.yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/FT-891_OM_ENG_EH065H201_1611A-BO-2.pdf",
+      "topic": "Example HF/50 MHz transceiver: power, antenna connections, operating modes and front-panel controls",
+      "terms": "Yaesu copyright; preserve notices; redistribution permission not established",
+      "match": "FT-891"
+    },
+    {
+      "key": "R04",
+      "id": "LIB-126",
+      "name": "ARRL Constructing and Installing a Simple Coax-fed Half-wave Dipole",
+      "file": "arrl-simple-wire-dipole.pdf",
+      "url": "https://www.arrl.org/files/file/Technology/tis/info/pdf/7812044.pdf",
+      "topic": "Illustrated practical HF wire dipole construction; historical article, preserve electrical and mechanical precautions",
+      "terms": "ARRL copyright; personal reference; no redistribution permission established",
+      "match": "dipole"
+    },
+    {
+      "key": "R05",
+      "id": "LIB-126",
+      "name": "ARRL Simple Ground-plane Antenna",
+      "file": "arrl-vhf-ground-plane.pdf",
+      "url": "https://www.arrl.org/files/file/Technology/tis/info/pdf/ab18-16.pdf",
+      "topic": "Illustrated VHF ground-plane construction; verify dimensions, feedline and tuning for chosen equipment",
+      "terms": "ARRL copyright; personal reference; no redistribution permission established",
+      "match": "antenna"
+    },
+    {
+      "key": "R06",
+      "id": "LIB-126",
+      "name": "FEMA ICS 205 Incident Radio Communications Plan",
+      "file": "fema-ics205-radio-plan.pdf",
+      "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20205%2C%20incident%20radio%20communications%20plan%20%28v3.1%29.pdf",
+      "topic": "Blank incident radio plan with instructions; no local frequencies pre-filled",
+      "terms": "US federal form; retain attribution and instructions",
+      "match": "205"
+    },
+    {
+      "key": "R07",
+      "id": "LIB-126",
+      "name": "FEMA ICS 205A Communications List",
+      "file": "fema-ics205a-communications-list.pdf",
+      "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20205a%2C%20communications%20list%20%28v3%29.pdf",
+      "topic": "Blank communications contact list with instructions",
+      "terms": "US federal form; retain attribution and instructions",
+      "match": "205"
+    },
+    {
+      "key": "R08",
+      "id": "LIB-126",
+      "name": "FEMA ICS 213 General Message",
+      "file": "fema-ics213-general-message.pdf",
+      "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20213%2C%20general%20message%20%28v3%29.pdf",
+      "topic": "Blank message and reply form with instructions",
+      "terms": "US federal form; retain attribution and instructions",
+      "match": "213"
+    },
+    {
+      "key": "R09",
+      "id": "LIB-126",
+      "name": "FEMA ICS 214 Activity Log",
+      "file": "fema-ics214-activity-log.pdf",
+      "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20214%2C%20activity%20log%20%28v3.1%29.pdf",
+      "topic": "Blank incident activity / operator log with instructions",
+      "terms": "US federal form; retain attribution and instructions",
+      "match": "214"
+    },
+    {
+      "key": "W08",
+      "id": "LIB-125",
+      "name": "Fluke ABCs of Multimeter Safety (publisher-hosted application note)",
+      "file": "fluke-multimeter-safety.pdf",
+      "url": "https://media.fluke.com/51012112-8f43-4aa7-a30a-b2e3016e8f2f_original%20file.pdf",
+      "topic": "Measurement categories, meter and lead ratings, transient hazards and safe meter selection; read with the meter-specific manual",
+      "terms": "Fluke copyright; preserve notices; redistribution permission not established",
+      "match": "multimeter"
+    },
+    {
+      "key": "R10",
+      "id": "LIB-126",
+      "name": "Icom IC-2300H Instruction Manual (English)",
+      "file": "icom-IC2300H-instruction-manual.pdf",
+      "url": "https://www.icomjapan.com/api/download.php?post_id=1470&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZtYW51YWwlMkZJQy0yMzAwSF9FTkdfSU1fMy5wZGY=",
+      "publisher_page": "https://www.icomjapan.com/support/manual/1470/",
+      "topic": "Example 144 MHz mobile: installation, front-panel frequency/memory, tones, repeater use and troubleshooting",
+      "terms": "Icom download terms permit individual personal use; alteration, third-party transfer and public distribution prohibited",
+      "match": "2300"
+    },
+    {
+      "key": "R11",
+      "id": "LIB-126",
+      "name": "Icom IC-2300H Memory Channel Programming",
+      "file": "icom-IC2300H-memory-programming.pdf",
+      "url": "https://icomamericasupport.zendesk.com/hc/en-us/article_attachments/35050656544916",
+      "publisher_page": "https://icomamericasupport.zendesk.com/hc/en-us/articles/35050735295636-2300H-Memory-Channel-Programming",
+      "topic": "Manufacturer one-page front-panel memory programming instructions",
+      "terms": "Icom copyright; personal use only; preserve notices",
+      "match": "2300"
+    },
+    {
+      "key": "R12",
+      "id": "LIB-126",
+      "name": "Midland T71/T75 Series Owner Manual",
+      "file": "midland-T71-T75-owner-manual.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0531/2856/0817/files/T70_Owner_s_Manual.pdf?v=1734381458",
+      "publisher_page": "https://support.midlandusa.com/hc/en-us/articles/33214924311575-Midland-T71-T75-T77-T77J-and-T79-FRS-Radio-Owner-s-Manual",
+      "topic": "Example channelized handheld pair: channel/code controls, batteries, monitoring and weather receiver; match actual certification/version and jurisdiction, dated manual statements are not current licensing advice",
+      "terms": "Midland copyright; preserve notices; redistribution permission not established",
+      "match": "T71"
+    },
+    {
+      "key": "R13",
+      "id": "LIB-126",
+      "name": "Yaesu FT-891 Advanced Manual (1806-F)",
+      "file": "yaesu-FT891-advanced-manual.pdf",
+      "url": "https://www.yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/FT-891_Advance_Manual_ENG_1806-F.pdf",
+      "topic": "Detailed front-panel setup, memories, modes and antenna controls; companion to FT-891 operating manual",
+      "terms": "Yaesu copyright; preserve notices; redistribution permission not established",
+      "match": "FT-891"
+    },
+    {
+      "key": "W09",
+      "id": "LIB-125",
+      "name": "Uponor Residential Plumbing Installation Guide (1124)",
+      "file": "uponor-residential-plumbing-installation-1124.pdf",
+      "url": "https://www.uponor.com/getmedia/f4358db7-7247-492d-9e24-6ab3c9bfeacf/residplumb-insg-1124-rgbpdf?sitename=Canada",
+      "publisher_page": "https://www.uponor.com/en-ca/search?category=downloadCenter&query=Residential+plumbing+installation+guide",
+      "topic": "AquaPEX / ProPEX product-specific joining, routing, support and testing instructions; no assumed interchangeability with other PEX systems",
+      "terms": "Uponor copyright; preserve notices; redistribution permission not established",
+      "match": "plumbing"
+    }
+  ]
+}

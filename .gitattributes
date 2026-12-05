@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+image/overlay/usr/local/bin/* text eol=lf
+*.png binary
+*.jpeg binary

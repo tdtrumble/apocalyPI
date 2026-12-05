@@ -1,0 +1,238 @@
+{
+  "checked_on": "2026-11-25",
+  "method": "Top ten entries in each linked publisher list; ranks are publisher snapshots, not a combined review-score average. No ROMs acquired.",
+  "systems": [
+    {
+      "id": "gb",
+      "name": "Game Boy",
+      "publisher": "Nintendo Life",
+      "source_url": "https://www.nintendolife.com/guides/50-best-game-boy-games-of-all-time",
+      "games": [
+        {
+          "rank": 1,
+          "title": "The Legend of Zelda: Link's Awakening",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 2,
+          "title": "Tetris",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 3,
+          "title": "Donkey Kong",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 4,
+          "title": "Pokémon Red and Blue",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 5,
+          "title": "Pokémon Yellow Version: Special Pikachu Edition",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 6,
+          "title": "Super Mario Land 2: 6 Golden Coins",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 7,
+          "title": "Wario Land: Super Mario Land 3",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 8,
+          "title": "Kirby's Dream Land 2",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 9,
+          "title": "Wario Land II",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 10,
+          "title": "Mole Mania",
+          "pi1_note": "Hardware test pending."
+        }
+      ]
+    },
+    {
+      "id": "gbc",
+      "name": "Game Boy Color",
+      "publisher": "Nintendo Life",
+      "source_url": "https://www.nintendolife.com/guides/50-best-game-boy-color-gbc-games-of-all-time",
+      "games": [
+        {
+          "rank": 1,
+          "title": "The Legend of Zelda: Link's Awakening DX",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 2,
+          "title": "Pokémon Gold And Silver",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 3,
+          "title": "Pokémon Crystal",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 4,
+          "title": "The Legend of Zelda: Oracle of Ages",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 5,
+          "title": "The Legend of Zelda: Oracle of Seasons",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 6,
+          "title": "Shantae",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 7,
+          "title": "Wario Land II",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 8,
+          "title": "Dragon Warrior III",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 9,
+          "title": "Pokémon Trading Card Game",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 10,
+          "title": "Dragon Warrior Monsters",
+          "pi1_note": "Hardware test pending."
+        }
+      ]
+    },
+    {
+      "id": "megadrive",
+      "name": "Sega Genesis / Mega Drive",
+      "publisher": "GamesRadar+",
+      "source_url": "https://www.gamesradar.com/best-sega-genesis-games-all-time/",
+      "games": [
+        {
+          "rank": 1,
+          "title": "Streets of Rage II",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 2,
+          "title": "Sonic the Hedgehog 2",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 3,
+          "title": "Super Street Fighter II",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 4,
+          "title": "Phantasy Star IV",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 5,
+          "title": "Gunstar Heroes",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 6,
+          "title": "Micro Machines 2: Turbo Tournament",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 7,
+          "title": "Sonic The Hedgehog 3 & Knuckles",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 8,
+          "title": "Sonic the Hedgehog",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 9,
+          "title": "Flashback: The Quest for Identity",
+          "pi1_note": "Hardware test pending."
+        },
+        {
+          "rank": 10,
+          "title": "Toejam & Earl 2: Panic on Funkotron",
+          "pi1_note": "Hardware test pending."
+        }
+      ]
+    },
+    {
+      "id": "snes",
+      "name": "Super Nintendo",
+      "publisher": "Nintendo Life",
+      "source_url": "https://www.nintendolife.com/guides/50-best-super-nintendo-snes-games-of-all-time",
+      "games": [
+        {
+          "rank": 1,
+          "title": "Super Mario World",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 2,
+          "title": "The Legend of Zelda: A Link to the Past",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 3,
+          "title": "Super Metroid",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 4,
+          "title": "Chrono Trigger",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 5,
+          "title": "Final Fantasy III",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 6,
+          "title": "Super Mario World 2: Yoshi's Island",
+          "pi1_note": "Super FX 2: especially demanding; do not promise full speed."
+        },
+        {
+          "rank": 7,
+          "title": "EarthBound",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 8,
+          "title": "Super Mario RPG: Legend of the Seven Stars",
+          "pi1_note": "SA-1: especially demanding; do not promise full speed."
+        },
+        {
+          "rank": 9,
+          "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        },
+        {
+          "rank": 10,
+          "title": "Super Mario All-Stars",
+          "pi1_note": "Pi 1 speed/accuracy test required."
+        }
+      ]
+    }
+  ]
+}
