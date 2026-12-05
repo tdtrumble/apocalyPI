@@ -1,10 +1,6 @@
 # Printed apocalyPI booklet
 
-Public archive note: the imported kit, cover JPEG and generated PDFs are local-only and excluded from Git. The editable HTML, title overrides, checklist and generator remain public. Supply your own `source/cover.jpeg` before generating a booklet from a checkout; the historical cover description below refers to the original workstation input. See [archive contents](../public-archive.md).
-
-The imported `apocalypi_booklet_source/` kit is retained unchanged as the baseline: editable Word draft, final cover JPEG, reference proofs and original imposition script. Its old index/editorial status is historical. The active editable master is [source/master.html](source/master.html), derived from that text with storage, controls, power and User Files updates. Edit this UTF-8 HTML with a text/HTML editor; it is an XML-compatible document using headings, paragraphs and diagram/index markers. It is independent of Word pagination.
-
-The final cover is copied byte-for-byte to `source/cover.jpeg`; SHA256 `d685629794ba6a6663fc11528c17fdcee6e275b5fc38dcaa9b719e4f28c369b2`. The renderer embeds the original JPEG proportionally without cropping, retouching, annotations or changes. Black-and-white vector connection diagrams are defined by the labeled chains and drawing functions in `scripts/build-booklet.py`. No externally fetched images/fonts are required.
+The editable [booklet master](source/master.html) covers storage, controls, power and User Files. Supply your own `source/cover.jpeg` before generating a booklet from a checkout. The generator embeds the cover proportionally and draws the connection diagrams.
 
 The diagrams now use original vector equipment illustrations for the connection checklist, every listed power chain, the controller hotkey and orderly shutdown. They show equipment flow, not electrical wiring. LIB-061 machine/equipment manuals are represented by a single booklet index item; individual titles remain available in the on-device Library, and every selected manual remains covered by the build report.
 
@@ -12,13 +8,11 @@ The diagrams now use original vector equipment illustrations for the connection 
 
 The finished booklet reserves a 17 mm top strip for a 6 mm attachment hole, centered 8 mm from the top and spine edges: upper-left on the front cover, mirrored to upper-right on even pages. The cover artwork is fitted proportionally below this strip, retaining the original JPEG unchanged. All content and running headers clear the hole. Padding pages in the Letter layout receive matching punch guides. Trim, fold, nest and bind before punching; smaller aligned groups may be needed for the stack thickness. Keep the upper staple at least 20 mm below the top. The administrative print page gives the assembly and attachment instructions. Attach only to an existing external pouch loop/tab; never punch the shielding or put a cord through its seal.
 
-Use Python with the dependencies in `requirements.txt`. On the current workstation the bundled Codex Python provides them. Run from the repository root:
+Use Python with the dependencies in `requirements.txt`. Run from the repository root:
 
 ```text
 python scripts/prepare/launcher-catalog.py
 python scripts/build-booklet.py
-python scripts/verify/storage-booklet.py
-python scripts/verify/booklet-render.py
 ```
 
 Outputs:
@@ -27,7 +21,7 @@ Outputs:
 - `output/pdf/apocalypi-booklet-print-letter.pdf`: a separate administrative page followed by US Letter portrait imposition; two 130 x 105 mm spreads per side, eight finished pages per physical sheet. Long-edge duplex, 100% scale, no printer booklet mode. Solid perimeter cut lines surround each spread for hand cutting; the center is a fold, not a cut. Fold marks and scale checks lie outside trims. The first page gives the exact printable range and assembly order. Exclude it from duplex booklet printing.
 - `output/pdf/apocalypi-booklet-build.json`: input digests, index-to-selected-file mapping, page counts and complete imposition map. Blank padding is added to the print layout to reach a multiple of eight; the reading PDF retains only content pages.
 
-Review every rendered page in `tmp/pdfs/booklet-qa/` before distributing a changed proof. Test an actual duplex front/back pair, measure 65 x 105 mm after trimming, fold and nest pieces with piece 01 outermost, and check reading order. At this small format the detailed index creates a substantial signature; confirm fold creep and the stapler's capacity on actual paper. The script preserves exact dimensions without shrinking inner pieces. Production binding/trim tolerances need the physical print test.
+Review both generated PDFs before distributing a changed proof. Test an actual duplex front/back pair, measure 65 x 105 mm after trimming, fold and nest pieces with piece 01 outermost, and check reading order. At this small format the detailed index creates a substantial signature; confirm fold creep and the stapler's capacity on actual paper. The script preserves exact dimensions without shrinking inner pieces. Production binding/trim tolerances need the physical print test.
 
 ## Index synchronization and release gate
 

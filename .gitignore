@@ -3,6 +3,7 @@
 /downloads/
 /output/
 /INTRO-VIDEO-SCRIPT.md
+/local-archive/
 
 # Local personal material must not enter source control.
 /content/source/personal/
@@ -43,8 +44,7 @@ __pycache__/
 /content/metadata/foragers-djvu-conversion.json
 /image/overlay/opt/apocalypi/catalog.json
 
-# Manually supplied booklet kit and duplicate proofs; retain editable HTML source.
-/docs/booklet/apocalypi_booklet_source/
+# Local booklet cover for generating a print copy.
 /docs/booklet/source/cover.jpeg
 
 # Defense in depth for third-party payloads dropped outside staging folders.
@@ -146,14 +146,6 @@ node_modules/
 *.pfx
 Thumbs.db
 .DS_Store
-
-# Historical helpers tied to specific local image snapshots; active builder supersedes them.
-/scripts/build/rebuild-image-52gb.sh
-/scripts/build/rebuild-feedback-image.sh
-/scripts/build/export-feedback-image.ps1
-/scripts/build/export-image-windows.ps1
-/scripts/build/prepare-raw-image-export.py
-/scripts/build/apply-runtime-feedback.py
 
 # Oversized reference files listed in content/LARGE-FILE-DOWNLOADS.md.
 /content/library/books/LIB-067/Concepts-Biology_-_WEB.pdf

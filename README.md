@@ -40,8 +40,6 @@ Many public library makerspaces offer low-cost 3D printing. Some charge just a d
 - [ROM staging instructions](content/roms/README.md)
 - [Materials and source catalog](catalog/materials.md)
 - [Original Pi 1 hardware notes](docs/hardware/pi-1-model-b.md)
-- [Validation checklist](docs/validation.md)
-- [Development updates](docs/development-loop.md)
 - [Optional printed operating booklet](docs/booklet/README.md)
 
 ## Layout
@@ -53,8 +51,8 @@ content/source/      Acquired originals and maps
 content/library/     Prepared offline library
 content/roms/        Optional user-provided ROMs (ignored)
 image/               Base/content profile, hardware policies and target overlay
-scripts/             Collection, preparation, build and verification tools
-docs/                Build, hardware, operation and historical validation notes
+scripts/             Image build, input preparation, and verification helpers
+docs/                Build, hardware, and operating instructions
 hardware/            Public case-model link
 downloads/           Local OS/software downloads (ignored)
 build/               Local assembly, tools and logs (ignored)
@@ -62,7 +60,7 @@ output/              Generated images and documents (ignored)
 tmp/                 Local scratch and legacy preparation inputs (ignored)
 ```
 
-The original Pi 1 testing image passed the recorded emulated software, reader, content and filesystem checks. Physical-board acceptance of a flashed release remains pending. Historical documents describe that development state; they do not certify the new model policies. Retained third-party software notices apply to their respective files. Library source URLs and online availability do not grant redistribution rights.
+The original Pi 1 testing image passed emulated software, reader, content and filesystem checks. Physical-board acceptance of a flashed release remains pending. Retained third-party software notices apply to their respective files. Library source URLs and online availability do not grant redistribution rights.
 
 ## License
 

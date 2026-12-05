@@ -8,7 +8,7 @@ The ignore rules keep these on the workstation:
 - Library files larger than 100 MiB. Restore the public ones from the [large-file download list](../content/LARGE-FILE-DOWNLOADS.md).
 - Local software and OS downloads and the intro video script.
 - Build tools, logs, temporary imports, exported images, generated PDFs and local ROM/import inventories.
-- The manually supplied booklet source kit/cover, downloaded case meshes and historical scripts tied to particular local image snapshots.
+- The supplied booklet cover, downloaded case meshes, and archived development tools and reports.
 - Credentials, local environment files and editor caches.
 
 The archive includes the approved boot and Library artwork, the Printables case link, editable booklet HTML and third-party software notices. Downloaded case meshes and the supplied booklet cover are kept local. To generate the optional booklet, supply a cover at `docs/booklet/source/cover.jpeg`.
@@ -19,7 +19,7 @@ Before publishing, run from the repository root:
 python3 scripts/verify/public-archive.py
 ```
 
-The audit works before Git initialization. It checks files selected by the ignore rules, detects common credential and machine-specific patterns and flags unexpected payloads or large files. In an existing repository it also checks tracked files: adding a path to `.gitignore` does not remove it from the index or history. This folder had no Git repository when prepared for this archive. The audit does not review remote history or establish redistribution rights.
+The audit works before Git initialization. It checks files selected by the ignore rules, detects common credential and machine-specific patterns, and flags unexpected payloads or large files. In an existing repository it also checks tracked files. Adding a path to `.gitignore` leaves previous commits and staged entries intact. The audit covers the current workspace. Redistribution rights and earlier versions require their own review.
 
 The included library may exceed GitHub’s 2 GiB limit for a single push. Stage the initial publication in batches if the compressed push would exceed that limit. [GitHub’s guide to splitting large pushes](https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit)
 

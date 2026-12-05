@@ -141,7 +141,7 @@ Retain useful pictures. Review older thematic collections for currency and overl
 
 ## Acquisition rules
 
-- Save originals under `content/source/<category>/<catalog-id>/` and offline-ready copies under `content/library/<category>/<catalog-id>/`. Use the folder categories in the [image build plan](../docs/image-build.md): `manuals`, `books`, `wikipedia`, `maps`, or `personal`.
+- Save originals under `content/source/<category>/<catalog-id>/` and offline-ready copies under `content/library/<category>/<catalog-id>/`. Use `manuals`, `books`, `wikipedia`, `maps`, or `personal` as the category.
 - Use `content/*/maps/navit/<catalog-id>/`, `maps/osm/<catalog-id>/`, `maps/topographic/<catalog-id>/`, or `maps/road-atlases/<catalog-id>/` for the corresponding map type.
 - Track actual files in [the acquired-file manifest](../content/metadata/manifest.json). Preserve original and transformed file hashes separately.
 - Advance status from Pending to Acquired, Verified, and Included only when each step is complete. Needs purchase and Needs local data are unresolved acquisition tasks.
@@ -157,7 +157,7 @@ The [approved topic policy](wikipedia-topics-review.md), curated on 2026-11-25, 
 
 Prefer existing topic archives where coverage fits, or a custom selection using [OpenZIM WP1](https://github.com/openzim/wp1). A medical archive with pictures is a candidate within this allowance, not an additional approved download. The [mini variant](https://get.kiwix.org/en/faq-items/what-do-mini-nopic-and-maxi-mean-in-the-wikipedia-zim-files/) retains introductions and infoboxes; it is not equivalent to keeping complete practical articles.
 
-The compatible reader is a software dependency, not part of the ZIM. The Pi 1 requires ARMv6-compatible software; an ARM64 Kiwix build cannot be used on it. See [software compatibility](../docs/software-compatibility.md).
+The image builder installs the ARMv6-compatible Kiwix reader separately. See the [image build instructions](../BUILDING.md).
 
 ## Map selection
 

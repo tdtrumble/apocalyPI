@@ -43,8 +43,6 @@ Connect a new controller before starting ES for automatic preparation there. Lib
 
 The only physically attached test controller is the supplied USB Gamepad. Xbox/Sony USB hardware acceptance is still pending; the profile and SDL2 virtual-device tests do not establish physical compatibility. Bluetooth, Xbox wireless receivers and Sony USB wireless adapters are excluded from the new automatic profiles. Existing saved wireless mappings remain usable; new wireless variants go through setup and need separate pairing, reconnect and gameplay testing.
 
-Run `scripts/verify/controller-mappings.py --gui` for resolver, preservation, setup and UI checks. On the Pi add `--root /opt/apocalypi --sdl2` to exercise real SDL2 virtual buttons, hats, axes and hot-unplug. `scripts/verify/controller-runtime.py` inspects attached physical devices and confirms polling does not change saved mapping files.
-
 Navit displays a control guide along the bottom of the map, with visible minus, plus and close buttons at the top. D-pad or keyboard arrows pan the map and choose menu items; A/Enter opens the menu or confirms, and B/Esc goes back inside menus. L or `-` zooms out; R or `+` zooms in. Select or keyboard `Q` closes the map and returns to Library. The zoom and Q bindings are explicitly provided by the generated Navit OSD configuration.
 
 The supplied USB Gamepad (observed VID 0810/PID 0001) retains its captured preset. SDL2 input no longer depends on Bullseye's pygame/SDL1 interface. The bundled database, license and revision metadata live under `/usr/share/apocalypi/`; they require no network connection at runtime.
@@ -93,13 +91,11 @@ Run from the repository root. Collection requires Node.js 20.11+ and network acc
 
 ```bash
 node scripts/collect/emulation-software.mjs
-node scripts/collect/classic-games.mjs
 python3 scripts/prepare/launcher-catalog.py
 python3 scripts/prepare/roms.py
-python3 scripts/verify/emulation-preparation.py
 ```
 
-The collector reuses the source lock. Use `--refresh` only when deliberately updating versions, then repeat compatibility checks. The host tests need Tk; add Pillow and `--gui` to exercise the native UI. Controller runtime additionally requires SDL2 (`libsdl2-2.0-0`). The archive extraction test retains its output under `build/work/emulation-source-test/`.
+The collector reuses the source lock. Use `--refresh` only when deliberately updating versions, then repeat the image build and hardware checks.
 
 The catalog generator includes every row in `catalog/materials.md`, including build-host-only entries with an availability explanation. It emits `/opt/apocalypi/catalog.json` in the overlay and `content/metadata/image-content-plan.json` on the host. It starts from selected manifest files and follows local HTML/CSS dependencies. It preserves `content/source/` and `content/library/` beneath `/opt/apocalypi/`, so relative links to original documents continue working. It excludes the full Wikipedia source, raw map inputs, out-of-scope maps and default-excluded personal material. Unavailable rows remain visible but do not open a nonexistent file. Missing or excluded local dependencies block staging rather than silently breaking links.
 
