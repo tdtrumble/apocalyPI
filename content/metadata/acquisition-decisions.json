@@ -1,0 +1,7 @@
+{
+  "decision_date": "2026-11-25",
+  "authority": "User explicitly closed these further-acquisition requests and instructed retention of all related collected material.",
+  "closed_catalog_requests": ["LIB-039"],
+  "closed_equipment_model_requests": ["15-2", "17-1", "23-3", "18-1", "15-3"],
+  "retention": "Preserve every existing related source file, hash and inclusion choice. Closure does not establish exact-edition or model applicability, manufacturer provenance, or complete operating/repair coverage."
+}

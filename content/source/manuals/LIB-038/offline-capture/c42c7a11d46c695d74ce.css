@@ -1,0 +1,112 @@
+/* Created using Style Master from Western Civilisation CSS1 { -70 2 512 630 } */
+
+Body
+{
+background-image: url(../images/SfondoPerBody.jpg);
+background-repeat: no-repeat;
+background-attachment: fixed;
+color: #131E45;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 12pt;
+text-align: justify}
+
+H1
+{color: #0F5073;
+font-family: Arial, Helvetica;
+font-size: 14pt;
+text-align: center}
+
+H2
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 12pt;
+font-style: normal}
+
+H3
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 12pt;
+font-style: italic;
+font-weight: bold}
+
+P
+{color: #131E45;
+font-family: Arial, Helvetica, sans-serif;
+text-align: justify
+src-align: center
+
+font-size: 11pt}
+
+TD
+{color: #131E45;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 11pt;
+text-align: justify}
+
+ul,ol,li
+{color: #000000;
+font-family: Arial, Helvetica, sans-serif;
+text-align: justify
+font-style: normal;
+font-size: 10pt}
+
+SPAN
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 10pt;
+font-style: normal;
+font-weight: bold}
+
+IMG
+{text-align: center}
+
+A
+{color: #BB2D47;
+text-decoration: underline}
+
+A:Visited
+{color: #BB2D47}
+
+A:Active
+{color: #BB2D47; text-decoration: underline}
+
+A:Hover
+{color: #BB2D47}
+
+SAMP
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-style: italic;
+font-weight: bold;
+font-size: 10pt}
+
+VAR
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 10pt;
+font-style: normal;
+font-weight: bold}
+
+KBD
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 10pt;
+font-style: normal}
+
+CITE
+{color: #008000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 9pt;
+font-style: SUP}
+
+CODE
+{color: #000000;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 8pt;
+font-style: normal}
+
+DFN
+{color: #008000;
+font-family: Symbol;
+font-style: normal;
+font-size: 10pt}

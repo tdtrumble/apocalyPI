@@ -1,0 +1,851 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Data storage</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Data storage</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">This article is about all forms of data storage. For data storage on computers in particular, see <a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage" title="Computer data storage — not included offline">Computer data storage</a>.</div>
+<style data-mw-deduplicate="TemplateStyles:r1360160623">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.mw-empty-elt+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}@media print{body.ns-0 .mw-parser-output .ambox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar sidebar-collapse nomobile nowraplinks hlist" role="navigation"><tbody><tr><th class="sidebar-title"><a class="online" href="https://en.wikipedia.org/wiki/Computer_memory" title="Computer memory — not included offline">Computer memory</a> and <a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage" title="Computer data storage — not included offline">data storage</a> types</th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)">General</div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Memory_cell_(computing)" title="Memory cell (computing) — not included offline">Memory cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_coherence" title="Memory coherence — not included offline">Memory coherence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cache_coherence" title="Cache coherence — not included offline">Cache coherence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_hierarchy" title="Memory hierarchy — not included offline">Memory hierarchy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_access_pattern" title="Memory access pattern — not included offline">Memory access pattern</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_map" title="Memory map — not included offline">Memory map</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage#Secondary_storage" title="Computer data storage — not included offline">Secondary storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor_memory" title="Semiconductor memory — not included offline">MOS memory</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Floating-gate_MOSFET" title="Floating-gate MOSFET — not included offline">floating-gate</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_availability" title="Continuous availability — not included offline">Continuous availability</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Areal_density_(computer_storage)" title="Areal density (computer storage) — not included offline">Areal density (computer storage)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Block_(data_storage)" title="Block (data storage) — not included offline">Block (data storage)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Object_storage" title="Object storage — not included offline">Object storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Direct-attached_storage" title="Direct-attached storage — not included offline">Direct-attached storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Network-attached_storage" title="Network-attached storage — not included offline">Network-attached storage</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Storage_area_network" title="Storage area network — not included offline">Storage area network</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Block-level_storage" title="Block-level storage — not included offline">Block-level storage</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-instance_storage" title="Single-instance storage — not included offline">Single-instance storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data" title="Data — not included offline">Data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_model" title="Data model — not included offline">Structured data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Unstructured_data" title="Unstructured data — not included offline">Unstructured data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Big_data" title="Big data — not included offline">Big data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Metadata" title="Metadata — not included offline">Metadata</a></li>
+<li><a href="Data_compression.html" title="Data compression">Data compression</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_corruption" title="Data corruption — not included offline">Data corruption</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_cleansing" title="Data cleansing — not included offline">Data cleansing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_degradation" title="Data degradation — not included offline">Data degradation</a></li>
+<li><a href="Data_integrity.html" title="Data integrity">Data integrity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_security" title="Data security — not included offline">Data security</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_validation" title="Data validation — not included offline">Data validation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_validation_and_reconciliation" title="Data validation and reconciliation — not included offline">Data validation and reconciliation</a></li>
+<li><a href="Data_recovery.html" title="Data recovery">Data recovery</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage" title="Computer data storage — not included offline">Storage</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_cluster" title="Data cluster — not included offline">Data cluster</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Directory_(computing)" title="Directory (computing) — not included offline">Directory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shared_resource" title="Shared resource — not included offline">Shared resource</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_sharing" title="File sharing — not included offline">File sharing</a></li>
+<li><a href="File_system.html" title="File system">File system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Clustered_file_system" title="Clustered file system — not included offline">Clustered file system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Clustered_file_system#Distributed_file_systems" title="Clustered file system — not included offline">Distributed file system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Distributed_file_system_for_cloud" title="Distributed file system for cloud — not included offline">Distributed file system for cloud</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Distributed_data_store" title="Distributed data store — not included offline">Distributed data store</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Distributed_database" title="Distributed database — not included offline">Distributed database</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Database" title="Database — not included offline">Database</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_bank" title="Data bank — not included offline">Data bank</a></li>
+<li><a class="mw-selflink selflink">Data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_store" title="Data store — not included offline">Data store</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_deduplication" title="Data deduplication — not included offline">Data deduplication</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_structure" title="Data structure — not included offline">Data structure</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_redundancy" title="Data redundancy — not included offline">Data redundancy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Replication_(computing)" title="Replication (computing) — not included offline">Replication (computing)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_refresh" title="Memory refresh — not included offline">Memory refresh</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Storage_record" title="Storage record — not included offline">Storage record</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_repository" title="Information repository — not included offline">Information repository</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Knowledge_base" title="Knowledge base — not included offline">Knowledge base</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_file" title="Computer file — not included offline">Computer file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Object_file" title="Object file — not included offline">Object file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_deletion" title="File deletion — not included offline">File deletion</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_copying" title="File copying — not included offline">File copying</a></li>
+<li><a href="Backup.html" title="Backup">Backup</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Core_dump" title="Core dump — not included offline">Core dump</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hex_dump" title="Hex dump — not included offline">Hex dump</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_communication" title="Data communication — not included offline">Data communication</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_transfer" title="Information transfer — not included offline">Information transfer</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Temporary_file" title="Temporary file — not included offline">Temporary file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Copy_protection" title="Copy protection — not included offline">Copy protection</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_rights_management" title="Digital rights management — not included offline">Digital rights management</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Volume_(computing)" title="Volume (computing) — not included offline">Volume (computing)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Boot_sector" title="Boot sector — not included offline">Boot sector</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Master_boot_record" title="Master boot record — not included offline">Master boot record</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Volume_boot_record" title="Volume boot record — not included offline">Volume boot record</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GUID_Partition_Table" title="GUID Partition Table — not included offline">GUID Partition Table</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_array" title="Disk array — not included offline">Disk array</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_image" title="Disk image — not included offline">Disk image</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_mirroring" title="Disk mirroring — not included offline">Disk mirroring</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_aggregation" title="Disk aggregation — not included offline">Disk aggregation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_partitioning" title="Disk partitioning — not included offline">Disk partitioning</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_segmentation" title="Memory segmentation — not included offline">Memory segmentation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Locality_of_reference" title="Locality of reference — not included offline">Locality of reference</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Logical_disk" title="Logical disk — not included offline">Logical disk</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Storage_virtualization" title="Storage virtualization — not included offline">Storage virtualization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Virtual_memory" title="Virtual memory — not included offline">Virtual memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory-mapped_file" title="Memory-mapped file — not included offline">Memory-mapped file</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Software_entropy" title="Software entropy — not included offline">Software entropy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Software_rot" title="Software rot — not included offline">Software rot</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/In-memory_database" title="In-memory database — not included offline">In-memory database</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/In-memory_processing" title="In-memory processing — not included offline">In-memory processing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Persistence_(computer_science)" title="Persistence (computer science) — not included offline">Persistence (computer science)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Persistent_data_structure" title="Persistent data structure — not included offline">Persistent data structure</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RAID" title="RAID — not included offline">RAID</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Non-RAID_drive_architectures" title="Non-RAID drive architectures — not included offline">Non-RAID drive architectures</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_paging" title="Memory paging — not included offline">Memory paging</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bank_switching" title="Bank switching — not included offline">Bank switching</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Grid_computing" title="Grid computing — not included offline">Grid computing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cloud_computing" title="Cloud computing — not included offline">Cloud computing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cloud_storage" title="Cloud storage — not included offline">Cloud storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fog_computing" title="Fog computing — not included offline">Fog computing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Edge_computing" title="Edge computing — not included offline">Edge computing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dew_computing" title="Dew computing — not included offline">Dew computing</a></li>
+<li>The law</li>
+<li>Martiels law</li></ul></div></div></td>
+</tr><tr><th class="sidebar-heading">
+<a class="online" href="https://en.wikipedia.org/wiki/Volatile_memory" title="Volatile memory — not included offline">Volatile</a></th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)"><a class="online" href="https://en.wikipedia.org/wiki/Random-access_memory" title="Random-access memory — not included offline">RAM</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Cache_(computing)#HARDWARE" title="Cache (computing) — not included offline">Hardware cache</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/CPU_cache" title="CPU cache — not included offline">CPU cache</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Scratchpad_memory" title="Scratchpad memory — not included offline">Scratchpad memory</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dynamic_random-access_memory" title="Dynamic random-access memory — not included offline">DRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/EDRAM" title="EDRAM — not included offline">eDRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory" title="Synchronous dynamic random-access memory — not included offline">SDRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory#Synchronous_Graphics_RAM_(SGRAM)" title="Synchronous dynamic random-access memory — not included offline">SGRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DDR_SDRAM" title="DDR SDRAM — not included offline">DDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GDDR_SDRAM" title="GDDR SDRAM — not included offline">GDDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/LPDDR" title="LPDDR — not included offline">LPDDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quad_Data_Rate_SRAM" title="Quad Data Rate SRAM — not included offline">QDRSRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dynamic_random-access_memory#Extended_data_out_DRAM" title="Dynamic random-access memory — not included offline">EDO DRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/XDR_DRAM" title="XDR DRAM — not included offline">XDR DRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RDRAM" title="RDRAM — not included offline">RDRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory" title="High Bandwidth Memory — not included offline">HBM</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Static_random-access_memory" title="Static random-access memory — not included offline">SRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/1T-SRAM" title="1T-SRAM — not included offline">1T-SRAM</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resistive_random-access_memory" title="Resistive random-access memory — not included offline">ReRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_memory" title="Quantum memory — not included offline">QRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Content-addressable_memory" title="Content-addressable memory — not included offline">Content-addressable memory</a> (CAM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computational_RAM" title="Computational RAM — not included offline">Computational RAM</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Video_random_access_memory" title="Video random access memory — not included offline">VRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dual-ported_RAM" title="Dual-ported RAM — not included offline">Dual-ported RAM</a>
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Video_RAM_(dual-ported_DRAM)" title="Video RAM (dual-ported DRAM) — not included offline">Video RAM (dual-ported DRAM)</a></li></ul></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)">Historical</div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li>DC3MWCP (1946–1947)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delay-line_memory" title="Delay-line memory — not included offline">Delay-line memory</a> (1947)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mellon_optical_memory" title="Mellon optical memory — not included offline">Mellon optical memory</a> (1951)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Selectron_tube" title="Selectron tube — not included offline">Selectron tube</a> (1952)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dekatron" title="Dekatron — not included offline">Dekatron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/T-RAM" title="T-RAM — not included offline">T-RAM</a> (2009)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Z-RAM" title="Z-RAM — not included offline">Z-RAM</a> (2002–2010)</li></ul></div></div></td>
+</tr><tr><th class="sidebar-heading">
+<a class="online" href="https://en.wikipedia.org/wiki/Non-volatile_memory" title="Non-volatile memory — not included offline">Non-volatile</a></th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)"><a class="online" href="https://en.wikipedia.org/wiki/Read-only_memory" title="Read-only memory — not included offline">ROM</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Diode_matrix" title="Diode matrix — not included offline">Diode matrix</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Read-only_memory#Factory-programmed" title="Read-only memory — not included offline">MROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Programmable_ROM" title="Programmable ROM — not included offline">PROM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/EPROM" title="EPROM — not included offline">EPROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EEPROM</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ROM_cartridge" title="ROM cartridge — not included offline">ROM cartridge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Solid-state_storage" title="Solid-state storage — not included offline">Solid-state storage</a> (SSS)
+<ul><li><a href="Flash_memory.html" title="Flash memory">Flash memory</a> is used in:</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Solid-state_drive" title="Solid-state drive — not included offline">Solid-state drive</a> (SSD)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Solid-state_hybrid_drive" title="Solid-state hybrid drive — not included offline">Solid-state hybrid drive</a> (SSHD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/USB_flash_drive" title="USB flash drive — not included offline">USB flash drive</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IBM_FlashSystem" title="IBM FlashSystem — not included offline">IBM FlashSystem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Flash_Core_Module" title="Flash Core Module — not included offline">Flash Core Module</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_card" title="Memory card — not included offline">Memory card</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Memory_Stick" title="Memory Stick — not included offline">Memory Stick</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CompactFlash" title="CompactFlash — not included offline">CompactFlash</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PC_Card" title="PC Card — not included offline">PC Card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MultiMediaCard" title="MultiMediaCard — not included offline">MultiMediaCard</a></li>
+<li><a href="SD_card.html" title="SD card">SD card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SIM_card" title="SIM card — not included offline">SIM card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SmartMedia" title="SmartMedia — not included offline">SmartMedia</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_Flash_Storage" title="Universal Flash Storage — not included offline">Universal Flash Storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SxS" title="SxS — not included offline">SxS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MicroP2" title="MicroP2 — not included offline">MicroP2</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/XQD_card" title="XQD card — not included offline">XQD card</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Programmable_metallization_cell" title="Programmable metallization cell — not included offline">Programmable metallization cell</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)"><a class="online" href="https://en.wikipedia.org/wiki/Non-volatile_random-access_memory" title="Non-volatile random-access memory — not included offline">NVRAM</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Memistor" title="Memistor — not included offline">Memistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memristor" title="Memristor — not included offline">Memristor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase-change_memory" title="Phase-change memory — not included offline">PCM</a> (<a class="online" href="https://en.wikipedia.org/wiki/3D_XPoint" title="3D XPoint — not included offline">3D XPoint</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetoresistive_RAM" title="Magnetoresistive RAM — not included offline">MRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrochemical_RAM" title="Electrochemical RAM — not included offline">Electrochemical RAM</a> (ECRAM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nano-RAM" title="Nano-RAM — not included offline">Nano-RAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Programmable_metallization_cell" title="Programmable metallization cell — not included offline">CBRAM</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)">Early-stage <a class="online" href="https://en.wikipedia.org/wiki/Non-volatile_random-access_memory" title="Non-volatile random-access memory — not included offline">NVRAM</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Ferroelectric_RAM" title="Ferroelectric RAM — not included offline">FeRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resistive_random-access_memory" title="Resistive random-access memory — not included offline">ReRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fe_FET" title="Fe FET — not included offline">FeFET memory</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)"><a class="online" href="https://en.wikipedia.org/wiki/Analog_recording" title="Analog recording — not included offline">Analog recording</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Phonograph_cylinder" title="Phonograph cylinder — not included offline">Phonograph cylinder</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phonograph_record" title="Phonograph record — not included offline">Phonograph record</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadruplex_videotape" title="Quadruplex videotape — not included offline">Quadruplex videotape</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vision_Electronic_Recording_Apparatus" title="Vision Electronic Recording Apparatus — not included offline">Vision Electronic Recording Apparatus</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magnetic_recording" title="Magnetic recording — not included offline">Magnetic recording</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_storage" title="Magnetic storage — not included offline">Magnetic storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_tape" title="Magnetic tape — not included offline">Magnetic tape</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic-tape_data_storage" title="Magnetic-tape data storage — not included offline">Magnetic-tape data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tape_drive" title="Tape drive — not included offline">Tape drive</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tape_library" title="Tape library — not included offline">Tape library</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Data_Storage" title="Digital Data Storage — not included offline">Digital Data Storage</a> (DDS)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Videotape" title="Videotape — not included offline">Videotape</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cassette_tape" title="Cassette tape — not included offline">Cassette tape</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_Tape-Open" title="Linear Tape-Open — not included offline">Linear Tape-Open</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Betamax" title="Betamax — not included offline">Betamax</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/8_mm_video_format" title="8 mm video format — not included offline">8 mm video format</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DV_(video_format)" title="DV (video format) — not included offline">DV</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MiniDV" title="MiniDV — not included offline">MiniDV</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MicroMV" title="MicroMV — not included offline">MicroMV</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/U-matic" title="U-matic — not included offline">U-matic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VHS" title="VHS — not included offline">VHS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/S-VHS" title="S-VHS — not included offline">S-VHS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VHS-C" title="VHS-C — not included offline">VHS-C</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/D-VHS" title="D-VHS — not included offline">D-VHS</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hard_disk_drive" title="Hard disk drive — not included offline">Hard disk drive</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)"><a class="online" href="https://en.wikipedia.org/wiki/Optical_storage" title="Optical storage — not included offline">Optical</a></div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/3D_optical_data_storage" title="3D optical data storage — not included offline">3D optical data storage</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Optical_disc" title="Optical disc — not included offline">Optical disc</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/LaserDisc" title="LaserDisc — not included offline">LaserDisc</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Compact_Disc_Digital_Audio" title="Compact Disc Digital Audio — not included offline">Compact Disc Digital Audio</a> (CDDA)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Compact_disc" title="Compact disc — not included offline">CD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD_Video" title="CD Video — not included offline">CD Video</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD-R" title="CD-R — not included offline">CD-R</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD-RW" title="CD-RW — not included offline">CD-RW</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Video_CD" title="Video CD — not included offline">Video CD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Super_Video_CD" title="Super Video CD — not included offline">Super Video CD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mini_CD" title="Mini CD — not included offline">Mini CD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nintendo_optical_discs" title="Nintendo optical discs — not included offline">Nintendo optical discs</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD-ROM" title="CD-ROM — not included offline">CD-ROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hyper_CD-ROM" title="Hyper CD-ROM — not included offline">Hyper CD-ROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD" title="DVD — not included offline">DVD</a></li>
+<li><a class="online" href='https://en.wikipedia.org/wiki/DVD_recordable#DVD+R_and_DVD+RW_(DVD_"plus")' title="DVD recordable — not included offline">DVD+R</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD-Video" title="DVD-Video — not included offline">DVD-Video</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD_card" title="DVD card — not included offline">DVD card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD-RAM" title="DVD-RAM — not included offline">DVD-RAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MiniDVD" title="MiniDVD — not included offline">MiniDVD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HD_DVD" title="HD DVD — not included offline">HD DVD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray" title="Blu-ray — not included offline">Blu-ray</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ultra_HD_Blu-ray" title="Ultra HD Blu-ray — not included offline">Ultra HD Blu-ray</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Holographic_Versatile_Disc" title="Holographic Versatile Disc — not included offline">Holographic Versatile Disc</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Write_once_read_many" title="Write once read many — not included offline">WORM</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)">In development</div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Programmable_metallization_cell" title="Programmable metallization cell — not included offline">CBRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Racetrack_memory" title="Racetrack memory — not included offline">Racetrack memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nano-RAM" title="Nano-RAM — not included offline">NRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Millipede_memory" title="Millipede memory — not included offline">Millipede memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrochemical_RAM" title="Electrochemical RAM — not included offline">ECRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Patterned_media" title="Patterned media — not included offline">Patterned media</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Holographic_data_storage" title="Holographic data storage — not included offline">Holographic data storage</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Electronic_quantum_holography" title="Electronic quantum holography — not included offline">Electronic quantum holography</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/5D_optical_data_storage" title="5D optical data storage — not included offline">5D optical data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DNA_digital_data_storage" title="DNA digital data storage — not included offline">DNA digital data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_memory" title="Universal memory — not included offline">Universal memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Time_crystal" title="Time crystal — not included offline">Time crystal</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_memory" title="Quantum memory — not included offline">Quantum memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/UltraRAM" title="UltraRAM — not included offline">UltraRAM</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="border-bottom: 1px solid #ccc; background: transparent; text-align: left;;color: var(--color-base)">Historical</div><div class="sidebar-list-content mw-collapsible-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Paper_data_storage" title="Paper data storage — not included offline">Paper data storage</a> (1725)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Punched_card" title="Punched card — not included offline">Punched card</a> (1725)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Punched_tape" title="Punched tape — not included offline">Punched tape</a> (1725)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plugboard" title="Plugboard — not included offline">Plugboard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drum_memory" title="Drum memory — not included offline">Drum memory</a> (1932)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic-core_memory" title="Magnetic-core memory — not included offline">Magnetic-core memory</a> (1949)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plated-wire_memory" title="Plated-wire memory — not included offline">Plated-wire memory</a> (1957)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Core_rope_memory" title="Core rope memory — not included offline">Core rope memory</a> (1960s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thin-film_memory" title="Thin-film memory — not included offline">Thin-film memory</a> (1962)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_pack" title="Disk pack — not included offline">Disk pack</a> (1962)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Twistor_memory" title="Twistor memory — not included offline">Twistor memory</a> (~1968)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bubble_memory" title="Bubble memory — not included offline">Bubble memory</a> (~1970)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floppy_disk" title="Floppy disk — not included offline">Floppy disk</a> (1971)</li></ul></div></div></td>
+</tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p><b>Data storage</b> is the recording (storing) of <a class="online" href="https://en.wikipedia.org/wiki/Information" title="Information — not included offline">information</a> (<a class="online" href="https://en.wikipedia.org/wiki/Data" title="Data — not included offline">data</a>) in a <b>storage medium</b>. <a href="Handwriting.html" title="Handwriting">Handwriting</a>, <a class="online" href="https://en.wikipedia.org/wiki/Phonograph_record" title="Phonograph record — not included offline">phonographic</a> recording, <a class="online" href="https://en.wikipedia.org/wiki/Magnetic_tape" title="Magnetic tape — not included offline">magnetic tape</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Optical_disc" title="Optical disc — not included offline">optical discs</a> are all examples of storage media. Biological molecules such as <a class="online" href="https://en.wikipedia.org/wiki/RNA" title="RNA — not included offline">RNA</a> and <a class="online" href="https://en.wikipedia.org/wiki/DNA" title="DNA — not included offline">DNA</a> are considered by some as data storage.<sup class="reference" id="cite_ref-rna_1-1"><a href="#cite_note-rna-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup> Recording may be accomplished with virtually any form of <a href="Energy.html" title="Energy">energy</a>. Electronic data storage requires electrical power to store and retrieve data. 
+</p><p>Data stored in a digital, machine-readable medium is called <i>digital data</i>. Computer data storage is one of the core functions of a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/General-purpose_computer" title="General-purpose computer — not included offline">general-purpose computer</a>. <a class="online" href="https://en.wikipedia.org/wiki/Electronic_document" title="Electronic document — not included offline">Electronic documents</a> can be stored in much less space than paper <a class="online" href="https://en.wikipedia.org/wiki/Document" title="Document — not included offline">documents</a>.<sup class="reference" id="cite_ref-3"><a href="#cite_note-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup> <a class="online" href="https://en.wikipedia.org/wiki/Barcode" title="Barcode — not included offline">Barcodes</a> and <a class="online" href="https://en.wikipedia.org/wiki/Magnetic_ink_character_recognition" title="Magnetic ink character recognition — not included offline">magnetic ink character recognition</a> (MICR) are two ways of recording machine-readable data on paper.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Recording_media">Recording media</h2></div>
+<p>A recording medium is physical material that holds information. Newly created information is distributed and can be stored in four storage media–print, film, magnetic, and optical–and seen or heard in four information flows–telephone, radio, TV, and the Internet<sup class="reference" id="cite_ref-Berk2003_4-0"><a href="#cite_note-Berk2003-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup> as well as being observed directly. Digital information is stored on <a class="online" href="https://en.wikipedia.org/wiki/Electronic_media" title="Electronic media — not included offline">electronic media</a> in many different <a class="online" href="https://en.wikipedia.org/wiki/Recording_format" title="Recording format — not included offline">recording formats</a>.
+</p><p>With <a class="online" href="https://en.wikipedia.org/wiki/Electronic_media" title="Electronic media — not included offline">electronic media</a>, the data and the recording media are sometimes referred to as "software" despite the more common use of the word to describe <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Computer_software" title="Computer software — not included offline">computer software</a>. With (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Media_(arts)" title="Media (arts) — not included offline">traditional art</a>) static media, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Art_materials" title="Art materials — not included offline">art materials</a> such as <a class="online" href="https://en.wikipedia.org/wiki/Crayon" title="Crayon — not included offline">crayons</a> may be considered both equipment and medium as the wax, charcoal or chalk material from the equipment becomes part of the surface of the medium.
+</p><p>Some recording media may be temporary, either by design or by nature. <a class="online" href="https://en.wikipedia.org/wiki/Volatile_organic_compound" title="Volatile organic compound — not included offline">Volatile organic compounds</a> may be used to purposely make data expire over time or to reduce environmental impact. Data such as <a class="online" href="https://en.wikipedia.org/wiki/Smoke_signal" title="Smoke signal — not included offline">smoke signals</a> or <a class="online" href="https://en.wikipedia.org/wiki/Skywriting" title="Skywriting — not included offline">skywriting</a> are temporary by nature. Depending on the volatility, a <a class="online" href="https://en.wikipedia.org/wiki/Gas" title="Gas — not included offline">gas</a> (e.g., <a class="online" href="https://en.wikipedia.org/wiki/Atmosphere" title="Atmosphere — not included offline">atmosphere</a>, <a class="online" href="https://en.wikipedia.org/wiki/Smoke" title="Smoke — not included offline">smoke</a>) or a liquid surface such as a lake would be considered a temporary recording medium, if it could be considered a recording medium at all.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Global_capacity,_digitization,_and_trends"><span id="Global_capacity.2C_digitization.2C_and_trends"></span>Global capacity, digitization, and trends</h2></div>
+<p>A 2003 <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/UC_Berkeley" title="UC Berkeley — not included offline">UC Berkeley</a> report estimated that about five <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Exabyte" title="Exabyte — not included offline">exabytes</a> of new information were produced in 2002 and that 92% of this data was stored on magnetic media (primarily hard disk drives). This was about twice the data produced in 1999.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup> The amount of data transmitted over <a class="mw-redirect" href="Telecommunications.html" title="Telecommunications system">telecommunications systems</a> in 2002 was nearly 18 exabytes—three and a half times more than was recorded on non-volatile storage. Telephone calls constituted 98% of the telecommunicated information in 2002. The researchers' highest estimate for the growth rate of newly stored information (uncompressed) was more than 30% per year.
+</p><p>In a more limited study, the <a class="online" href="https://en.wikipedia.org/wiki/International_Data_Corporation" title="International Data Corporation — not included offline">International Data Corporation</a> estimated that the total amount of digital data in 2007 was 281 exabytes and that the total amount of digital data produced exceeded the global storage capacity for the first time.<sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup>
+</p><p>A 2011 article in <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Science_magazine" title="Science magazine — not included offline">Science</a></i> estimated that the year 2002 was the beginning of the digital age for information storage: an age in which more information is stored on digital storage devices than on analog storage devices.<sup class="reference" id="cite_ref-HilbertLopez2011_7-0"><a href="#cite_note-HilbertLopez2011-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> In 1986, approximately 1% of the world's capacity to store information was in digital format; this grew to 3% by 1993, to 25% by 2000, and to 94% by 2007. These figures correspond to less than three compressed <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Exabytes" title="Exabytes — not included offline">exabytes</a> in 1986, and 295 <a href="Data_compression.html" title="Data compression">compressed</a> exabytes in 2007.<sup class="reference" id="cite_ref-HilbertLopez2011_7-1"><a href="#cite_note-HilbertLopez2011-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> The quantity of digital storage doubled roughly every three to four years.<sup class="reference" id="cite_ref-Hilbertvideo2011_8-0"><a href="#cite_note-Hilbertvideo2011-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>
+</p><p>It is estimated that around 120 zettabytes of data will be generated in 2023, an increase of 60x from 2010, and that it will increase to 181 zettabytes generated in 2025.<sup class="reference" id="cite_ref-9"><a href="#cite_note-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Mass_storage">Mass storage</h2></div>
+<div class="excerpt-block"><style data-mw-deduplicate="TemplateStyles:r1353838603">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .excerpt-hat .mw-editsection-like{font-style:normal}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable dablink excerpt-hat selfref" role="note">This section is an excerpt from <a class="online" href="https://en.wikipedia.org/wiki/Mass_storage" title="Mass storage — not included offline">Mass storage</a>.<span class="mw-editsection-like"><span class="mw-editsection-bracket">[</span><a class="external text online" data-mw-original-href="//en.wikipedia.org/w/index.php?title=Mass_storage&amp;action=edit" href="https://en.wikipedia.org/w/index.php?title=Mass_storage&amp;action=edit">edit</a><span class="mw-editsection-bracket">]</span></span></div><div class="excerpt">
+<p>In <a class="online" href="https://en.wikipedia.org/wiki/Computing" title="Computing — not included offline">computing</a>, <a class="online" href="https://en.wikipedia.org/wiki/Mass_storage" title="Mass storage — not included offline">mass storage</a> refers to the storage of large amounts of <a class="online" href="https://en.wikipedia.org/wiki/Data" title="Data — not included offline">data</a> in a <a class="online" href="https://en.wikipedia.org/wiki/Persistence_(computer_science)" title="Persistence (computer science) — not included offline">persisting</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Machine-readable_data" title="Machine-readable data — not included offline">machine-readable</a> fashion.  In general, the term <i>mass</i> in <i>mass storage</i> is used to mean <i>large</i> in relation to contemporaneous hard disk drives, but it has also been used to mean <i>large</i> relative to the size of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Primary_memory" title="Primary memory — not included offline">primary memory</a> as for example with <a class="online" href="https://en.wikipedia.org/wiki/Floppy_disk" title="Floppy disk — not included offline">floppy disks</a> on <a class="online" href="https://en.wikipedia.org/wiki/Personal_computer" title="Personal computer — not included offline">personal computers</a>.
+</p><p>Devices and/or systems that have been described as mass storage include <a class="online" href="https://en.wikipedia.org/wiki/Tape_library" title="Tape library — not included offline">tape libraries</a>, <a class="online" href="https://en.wikipedia.org/wiki/RAID" title="RAID — not included offline">RAID</a> systems, and a variety of computer drives such as <a class="online" href="https://en.wikipedia.org/wiki/Hard_disk_drive" title="Hard disk drive — not included offline">hard disk drives</a> (HDDs), <a class="online" href="https://en.wikipedia.org/wiki/Magnetic_tape" title="Magnetic tape — not included offline">magnetic tape</a> drives, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magneto-optical_disc" title="Magneto-optical disc — not included offline">magneto-optical disc</a> drives, <a class="online" href="https://en.wikipedia.org/wiki/Optical_disc" title="Optical disc — not included offline">optical disc</a> drives, <a class="online" href="https://en.wikipedia.org/wiki/Memory_card" title="Memory card — not included offline">memory cards</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Solid-state_drive" title="Solid-state drive — not included offline">solid-state drives</a> (SSDs). It also includes experimental forms like <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Holographic_memory" title="Holographic memory — not included offline">holographic memory</a>. Mass storage includes devices with <a class="online" href="https://en.wikipedia.org/wiki/Removable_media" title="Removable media — not included offline">removable</a> and non-removable media.<sup class="reference" id="cite_ref-Mass_storage_PCMag-Encycl_10-0"><a href="#cite_note-Mass_storage_PCMag-Encycl-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-Mass_storage_Sterling-2018-ch17_11-0"><a href="#cite_note-Mass_storage_Sterling-2018-ch17-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup> It does not include <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Random_access_memory" title="Random access memory — not included offline">random access memory</a> (RAM).
+</p><p>There are two broad classes of mass storage: local data in devices such as <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Smartphones" title="Smartphones — not included offline">smartphones</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Computers" title="Computers — not included offline">computers</a>, and enterprise servers and data centers for the cloud. For local storage, SSDs are on the way to replacing HDDs. Considering the mobile segment from phones to notebooks, the majority of systems today is based on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/NAND_Flash" title="NAND Flash — not included offline">NAND Flash</a>. As for Enterprise and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_centers" title="Data centers — not included offline">data centers</a>, storage tiers have established using a mix of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SSD" title="SSD — not included offline">SSD</a> and <a class="online" href="https://en.wikipedia.org/wiki/Hard_disk_drive" title="Hard disk drive — not included offline">HDD</a>.<sup class="reference" id="cite_ref-12"><a href="#cite_note-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup>
+</p>
+</div></div>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1184024115">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .div-col{margin-top:0.3em;column-width:30em}.mw-parser-output .div-col-small{font-size:90%}.mw-parser-output .div-col-rules{column-rule:1px solid #aaa}.mw-parser-output .div-col dl,.mw-parser-output .div-col ol,.mw-parser-output .div-col ul{margin-top:0}.mw-parser-output .div-col li,.mw-parser-output .div-col dd{page-break-inside:avoid;break-inside:avoid-column}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="div-col" style="column-width: 20em;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Archival_science" title="Archival science — not included offline">Archival science</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Blank_media_tax" title="Blank media tax — not included offline">Blank media tax</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage" title="Computer data storage — not included offline">Computer data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_memory" title="Computer memory — not included offline">Computer memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Content_format" title="Content format — not included offline">Content format</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_retention" title="Data retention — not included offline">Data retention</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_transmission" title="Data transmission — not included offline">Data transmission</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_dark_age" title="Digital dark age — not included offline">Digital dark age</a></li>
+<li><a href="Digital_preservation.html" title="Digital preservation">Digital preservation</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Digital_Revolution" title="Digital Revolution — not included offline">Digital Revolution</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disaggregated_storage" title="Disaggregated storage — not included offline">Disaggregated storage</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Disk_drive_performance_characteristics" title="Disk drive performance characteristics — not included offline">Disk drive performance characteristics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Disk_storage" title="Disk storage — not included offline">Disk storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Distributed_block_storage" title="Distributed block storage — not included offline">Distributed block storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electronic_quantum_holography" title="Electronic quantum holography — not included offline">Electronic quantum holography</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/External_storage" title="External storage — not included offline">External storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Flip-flop_(electronics)" title="Flip-flop (electronics) — not included offline">Flip-flop (electronics)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Format_war" title="Format war — not included offline">Format war</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fuzzy_bit" title="Fuzzy bit — not included offline">Fuzzy bit</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_Age" title="Information Age — not included offline">Information Age</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IOPS" title="IOPS — not included offline">IOPS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Library" title="Library — not included offline">Library</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_tape" title="Magnetic tape — not included offline">Magnetic tape</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Media_(communication)" title="Media (communication) — not included offline">Media (communication)</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Media_controls" title="Media controls — not included offline">Media controls</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Medium_format_(film)" title="Medium format (film) — not included offline">Medium format (film)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memristor" title="Memristor — not included offline">Memristor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nanodot" title="Nanodot — not included offline">Nanodot</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plant-based_digital_data_storage" title="Plant-based digital data storage — not included offline">Plant-based digital data storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Random_access" title="Random access — not included offline">Random access</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Recording_format" title="Recording format — not included offline">Recording format</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor_memory" title="Semiconductor memory — not included offline">Semiconductor memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Software-defined_storage" title="Software-defined storage — not included offline">Software-defined storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Visual_arts" title="Visual arts — not included offline">Visual arts</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Volatile_memory" title="Volatile memory — not included offline">Volatile memory</a></li></ul></div>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-rna-1"><span class="mw-cite-backlink">^ <a href="#cite_ref-rna_1-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-rna_1-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation journal cs1" id="CITEREFGilbert1986"><a class="online" href="https://en.wikipedia.org/wiki/Walter_Gilbert" title="Walter Gilbert — not included offline">Gilbert, Walter</a> (Feb 1986). <a class="external text online" href="https://doi.org/10.1038%2F319618a0" rel="nofollow">"The RNA World"</a>. <i><a class="online" href="https://en.wikipedia.org/wiki/Nature_(journal)" title="Nature (journal) — not included offline">Nature</a></i>. <b>319</b> (6055): 618. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/1986Natur.319..618G" rel="nofollow">1986Natur.319..618G</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://doi.org/10.1038%2F319618a0" rel="nofollow">10.1038/319618a0</a></span>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:8026658" rel="nofollow">8026658</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Nature&amp;rft.atitle=The+RNA+World&amp;rft.volume=319&amp;rft.issue=6055&amp;rft.pages=618&amp;rft.date=1986-02&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A8026658%23id-name%3DS2CID&amp;rft_id=info%3Adoi%2F10.1038%2F319618a0&amp;rft_id=info%3Abibcode%2F1986Natur.319..618G&amp;rft.aulast=Gilbert&amp;rft.aufirst=Walter&amp;rft_id=https%3A%2F%2Fdoi.org%2F10.1038%252F319618a0&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFHubert2021">Hubert, Bert (9 January 2021). <a class="external text online" href="https://berthub.eu/articles/posts/amazing-dna/" rel="nofollow">"DNA seen through the eyes of a coder"</a><span class="reference-accessdate">. Retrieved <span class="nowrap">12 September</span> 2022</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=DNA+seen+through+the+eyes+of+a+coder&amp;rft.date=2021-01-09&amp;rft.aulast=Hubert&amp;rft.aufirst=Bert&amp;rft_id=https%3A%2F%2Fberthub.eu%2Farticles%2Fposts%2Famazing-dna%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFRotenstreich">Rotenstreich, Shmuel. <a class="external text online" href="https://web.archive.org/web/20200220013803/https://www2.seas.gwu.edu/~shmuel/WORK/Differences/Chapter%203%20-%20Sources.pdf" rel="nofollow">"The Difference between Electronic and Paper Documents"</a> <span class="cs1-format">(PDF)</span>. <i><a class="online" href="https://en.wikipedia.org/wiki/George_Washington_University" title="George Washington University — not included offline">George Washington University</a></i>. Archived from <a class="external text online" href="https://www.seas.gwu.edu/~shmuel/WORK/Differences/Chapter%203%20-%20Sources.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 20 February 2020<span class="reference-accessdate">. Retrieved <span class="nowrap">12 April</span> 2016</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=George+Washington+University&amp;rft.atitle=The+Difference+between+Electronic+and+Paper+Documents&amp;rft.aulast=Rotenstreich&amp;rft.aufirst=Shmuel&amp;rft_id=https%3A%2F%2Fwww.seas.gwu.edu%2F~shmuel%2FWORK%2FDifferences%2FChapter%25203%2520-%2520Sources.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-Berk2003-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-Berk2003_4-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFLymanVarian2003">Lyman, Peter; Varian, Hal R. (October 23, 2003). <a class="external text online" href="https://web.archive.org/web/20171208212331/http://groups.ischool.berkeley.edu/archive/how-much-info-2003/printable_report.pdf" rel="nofollow">"HOW MUCH INFORMATION 2003?"</a> <span class="cs1-format">(PDF)</span>. UC Berkeley, School of Information Management and Systems. Archived from <a class="external text online" href="http://groups.ischool.berkeley.edu/archive/how-much-info-2003/" rel="nofollow">the original</a> on December 8, 2017<span class="reference-accessdate">. Retrieved <span class="nowrap">November 25,</span> 2017</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=HOW+MUCH+INFORMATION+2003%3F&amp;rft.pub=UC+Berkeley%2C+School+of+Information+Management+and+Systems&amp;rft.date=2003-10-23&amp;rft.aulast=Lyman&amp;rft.aufirst=Peter&amp;rft.au=Varian%2C+Hal+R.&amp;rft_id=http%3A%2F%2Fgroups.ischool.berkeley.edu%2Farchive%2Fhow-much-info-2003%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFMaclay2003">Maclay, Kathleen (28 October 2003). <a class="external text online" href="https://www.berkeley.edu/news/media/releases/2003/10/28_information.shtml" rel="nofollow">"Amount of new information doubled in last three years, UC Berkeley study finds"</a>. <i><a class="online" href="https://en.wikipedia.org/wiki/University_of_California,_Berkeley" title="University of California, Berkeley — not included offline">University of California, Berkeley</a></i><span class="reference-accessdate">. Retrieved <span class="nowrap">2022-09-07</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=University+of+California%2C+Berkeley&amp;rft.atitle=Amount+of+new+information+doubled+in+last+three+years%2C+UC+Berkeley+study+finds&amp;rft.date=2003-10-28&amp;rft.aulast=Maclay&amp;rft.aufirst=Kathleen&amp;rft_id=https%3A%2F%2Fwww.berkeley.edu%2Fnews%2Fmedia%2Freleases%2F2003%2F10%2F28_information.shtml&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFTheirer2008">Theirer, Adam (14 March 2008). <a class="external text online" href="https://techliberation.com/2008/03/14/idcs-diverse-exploding-digital-universe-report/" rel="nofollow">"IDC's "Diverse &amp; Exploding Digital Universe" report"</a><span class="reference-accessdate">. Retrieved <span class="nowrap">2008-03-14</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=IDC%27s+%22Diverse+%26+Exploding+Digital+Universe%22+report&amp;rft.date=2008-03-14&amp;rft.aulast=Theirer&amp;rft.aufirst=Adam&amp;rft_id=https%3A%2F%2Ftechliberation.com%2F2008%2F03%2F14%2Fidcs-diverse-exploding-digital-universe-report%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-HilbertLopez2011-7"><span class="mw-cite-backlink">^ <a href="#cite_ref-HilbertLopez2011_7-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-HilbertLopez2011_7-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFHilbertLópez2011">Hilbert, Martin; López, Priscila (2011). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="http://www.martinhilbert.net/WorldInfoCapacity.html/" rel="nofollow">"The World's Technological Capacity to Store, Communicate, and Compute Information"</a></span>. <i><a class="online" href="https://en.wikipedia.org/wiki/Science_(journal)" title="Science (journal) — not included offline">Science</a></i>. <b>332</b> (6025): <span class="nowrap">60–</span>65. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/2011Sci...332...60H" rel="nofollow">2011Sci...332...60H</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://doi.org/10.1126%2Fscience.1200970" rel="nofollow">10.1126/science.1200970</a></span>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMID_(identifier)" title="PMID (identifier) — not included offline">PMID</a> <a class="external text online" href="https://pubmed.ncbi.nlm.nih.gov/21310967" rel="nofollow">21310967</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:206531385" rel="nofollow">206531385</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Science&amp;rft.atitle=The+World%27s+Technological+Capacity+to+Store%2C+Communicate%2C+and+Compute+Information&amp;rft.volume=332&amp;rft.issue=6025&amp;rft.pages=60-65&amp;rft.date=2011&amp;rft_id=info%3Adoi%2F10.1126%2Fscience.1200970&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A206531385%23id-name%3DS2CID&amp;rft_id=info%3Apmid%2F21310967&amp;rft_id=info%3Abibcode%2F2011Sci...332...60H&amp;rft.aulast=Hilbert&amp;rft.aufirst=Martin&amp;rft.au=L%C3%B3pez%2C+Priscila&amp;rft_id=http%3A%2F%2Fwww.martinhilbert.net%2FWorldInfoCapacity.html%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-Hilbertvideo2011-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-Hilbertvideo2011_8-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFHilbert2011">Hilbert, Martin (15 June 2011). <a class="external text online" href="https://web.archive.org/web/20120118072720/http://ideas.economist.com/video/giant-sifting-sound-0" rel="nofollow">"Video animation on The World's Technological Capacity to Store, Communicate, and Compute Information from 1986 to 2010"</a>. Archived from <a class="external text online" href="http://ideas.economist.com/video/giant-sifting-sound-0" rel="nofollow">the original</a> on 2012-01-18.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Video+animation+on+The+World%27s+Technological+Capacity+to+Store%2C+Communicate%2C+and+Compute+Information+from+1986+to+2010&amp;rft.date=2011-06-15&amp;rft.aulast=Hilbert&amp;rft.aufirst=Martin&amp;rft_id=http%3A%2F%2Fideas.economist.com%2Fvideo%2Fgiant-sifting-sound-0&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFDuarte2023">Duarte, Fabio (April 3, 2023). <a class="external text online" href="https://explodingtopics.com/blog/data-generated-per-day" rel="nofollow">"Amount of Data Created Daily (2023)"</a><span class="reference-accessdate">. Retrieved <span class="nowrap">August 28,</span> 2023</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Amount+of+Data+Created+Daily+%282023%29&amp;rft.date=2023-04-03&amp;rft.aulast=Duarte&amp;rft.aufirst=Fabio&amp;rft_id=https%3A%2F%2Fexplodingtopics.com%2Fblog%2Fdata-generated-per-day&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-Mass_storage_PCMag-Encycl-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-Mass_storage_PCMag-Encycl_10-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.pcmag.com/encyclopedia/term/46609/mass-storage" rel="nofollow">"Definition of: mass storage"</a>. <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PC_Magazine" title="PC Magazine — not included offline">PC Magazine</a></i>. Ziff Davis. <a class="external text online" href="https://web.archive.org/web/20160705151921/https://www.pcmag.com/encyclopedia/term/46609/mass-storage" rel="nofollow">Archived</a> from the original on 2016-07-05<span class="reference-accessdate">. Retrieved <span class="nowrap">2019-10-10</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=PC+Magazine&amp;rft.atitle=Definition+of%3A+mass+storage&amp;rft_id=https%3A%2F%2Fwww.pcmag.com%2Fencyclopedia%2Fterm%2F46609%2Fmass-storage&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-Mass_storage_Sterling-2018-ch17-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-Mass_storage_Sterling-2018-ch17_11-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFSterlingAndersonBrodowicz2018">Sterling, Thomas; Anderson, Matthew; Brodowicz, Maciej (2018). <a class="external text online" href="https://www.sciencedirect.com/science/article/pii/B9780124201583000174" rel="nofollow">"17 – Mass storage"</a>. <i>High performance computing</i>. Morgan Kaufmann (Elsevier). <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-12-420158-3</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=17+%E2%80%93+Mass+storage&amp;rft.btitle=High+performance+computing&amp;rft.pub=Morgan+Kaufmann+%28Elsevier%29&amp;rft.date=2018&amp;rft.isbn=978-0-12-420158-3&amp;rft.aulast=Sterling&amp;rft.aufirst=Thomas&amp;rft.au=Anderson%2C+Matthew&amp;rft.au=Brodowicz%2C+Maciej&amp;rft_id=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FB9780124201583000174&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></span>
+</li>
+<li id="cite_note-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-12">^</a></b></span> <span class="reference-text"><a class="external free online" href="https://www.hyperstone.com/en/NAND-Flash-is-displacing-hard-disk-drives-1249,12728.html" rel="nofollow">https://www.hyperstone.com/en/NAND-Flash-is-displacing-hard-disk-drives-1249,12728.html</a>, NAND Flash is displacing Hard Disk Drives, Retrieved 29. May 2018</span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation web cs1" id="CITEREFBennett1997">Bennett, John C. (1997). <a class="external text online" href="http://www.ukoln.ac.uk/services/papers/bl/jisc-npo50/bennet.html" rel="nofollow">"<span class="cs1-kern-left"></span>'JISC/NPO Studies on the Preservation of Electronic Materials: A Framework of Data Types and Formats, and Issues Affecting the Long Term Preservation of Digital Material"</a>. British Library Research and Innovation Report 50.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=%27JISC%2FNPO+Studies+on+the+Preservation+of+Electronic+Materials%3A+A+Framework+of+Data+Types+and+Formats%2C+and+Issues+Affecting+the+Long+Term+Preservation+of+Digital+Material&amp;rft.pub=British+Library+Research+and+Innovation+Report+50&amp;rft.date=1997&amp;rft.aulast=Bennett&amp;rft.aufirst=John+C.&amp;rft_id=http%3A%2F%2Fwww.ukoln.ac.uk%2Fservices%2Fpapers%2Fbl%2Fjisc-npo50%2Fbennet.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AData+storage"></span></li>
+<li><a class="external text online" href="http://www.computerhistory.org/storageengine/timeline/A" rel="nofollow">Timeline of Milestones in Storage Technology</a> at <a class="external text online" href="https://www.computerhistory.org/storageengine/" rel="nofollow">Computer History Museum</a></li>
+<li><a class="external text online" href="http://www.remosoftware.com/info/history-of-storage-from-cave-paintings-to-electrons/" rel="nofollow">History of Storage from Cave Paintings to Electrons</a></li>
+<li><a class="external text online" href="https://www.securedatarecovery.com/infographics/the-evolution-of-data-storage" rel="nofollow">The Evolution of Data Storage</a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Data4140" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Data4140" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Data" title="Data — not included offline">Data</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Information, data, and value</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Information" title="Information — not included offline">Information</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Metadata" title="Metadata — not included offline">Meta</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_type" title="Data type — not included offline">Type</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_structure" title="Data structure — not included offline">Structure</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_ecosystem" title="Data ecosystem — not included offline">Ecosystem</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_library" title="Data library — not included offline">Library</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_infrastructure" title="Data infrastructure — not included offline">Infrastructure</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Value_of_information" title="Value of information — not included offline">Value</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data categories and semantic structure</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Data categories</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Master_data" title="Master data — not included offline">Master data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Master_data_management" title="Master data management — not included offline">Master data management</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Reference_data" title="Reference data — not included offline">Reference data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Transaction_data" title="Transaction data — not included offline">Transaction data</a></li>
+<li>Analytical data</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Metadata" title="Metadata — not included offline">Metadata</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Code_(metadata)" title="Code (metadata) — not included offline">Code tables</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Controlled_vocabulary" title="Controlled vocabulary — not included offline">Controlled vocabulary</a></li>
+<li>Crosswalks</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_hierarchy" title="Data hierarchy — not included offline">Hierarchies</a></li>
+<li>Observation data</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dark_data" title="Dark data — not included offline">Dark data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Marketing_information_system" title="Marketing information system — not included offline">Trade and market data</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data management and governance</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_management" title="Data management — not included offline">Management</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_governance" title="Data governance — not included offline">Governance</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_cooperative" title="Data cooperative — not included offline">Cooperatives</a></li></ul></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_ethics" title="Data ethics — not included offline">Ethics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_steward" title="Data steward — not included offline">Stewardship</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_lineage" title="Data lineage — not included offline">Lineage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_curation" title="Data curation — not included offline">Curation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_localization" title="Data localization — not included offline">Localization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_preservation" title="Data preservation — not included offline">Preservation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_retention" title="Data retention — not included offline">Retention</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_publishing" title="Data publishing — not included offline">Publishing</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Open_data" title="Open data — not included offline">Open data</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Master_data_management" title="Master data management — not included offline">Master data management</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Reference_data" title="Reference data — not included offline">Reference data</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data quality, trust, and protection</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_quality" title="Data quality — not included offline">Quality</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_quality" title="Information quality — not included offline">Information quality</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_validation" title="Data validation — not included offline">Validation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_cleansing" title="Data cleansing — not included offline">Cleansing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_scrubbing" title="Data scrubbing — not included offline">Scrubbing</a></li>
+<li><a href="Data_integrity.html" title="Data integrity">Integrity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_privacy" title="Information privacy — not included offline">Protection (privacy)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_security" title="Data security — not included offline">Security</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_anonymization" title="Data anonymization — not included offline">Anonymization</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_de-identification" title="Data de-identification — not included offline">De-identification</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_re-identification" title="Data re-identification — not included offline">Re-identification</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_minimization" title="Data minimization — not included offline">Minimization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_erasure" title="Data erasure — not included offline">Erasure</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_remanence" title="Data remanence — not included offline">Remanence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_corruption" title="Data corruption — not included offline">Corruption</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_degradation" title="Data degradation — not included offline">Degradation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_loss" title="Data loss — not included offline">Loss</a></li>
+<li><a href="Data_recovery.html" title="Data recovery">Recovery</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Quality dimensions</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Accuracy</li>
+<li>Completeness</li>
+<li>Consistency</li>
+<li>Timeliness</li>
+<li>Validity</li>
+<li>Uniqueness</li>
+<li>Integrity</li>
+<li>Conformity</li>
+<li>Relevance</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data engineering and movement</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_engineering" title="Data engineering — not included offline">Engineering</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_integration" title="Data integration — not included offline">Integration</a></li>
+<li><a class="mw-selflink selflink">Storage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Extract,_transform,_load" title="Extract, transform, load — not included offline">ETL</a>/<a class="online" href="https://en.wikipedia.org/wiki/Extract,_load,_transform" title="Extract, load, transform — not included offline">ELT</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_extraction" title="Data extraction — not included offline">Extract</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_transformation" title="Data transformation — not included offline">Transform</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_loading" title="Data loading — not included offline">Load</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_migration" title="Data migration — not included offline">Migration</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_synchronization" title="Data synchronization — not included offline">Synchronization</a></li>
+<li><a href="Data_compression.html" title="Data compression">Compression</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_fusion" title="Data fusion — not included offline">Fusion</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_format_management" title="Data format management — not included offline">Format management</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data preparation and operations</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_acquisition" title="Data acquisition — not included offline">Acquisition</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_augmentation" title="Data augmentation — not included offline">Augmentation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_collection" title="Data collection — not included offline">Collection</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_annotation" title="Data annotation — not included offline">Annotation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_editing" title="Data editing — not included offline">Editing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_deduplication" title="Data deduplication — not included offline">Deduplication</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Data_pre-processing" title="Data pre-processing — not included offline">Pre-processing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_preparation" title="Data preparation — not included offline">Preparation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_processing" title="Data processing — not included offline">Processing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_reduction" title="Data reduction — not included offline">Reduction</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_redundancy" title="Data redundancy — not included offline">Redundancy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_wrangling" title="Data wrangling — not included offline">Wrangling/munging</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_scraping" title="Data scraping — not included offline">Scraping</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_rescue" title="Data rescue — not included offline">Rescue</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Analysis, science, and interpretation</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Big_data" title="Big data — not included offline">Big</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_analysis" title="Data analysis — not included offline">Analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_exploration" title="Data exploration — not included offline">Exploration</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_mining" title="Data mining — not included offline">Mining</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_science" title="Data science — not included offline">Science</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Topological_data_analysis" title="Topological data analysis — not included offline">Topological data analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_warehouse" title="Data warehouse — not included offline">Warehouse</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Business_intelligence" title="Business intelligence — not included offline">Business intelligence</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Data economy and exchange</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Data economy</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_sharing" title="Data sharing — not included offline">Sharing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Open_data" title="Open data — not included offline">Open data</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_philanthropy" title="Data philanthropy — not included offline">Philanthropy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_as_a_service" title="Data as a service — not included offline">Data as a service</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_broker" title="Data broker — not included offline">Data broker</a></li>
+<li>Responsible reuse</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Exchange, use, and public context</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_exhaust" title="Data exhaust — not included offline">Exhaust</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_farming" title="Data farming — not included offline">Farming</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_archaeology" title="Data archaeology — not included offline">Archaeology</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Distributed data, domains, and digital twins</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Data_mesh" title="Data mesh — not included offline">Data mesh</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_product" title="Data product — not included offline">Data product</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_domain" title="Data domain — not included offline">Data domains</a></li>
+<li>Data categories</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_twin" title="Digital twin — not included offline">Data digital twins</a></li>
+<li>Digital thread</li>
+<li>Operational twins</li>
+<li>Analytical twins</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Vendors and actors</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Data vendors</li>
+<li>Data technology vendors</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_as_a_service" title="Data as a service — not included offline">Data service providers</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_broker" title="Data broker — not included offline">Data brokers</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chief_data_officer" title="Chief data officer — not included offline">Chief data officers</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_professional" title="Information professional — not included offline">Information professionals</a></li>
+<li>Collibra</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Informatica" title="Informatica — not included offline">Informatica</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IBM" title="IBM — not included offline">IBM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SAP" title="SAP — not included offline">SAP</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oracle_Corporation" title="Oracle Corporation — not included offline">Oracle</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SAS_Institute" title="SAS Institute — not included offline">SAS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Qlik" title="Qlik — not included offline">Qlik</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Experian" title="Experian — not included offline">Experian</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alation" title="Alation — not included offline">Alation</a></li>
+<li>Ataccama</li>
+<li>Precisely</li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><span class="noviewer" typeof="mw:File"><span title="Category"></span></span> Category</li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Computer_files1586" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Computer_files1586" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Computer_file" title="Computer file — not included offline">Computer files</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Types</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Binary_file" title="Binary file — not included offline">Binary file</a> / <a class="online" href="https://en.wikipedia.org/wiki/Text_file" title="Text file — not included offline">text file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_file" title="Data file — not included offline">Data file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_format" title="File format — not included offline">File format</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/List_of_file_formats" title="List of file formats — not included offline">List of file formats</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_file_signatures" title="List of file signatures — not included offline">List of File signatures</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magic_number_(programming)" title="Magic number (programming) — not included offline">Magic number</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Open_file_format" title="Open file format — not included offline">Open file formats</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Proprietary_file_format" title="Proprietary file format — not included offline">Proprietary file formats</a></li></ul></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Metafile" title="Metafile — not included offline">Metafile</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sidecar_file" title="Sidecar file — not included offline">Sidecar file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sparse_file" title="Sparse file — not included offline">Sparse file</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Swap_file" title="Swap file — not included offline">Swap file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/System_file" title="System file — not included offline">System file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Temporary_file" title="Temporary file — not included offline">Temporary file</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zero-byte_file" title="Zero-byte file — not included offline">Zero-byte file</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Properties</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Filename" title="Filename — not included offline">Filename</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/8.3_filename" title="8.3 filename — not included offline">8.3 filename</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Long_filename" title="Long filename — not included offline">Long filename</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Filename_mangling" title="Filename mangling — not included offline">Filename mangling</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Filename_extension" title="Filename extension — not included offline">Filename extension</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/List_of_filename_extensions" title="List of filename extensions — not included offline">List of filename extensions</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_attribute" title="File attribute — not included offline">File attribute</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Extended_file_attributes" title="Extended file attributes — not included offline">Extended file attributes</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_size" title="File size — not included offline">File size</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory" title="Hidden file and hidden directory — not included offline">Hidden file / Hidden directory</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Organisation</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Directory_(computing)" title="Directory (computing) — not included offline">Directory/folder</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/NTFS_links" title="NTFS links — not included offline">NTFS links</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Temporary_folder" title="Temporary folder — not included offline">Temporary folder</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Directory_structure" title="Directory structure — not included offline">Directory structure</a></li>
+<li><a href="File_system.html" title="File system">File system</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard" title="Filesystem Hierarchy Standard — not included offline">Filesystem Hierarchy Standard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Grid_file_system" title="Grid file system — not included offline">Grid file system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semantic_file_system" title="Semantic file system — not included offline">Semantic file system</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Path_(computing)" title="Path (computing) — not included offline">Path</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/File_operation" title="File operation — not included offline">Operations</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Open_(system_call)" title="Open (system call) — not included offline">Open</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Close_(system_call)" title="Close (system call) — not included offline">Close</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Read_(system_call)" title="Read (system call) — not included offline">Read</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Write_(system_call)" title="Write (system call) — not included offline">Write</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Linking</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/File_descriptor" title="File descriptor — not included offline">File descriptor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hard_link" title="Hard link — not included offline">Hard link</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shortcut_(computing)" title="Shortcut (computing) — not included offline">Shortcut</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Alias_(Mac_OS)" title="Alias (Mac OS) — not included offline">Alias</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shadow_(OS/2)" title="Shadow (OS/2) — not included offline">Shadow</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Symbolic_link" title="Symbolic link — not included offline">Symbolic link</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Management</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Backup.html" title="Backup">Backup</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_comparison" title="File comparison — not included offline">File comparison</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_copying" title="File copying — not included offline">File copying</a></li>
+<li><a href="Data_compression.html" title="Data compression">Data compression</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_manager" title="File manager — not included offline">File manager</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Comparison_of_file_managers" title="Comparison of file managers — not included offline">Comparison of file managers</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_system_fragmentation" title="File system fragmentation — not included offline">File system fragmentation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File-system_permissions" title="File-system permissions — not included offline">File-system permissions</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_transfer" title="File transfer — not included offline">File transfer</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/File_sharing" title="File sharing — not included offline">File sharing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_synchronization" title="File synchronization — not included offline">File synchronization</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/File_verification" title="File verification — not included offline">File verification</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Magnetic_storage_media592" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Magnetic_storage_media592" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_storage" title="Magnetic storage — not included offline">Magnetic storage</a> media</div></th></tr><tr><td class="navbox-list navbox-odd hlist" colspan="2" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Wire_recording" title="Wire recording — not included offline">Wire</a> (1898)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_tape" title="Magnetic tape — not included offline">Tape</a> (1928)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drum_memory" title="Drum memory — not included offline">Drum</a> (1932)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic-core_memory" title="Magnetic-core memory — not included offline">Ferrite core</a> (1949)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hard_disk_drive" title="Hard disk drive — not included offline">Hard disk</a> (1956)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magnetic_stripe_card" title="Magnetic stripe card — not included offline">Stripe card</a> (1956)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_ink_character_recognition" title="Magnetic ink character recognition — not included offline">MICR</a> (1956)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thin-film_memory" title="Thin-film memory — not included offline">Thin film</a> (1962)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NCR_CRAM" title="NCR CRAM — not included offline">CRAM</a> (1962)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Twistor_memory" title="Twistor memory — not included offline">Twistor</a> (~1968)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floppy_disk" title="Floppy disk — not included offline">Floppy disk</a> (1969)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bubble_memory" title="Bubble memory — not included offline">Bubble</a> (~1970)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory" title="Magnetoresistive random-access memory — not included offline">MRAM</a> (1995)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Racetrack_memory" title="Racetrack memory — not included offline">Racetrack</a> (2008)</li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Optical_storage_media1177" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Optical_storage_media1177" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Optical_storage" title="Optical storage — not included offline">Optical storage</a> media</div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray" title="Blu-ray — not included offline">Blu-ray</a> (2006)</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray_Disc_recordable" title="Blu-ray Disc recordable — not included offline">BD-R</a> (2006)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray_Disc_recordable" title="Blu-ray Disc recordable — not included offline">BD-RE</a> (2006)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray_Disc_recordable" title="Blu-ray Disc recordable — not included offline">BD-R XL</a> (2010)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Blu-ray_Disc_recordable" title="Blu-ray Disc recordable — not included offline">BD-RE XL</a> (2010)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Professional_Disc" title="Professional Disc — not included offline">Professional Disc</a> (2003)</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Professional_Disc#Professional_Disc_for_Data_(PDD)" title="Professional Disc — not included offline">PDD</a> (2004)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/DVD" title="DVD — not included offline">DVD</a> (1995)</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/DVD_recordable" title="DVD recordable — not included offline">DVD-R</a> (1997)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DVD-RW" title="DVD-RW — not included offline">DVD-RW</a> (1999)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DVD%2BRW" title="DVD+RW — not included offline">DVD+RW</a> (2001)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DVD%2BR" title="DVD+R — not included offline">DVD+R</a> (2002)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD%2BR_DL" title="DVD+R DL — not included offline">DVD+R DL</a> (2004)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVD-R_DL" title="DVD-R DL — not included offline">DVD-R DL</a> (2005)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Compact_disc" title="Compact disc — not included offline">Compact disc</a> (1982)</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/CD-R" title="CD-R — not included offline">CD-R</a> (1988)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD-i" title="CD-i — not included offline">CD-i</a> (1991)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CD-RW" title="CD-RW — not included offline">CD-RW</a> (1997)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Discontinued</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Microform" title="Microform — not included offline">Microform</a> (1870)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optical_tape" title="Optical tape — not included offline">Optical tape</a> (20th century)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optical_disc" title="Optical disc — not included offline">Optical disc</a> (20th century)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/LaserDisc" title="LaserDisc — not included offline">LaserDisc</a> (1978)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Write_once_read_many" title="Write once read many — not included offline">WORM</a> (1979)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GD-ROM" title="GD-ROM — not included offline">GD-ROM</a> (1997)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MIL-CD" title="MIL-CD — not included offline">MIL-CD</a> (1999)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DataPlay" title="DataPlay — not included offline">DataPlay</a> (2002)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ultra_Density_Optical" title="Ultra Density Optical — not included offline">UDO</a> (2003)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Professional_Disc" title="Professional Disc — not included offline">ProData</a> (2003)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_Media_Disc" title="Universal Media Disc — not included offline">UMD</a> (2004)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HD_DVD" title="HD DVD — not included offline">HD DVD</a> (2006)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Magneto-optic_Kerr_effect" title="Magneto-optic Kerr effect — not included offline">Magneto-optic Kerr effect</a> (1877)</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Magneto-optical_drive" title="Magneto-optical drive — not included offline">MO disc</a> (1980s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MiniDisc" title="MiniDisc — not included offline">MiniDisc</a> (1992)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MD_Data" title="MD Data — not included offline">MD Data</a> (1993)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hi-MD" title="Hi-MD — not included offline">Hi-MD</a> (2004)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Optical Assist</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Laser_turntable" title="Laser turntable — not included offline">Laser turntable</a> (1986)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floptical" title="Floptical — not included offline">Floptical</a> (1991)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Linear_Tape" title="Digital Linear Tape — not included offline">Super DLT</a> (1998)</li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Paper_data_storage_media301" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Paper_data_storage_media301" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Paper_data_storage" title="Paper data storage — not included offline">Paper data storage</a> media</div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Antiquity</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Writing.html" title="Writing">Writing</a> on <a class="online" href="https://en.wikipedia.org/wiki/Papyrus" title="Papyrus — not included offline">papyrus</a> (c. 3000 BCE)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Paper" title="Paper — not included offline">Paper</a> (105 CE)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Modern</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Index_card" title="Index card — not included offline">Index card</a> (1640s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Punched_tape" title="Punched tape — not included offline">Punched tape</a> (mid-1800s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Punched_card" title="Punched card — not included offline">Punched card</a> (1880s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Edge-notched_card" title="Edge-notched card — not included offline">Edge-notched card</a> (1904)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optical_mark_recognition" title="Optical mark recognition — not included offline">Optical mark recognition</a> (1930s)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Barcode" title="Barcode — not included offline">Barcode</a> (1948)</li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Primary_computer_data_storage_technologies2521" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible mw-collapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Primary_computer_data_storage_technologies2521" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Computer_data_storage#Primary_storage" title="Computer data storage — not included offline">Primary computer data storage</a> technologies</div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Volatile_memory" title="Volatile memory — not included offline">Volatile memory</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Current</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Dynamic_random-access_memory" title="Dynamic random-access memory — not included offline">DRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory" title="Synchronous dynamic random-access memory — not included offline">SDRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/DDR_SDRAM" title="DDR SDRAM — not included offline">DDR SDRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/DDR_SDRAM" title="DDR SDRAM — not included offline">DDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/LPDDR" title="LPDDR — not included offline">LPDDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory" title="High Bandwidth Memory — not included offline">HBM</a></li></ul></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/EDO_DRAM" title="EDO DRAM — not included offline">EDO DRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RDRAM" title="RDRAM — not included offline">RDRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/XDR_DRAM" title="XDR DRAM — not included offline">XDR DRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quad_Data_Rate_SRAM" title="Quad Data Rate SRAM — not included offline">QDR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EDRAM" title="EDRAM — not included offline">eDRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dual-ported_RAM" title="Dual-ported RAM — not included offline">Dual-ported RAM</a></li></ul></li></ul></li></ul>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Static_random-access_memory" title="Static random-access memory — not included offline">SRAM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/1T-SRAM" title="1T-SRAM — not included offline">1T-SRAM</a></li></ul></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Experimental</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Z-RAM" title="Z-RAM — not included offline">Z-RAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/T-RAM" title="T-RAM — not included offline">T-RAM</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Historical</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Delay-line_memory" title="Delay-line memory — not included offline">Delay-line memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Selectron_tube" title="Selectron tube — not included offline">Selectron tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dekatron" title="Dekatron — not included offline">Dekatron</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Non-volatile_memory" title="Non-volatile memory — not included offline">Non-volatile memory</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Current</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Resistive_random-access_memory" title="Resistive random-access memory — not included offline">RRAM</a> (<a class="online" href="https://en.wikipedia.org/wiki/3D_XPoint" title="3D XPoint — not included offline">3D XPoint</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EAROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EEPROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EPROM" title="EPROM — not included offline">EPROM</a></li>
+<li><a href="Flash_memory.html" title="Flash memory">Flash memory</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Programmable_read-only_memory" title="Programmable read-only memory — not included offline">PROM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Read-only_memory" title="Read-only memory — not included offline">ROM</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Future</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Ferroelectric_RAM" title="Ferroelectric RAM — not included offline">FeRAM</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory" title="Magnetoresistive random-access memory — not included offline">MRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nano-RAM" title="Nano-RAM — not included offline">NRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase-change_memory" title="Phase-change memory — not included offline">PRAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SONOS" title="SONOS — not included offline">SONOS</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Historical</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Bubble_memory" title="Bubble memory — not included offline">Bubble memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drum_memory" title="Drum memory — not included offline">Drum memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic-core_memory" title="Magnetic-core memory — not included offline">Magnetic-core memory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Twistor_memory" title="Twistor memory — not included offline">Twistor memory</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Writing_and_writing_material1899" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Writing_and_writing_material1899" style="font-size:114%;margin:0 4em"><a href="Writing.html" title="Writing">Writing</a> and <a class="online" href="https://en.wikipedia.org/wiki/Writing_material" title="Writing material — not included offline">writing material</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Enduring</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Plant-based</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amate" title="Amate — not included offline">Amate</a>
+<ul><li><i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Trema_micrantha" title="Trema micrantha — not included offline">Trema micrantha</a></i></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/Ficus_aurea" title="Ficus aurea — not included offline">Ficus aurea</a></i></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bamboo_and_wooden_slips" title="Bamboo and wooden slips — not included offline">Bamboo and wooden slips</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Birch_bark_manuscript" title="Birch bark manuscript — not included offline">Birch bark</a> (<a class="online" href="https://en.wikipedia.org/wiki/Birch_bark" title="Birch bark — not included offline"><i>Betula</i></a>)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Folding-book_manuscript" title="Folding-book manuscript — not included offline">Folding-book manuscript</a>
+<ul><li><i><a class="online" href="https://en.wikipedia.org/wiki/Streblus_asper" title="Streblus asper — not included offline">Streblus asper</a></i></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/Paper_mulberry" title="Paper mulberry — not included offline">Broussonetia papyrifera</a></i></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hemp_paper" title="Hemp paper — not included offline">Hemp paper</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ola_leaf" title="Ola leaf — not included offline">Ola leaf</a> (<i><a class="online" href="https://en.wikipedia.org/wiki/Corypha_umbraculifera" title="Corypha umbraculifera — not included offline">Corypha umbraculifera</a></i>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Palm-leaf_manuscript" title="Palm-leaf manuscript — not included offline">Palm leaf</a> (<i><a class="online" href="https://en.wikipedia.org/wiki/Borassus" title="Borassus — not included offline">Borassus</a></i>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Paper" title="Paper — not included offline">Paper</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Papyrus" title="Papyrus — not included offline">Papyrus</a> (<i><a class="online" href="https://en.wikipedia.org/wiki/Cyperus_papyrus" title="Cyperus papyrus — not included offline">Cyperus papyrus</a></i>)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other materials</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Animal skin
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Parchment" title="Parchment — not included offline">Parchment</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vellum" title="Vellum — not included offline">Vellum</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ink" title="Ink — not included offline">Ink</a></li>
+<li>Metals
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Intaglio_(printmaking)" title="Intaglio (printmaking) — not included offline">Intaglio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Stamping_(metalworking)" title="Stamping (metalworking) — not included offline">Stamping</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oracle_bone" title="Oracle bone — not included offline">Oracle bone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photographic_film" title="Photographic film — not included offline">Photographic film</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Epigraphy" title="Epigraphy — not included offline">Stone</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Geoglyph" title="Geoglyph — not included offline">Geoglyph</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Petroglyph" title="Petroglyph — not included offline">Petroglyph</a></li></ul></li>
+<li>Tablets
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Clay_tablet" title="Clay tablet — not included offline">Clay tablet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Slate_(writing)" title="Slate (writing) — not included offline">Slate</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wax_tablet" title="Wax tablet — not included offline">Wax tablet</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Textile_printing" title="Textile printing — not included offline">Textile printing</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Mawangdui_Silk_Texts" title="Mawangdui Silk Texts — not included offline">Silk text</a></li></ul></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Impermanent</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Electronic_paper" title="Electronic paper — not included offline">Electronic paper</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electronic_visual_display" title="Electronic visual display — not included offline">Screen</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Skywriting" title="Skywriting — not included offline">Skywriting</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Carrier objects</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Book" title="Book — not included offline">Book</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Codex" title="Codex — not included offline">Codex</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Notebook" title="Notebook — not included offline">Notebook</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electronic_media" title="Electronic media — not included offline">Electronic media</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hu_(ritual_baton)" title="Hu (ritual baton) — not included offline"><i>Hu</i>/<i>Shaku</i> (baton)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Epigraphy" title="Epigraphy — not included offline">Inscription</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Relief" title="Relief — not included offline">Bas-relief</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Manuscript" title="Manuscript — not included offline">Manuscript</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Palimpsest" title="Palimpsest — not included offline">Palimpsest</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Microform" title="Microform — not included offline">Microform</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Scroll" title="Scroll — not included offline">Scroll</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sign" title="Sign — not included offline">Sign</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Related topics</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Writing_system" title="Writing system — not included offline">Writing systems</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_writing" title="History of writing — not included offline">History of writing</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_writing_systems" title="List of writing systems — not included offline">List of writing systems</a></li>
+<li><a class="mw-redirect" href="Writing.html" title="Written language">Written language</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Memory_cards772" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="3" scope="col"><div id="Memory_cards772" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Memory_card" title="Memory card — not included offline">Memory cards</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Main articles</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Memory_card_reader" title="Memory card reader — not included offline">Memory card reader</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Comparison_of_memory_cards" title="Comparison of memory cards — not included offline">Comparison of memory cards</a></li></ul>
+</div></td><td class="noviewer navbox-image" rowspan="2" style="width:1px;padding:0 0 0 2px"><div><span typeof="mw:File"></span></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Types</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/CompactFlash" title="CompactFlash — not included offline">CompactFlash</a> (CF, CFast, <a class="online" href="https://en.wikipedia.org/wiki/CFexpress" title="CFexpress — not included offline">CFexpress</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ExpressCard" title="ExpressCard — not included offline">Express Card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/JEIDA_memory_card" title="JEIDA memory card — not included offline">JEIDA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MultiMediaCard" title="MultiMediaCard — not included offline">MultiMediaCard</a> (MMC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_Stick" title="Memory Stick — not included offline">Memory Stick</a> (MS, MS-PRO, MS-PRO HG, MS-XC)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MiCard" title="MiCard — not included offline">miCard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Microdrive" title="Microdrive — not included offline">Microdrive</a> (MD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Miniature_Card" title="Miniature Card — not included offline">MiniCard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nano_Memory" title="Nano Memory — not included offline">Nano Memory</a> (NM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/P2_(storage_media)" title="P2 (storage media) — not included offline">P2</a> (<a class="online" href="https://en.wikipedia.org/wiki/MicroP2" title="MicroP2 — not included offline">MicroP2</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PC_Card" title="PC Card — not included offline">PC Card</a> (PCMCIA, CardBus, CardBay)</li>
+<li><a class="mw-redirect" href="SD_card.html" title="Secure Digital">Secure Digital</a> (SDSC, SDHC, SDXC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SmartMedia" title="SmartMedia — not included offline">SmartMedia</a> (SM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SxS" title="SxS — not included offline">SxS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_Flash_Storage" title="Universal Flash Storage — not included offline">Universal Flash Storage</a> (UFS)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/XD-Picture_Card" title="XD-Picture Card — not included offline">xD-Picture</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/XQD_card" title="XQD card — not included offline">XQD</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-label="Navbox601" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Authority control databases: National </th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="uchovávání informací"><a class="external text online" href="https://aleph.nkp.cz/F/?func=find-c&amp;local_base=aut&amp;ccl_term=ica=ph827251&amp;CON_LNG=ENG" rel="nofollow">Czech Republic</a></span></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Data_storage&amp;oldid=1355485192" title="Last edited on 2026-05-22">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

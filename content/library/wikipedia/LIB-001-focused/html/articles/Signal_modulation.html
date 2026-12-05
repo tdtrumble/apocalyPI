@@ -1,0 +1,851 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Signal modulation</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Signal modulation</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">This article is about the electronic method to imprint data on a transmitted carrier wave. For other uses of 'Modulation', see <a class="mw-disambig online" href="https://en.wikipedia.org/wiki/Modulation_(disambiguation)" title="Modulation (disambiguation) — not included offline">Modulation (disambiguation)</a>.</div>
+<style data-mw-deduplicate="TemplateStyles:r1360160623">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.mw-empty-elt+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}@media print{body.ns-0 .mw-parser-output .ambox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1248332772">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .multiple-issues-text{width:95%;margin:0.2em 0}.mw-parser-output .multiple-issues-text>.mw-collapsible-content{margin-top:0.3em}.mw-parser-output .compact-ambox .ambox{border:none;border-collapse:collapse;background-color:transparent;margin:0 0 0 1.6em!important;padding:0!important;width:auto;display:block}body.mediawiki .mw-parser-output .compact-ambox .ambox.mbox-small-left{font-size:100%;width:auto;margin:0}.mw-parser-output .compact-ambox .ambox .mbox-text{padding:0!important;margin:0!important}.mw-parser-output .compact-ambox .ambox .mbox-text-span{display:list-item;line-height:1.5em;list-style-type:disc}body.skin-minerva .mw-parser-output .multiple-issues-text>.mw-collapsible-toggle,.mw-parser-output .compact-ambox .ambox .mbox-image,.mw-parser-output .compact-ambox .ambox .mbox-imageright,.mw-parser-output .compact-ambox .ambox .mbox-empty-cell,.mw-parser-output .compact-ambox .hide-when-compact{display:none}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar nomobile nowraplinks skin-invert" role="navigation"><tbody><tr><th class="sidebar-title" style="background-color: #bdb"><a class="online" href="https://en.wikipedia.org/wiki/Passband" title="Passband — not included offline">Passband</a> <a class="mw-selflink selflink">modulation</a></th></tr><tr><td class="sidebar-image"><span typeof="mw:File"></span></td></tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="mw-selflink-fragment" href="#Analog_modulation_methods">Analog modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a href="Amplitude_modulation.html" title="Amplitude modulation">AM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Space_modulation" title="Space modulation — not included offline">SM</a></li>
+<li><a href="Single-sideband_modulation.html" title="Single-sideband modulation">SSB</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Angle_modulation" title="Angle modulation — not included offline">Angle modulation</a>
+<ul><li><a href="Frequency_modulation.html" title="Frequency modulation">FM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_modulation" title="Phase modulation — not included offline">PM</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="mw-selflink-fragment" href="#Digital_modulation_methods">Digital modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude-shift_keying" title="Amplitude-shift keying — not included offline">ASK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude_and_phase-shift_keying" title="Amplitude and phase-shift keying — not included offline">APSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_phase_modulation" title="Continuous phase modulation — not included offline">CPM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">FSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multiple_frequency-shift_keying" title="Multiple frequency-shift keying — not included offline">MFSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Minimum-shift_keying" title="Minimum-shift keying — not included offline">MSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/On%E2%80%93off_keying" title="On–off keying — not included offline">OOK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-position_modulation" title="Pulse-position modulation — not included offline">PPM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase-shift_keying" title="Phase-shift keying — not included offline">PSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-carrier_FDMA" title="Single-carrier FDMA — not included offline">SC-FDE</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trellis_coded_modulation" title="Trellis coded modulation — not included offline">TCM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TC-PAM" title="TC-PAM — not included offline">TC-PAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wavelet_modulation" title="Wavelet modulation — not included offline">WDM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="online" href="https://en.wikipedia.org/wiki/Hierarchical_modulation" title="Hierarchical modulation — not included offline">Hierarchical modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wavelet_modulation" title="Wavelet modulation — not included offline">WDM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="online" href="https://en.wikipedia.org/wiki/Spread_spectrum" title="Spread spectrum — not included offline">Spread spectrum</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Chirp_spread_spectrum" title="Chirp spread spectrum — not included offline">CSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Direct-sequence_spread_spectrum" title="Direct-sequence spread spectrum — not included offline">DSSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum" title="Frequency-hopping spread spectrum — not included offline">FHSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Time-hopping" title="Time-hopping — not included offline">THSS</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+See also</th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li>Capacity-approaching codes</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">Demodulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Line_code" title="Line code — not included offline">Line coding</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Modem" title="Modem — not included offline">Modem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Angle_modulation" title="Angle modulation — not included offline">AnM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Polar_modulation" title="Polar modulation — not included offline">PoM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-amplitude_modulation" title="Pulse-amplitude modulation — not included offline">PAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-code_modulation" title="Pulse-code modulation — not included offline">PCM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-density_modulation" title="Pulse-density modulation — not included offline">PDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-width_modulation" title="Pulse-width modulation — not included offline">PWM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation" title="Delta-sigma modulation — not included offline">ΔΣM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing" title="Orthogonal frequency-division multiplexing — not included offline">OFDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">FDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multiplexing" title="Multiplexing — not included offline">Multiplexing</a></li></ul></td>
+</tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p><b>Signal modulation</b> is the process of varying one or more properties of a periodic <a class="online" href="https://en.wikipedia.org/wiki/Waveform" title="Waveform — not included offline">waveform</a> in <a href="Electronics.html" title="Electronics">electronics</a> and <a class="mw-redirect" href="Telecommunications.html" title="Telecommunication">telecommunication</a> for the purpose of transmitting information.
+</p><p>The process encodes information in the form of a message signal modulated onto a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Carrier_signal" title="Carrier signal — not included offline">carrier signal</a> to be transmitted.<sup class="reference" id="cite_ref-tait_1-0"><a href="#cite_note-tait-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> For example, the message signal might be an <a class="online" href="https://en.wikipedia.org/wiki/Audio_signal" title="Audio signal — not included offline">audio signal</a> representing <a class="online" href="https://en.wikipedia.org/wiki/Sound" title="Sound — not included offline">sound</a> from a <a class="online" href="https://en.wikipedia.org/wiki/Microphone" title="Microphone — not included offline">microphone</a>, a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Video_signal" title="Video signal — not included offline">video signal</a> representing moving images from a <a class="online" href="https://en.wikipedia.org/wiki/Video_camera" title="Video camera — not included offline">video camera</a>, or a <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal" title="Digital signal — not included offline">digital signal</a> representing a sequence of binary digits, a <a class="online" href="https://en.wikipedia.org/wiki/Bitstream" title="Bitstream — not included offline">bitstream</a> from a computer. 
+</p><p>Carrier waves are necessary when the frequency of the message is too low to practically transmit<sup class="reference" id="cite_ref-tait_1-1"><a href="#cite_note-tait-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>. Generally, receiving a <a class="online" href="https://en.wikipedia.org/wiki/Radio_wave" title="Radio wave — not included offline">radio wave</a> requires a <a class="mw-redirect" href="Antenna_%2528radio%2529.html" title="Radio antenna">radio antenna</a> with a length that is one-fourth of the wavelength of the transmitted wave.<sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>  For low-frequency radio waves, wavelength is on the scale of kilometers and building such a large antenna is not practical.<sup class="reference" id="cite_ref-jg_3-0"><a href="#cite_note-jg-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</p><p>Another purpose of modulation is to transmit multiple <a class="online" href="https://en.wikipedia.org/wiki/Communication_channel" title="Communication channel — not included offline">channels</a> of information through a single <a class="online" href="https://en.wikipedia.org/wiki/Transmission_medium" title="Transmission medium — not included offline">communication medium</a>, using <a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">frequency-division multiplexing</a> (FDM). For example, in <a class="online" href="https://en.wikipedia.org/wiki/Cable_television" title="Cable television — not included offline">cable television</a> (which uses FDM), many carrier signals, each modulated with a different <a class="online" href="https://en.wikipedia.org/wiki/Television_channel" title="Television channel — not included offline">television channel</a>, are transported through a single cable to customers. Since each carrier occupies a different frequency, the channels do not interfere with each other. At the destination end, the carrier signal is <a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">demodulated</a> to extract the information-bearing modulation signal.
+</p><p>A <b>modulator</b> is a device or <a class="mw-redirect" href="Electrical_network.html" title="Electric circuit">circuit</a> that performs modulation. A <b>demodulator</b> (sometimes <i><a class="online" href="https://en.wikipedia.org/wiki/Detector_(radio)" title="Detector (radio) — not included offline">detector</a></i>) is a circuit that performs <a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">demodulation</a>, the inverse of modulation. A <a class="online" href="https://en.wikipedia.org/wiki/Modem" title="Modem — not included offline">modem</a> (from <b>mod</b>ulator–<b>dem</b>odulator), used in bidirectional communication, can perform both operations. The lower frequency band occupied by the modulation signal is called the <i><a class="online" href="https://en.wikipedia.org/wiki/Baseband" title="Baseband — not included offline">baseband</a></i>, while the higher frequency band occupied by the modulated carrier is called the <i><a class="online" href="https://en.wikipedia.org/wiki/Passband" title="Passband — not included offline">passband</a></i>.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup>
+</p><p>Signal modulation techniques are fundamental methods used in wireless communication to encode information onto a carrier wave by varying its amplitude, frequency, or phase. Key techniques and their typical applications  
+</p><p><b>Types of Signal Modulation</b><sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-7"><a href="#cite_note-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>
+</p>
+<table class="wikitable">
+<caption>
+</caption>
+<tbody><tr>
+<th>Category
+</th>
+<th>Modulation Type
+</th>
+<th>Key Features
+</th>
+<th>Example Uses
+</th></tr>
+<tr>
+<td><b>Analog Modulation</b>
+</td>
+<td>AM
+</td>
+<td>Varies Amplitude of Carrier
+</td>
+<td>AM Radio
+</td></tr>
+<tr>
+<td>
+</td>
+<td>FM
+</td>
+<td>Varies Frequency of Carrier
+</td>
+<td>FM and Two-way Radio
+</td></tr>
+<tr>
+<td>
+</td>
+<td>PM
+</td>
+<td>Varies Phase of Carrier
+</td>
+<td>Analog TV and Satellite
+</td></tr>
+<tr>
+<td><b>Digital Modulation</b>
+</td>
+<td>ASK
+</td>
+<td>Amplitude represents binary data
+</td>
+<td>RFID, Optical Comm
+</td></tr>
+<tr>
+<td>
+</td>
+<td>FSK
+</td>
+<td>Frequency shift encodes data
+</td>
+<td>Modems, Bluetooth
+</td></tr>
+<tr>
+<td>
+</td>
+<td>PSK
+</td>
+<td>Phase of carrier encodes bits
+</td>
+<td>Wi-Fi, Satellite
+</td></tr>
+<tr>
+<td>
+</td>
+<td>QPSK
+</td>
+<td>4 phase states: two bits per symbol
+</td>
+<td>DVB, LTE
+</td></tr>
+<tr>
+<td>
+</td>
+<td>QAM
+</td>
+<td>Both amplitude and phase vary; can transmit multiple bits
+</td>
+<td>Cable TV, Wi-Fi
+</td></tr>
+<tr>
+<td>
+</td>
+<td>OFDM
+</td>
+<td>Multiple carriers, each modulated separately
+</td>
+<td>4G/5G, Wi-Fi
+</td></tr>
+<tr>
+<td><b>Pulse Modulation</b>
+</td>
+<td>PWM
+</td>
+<td>Pulse width represents amplitude
+</td>
+<td>Motor Control, Audio
+</td></tr>
+<tr>
+<td>
+</td>
+<td>PPM
+</td>
+<td>Pulse position within a time slot represents data
+</td>
+<td>Optical Comm., Radar
+</td></tr>
+<tr>
+<td><b>Spread Spectrum</b>
+</td>
+<td>DSSS
+</td>
+<td>Signal bandwidth spread using code sequence
+</td>
+<td>CDMA, GPS
+</td></tr>
+<tr>
+<td>
+</td>
+<td>FHSS
+</td>
+<td>Carrier hops between different frequencies
+</td>
+<td>Bluetooth, Military
+</td></tr></tbody></table>
+<ul><li>Amplitude Shift Keying (ASK): Varies the amplitude of the carrier signal to represent data. Simple and energy efficient, but vulnerable to noise. Used in RFID and sensor networks.<sup class="reference" id="cite_ref-:0_9-0"><a href="#cite_note-:0-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup></li></ul>
+<ul><li>Frequency Shift Keying (FSK): Changes the frequency of the carrier signal to encode information. Resistant to noise, simple in implementation, often used in telemetry and paging systems.<sup class="reference" id="cite_ref-:0_9-1"><a href="#cite_note-:0-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup></li>
+<li>Phase Shift Keying (PSK): Modifies the phase of the carrier signal based on data. Common forms include Binary PSK (BPSK) and Quadrature PSK (QPSK), used in Wi-Fi, Bluetooth, and cellular networks. Offers good spectral efficiency and robustness against interference.<sup class="reference" id="cite_ref-:0_9-2"><a href="#cite_note-:0-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup></li>
+<li>Quadrature Amplitude Modulation (QAM): Simultaneously varies both amplitude and phase to transmit multiple bits per symbol, increasing data rates. Used extensively in Wi-Fi, cable television, and LTE systems.<sup class="reference" id="cite_ref-:0_9-3"><a href="#cite_note-:0-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup></li>
+<li>Orthogonal Frequency Division Multiplexing (OFDM): Splits the data across multiple, closely spaced sub-carriers, each modulated separately (often with QAM or PSK). Provides high spectral efficiency and robustness in multipath environments and is widely used in WLAN, LTE, and WiMAX.<sup class="reference" id="cite_ref-:0_9-4"><a href="#cite_note-:0-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup></li></ul>
+<p>Other advanced techniques:
+</p>
+<ul><li>Amplitude Phase Shift Keying (APSK): Combines features of PSK and QAM, mainly used in satellite communications for improved power efficiency.</li>
+<li>Spread Spectrum (e.g., DSSS): Spreads the signal energy across a wide band for robust, low probability of intercept transmission.</li></ul>
+<p>In <b>analog modulation</b>, an <a class="online" href="https://en.wikipedia.org/wiki/Analog_signal" title="Analog signal — not included offline">analog</a> modulation signal is "impressed" on the carrier. Examples are <a href="Amplitude_modulation.html" title="Amplitude modulation">amplitude modulation</a> (AM) in which the <a class="online" href="https://en.wikipedia.org/wiki/Amplitude" title="Amplitude — not included offline">amplitude</a> (strength) of the carrier wave is varied by the modulation signal, and <a href="Frequency_modulation.html" title="Frequency modulation">frequency modulation</a> (FM) in which the <a class="online" href="https://en.wikipedia.org/wiki/Frequency" title="Frequency — not included offline">frequency</a> of the carrier wave is varied by the modulation signal. These were the earliest types of modulation, and are used to transmit an <a class="online" href="https://en.wikipedia.org/wiki/Audio_signal" title="Audio signal — not included offline">audio signal</a> representing sound in AM and FM <a class="online" href="https://en.wikipedia.org/wiki/Radio_broadcasting" title="Radio broadcasting — not included offline">radio broadcasting</a>. More recent systems use <b>digital modulation</b>, which impresses a <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal" title="Digital signal — not included offline">digital signal</a> consisting of a sequence of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Binary_digit" title="Binary digit — not included offline">binary digits</a> (bits), a <a class="online" href="https://en.wikipedia.org/wiki/Bitstream" title="Bitstream — not included offline">bitstream</a>, on the carrier, by means of mapping bits to elements from a discrete alphabet to be transmitted. This alphabet can consist of a set of real or <a href="Complex_number.html" title="Complex number">complex numbers</a>, or sequences, like oscillations of different frequencies, so-called <a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">frequency-shift keying</a> (FSK) modulation. A more complicated digital modulation method that employs multiple carriers, <a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing" title="Orthogonal frequency-division multiplexing — not included offline">orthogonal frequency-division multiplexing</a> (OFDM), is used in <a class="mw-redirect" href="Wi-Fi.html" title="WiFi">WiFi</a> networks, <a class="online" href="https://en.wikipedia.org/wiki/Digital_radio" title="Digital radio — not included offline">digital radio</a> stations and digital cable television transmission.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Analog_modulation_methods">Analog modulation methods<span class="anchor" id="Analog"></span></h2></div>
+<p>In <a class="online" href="https://en.wikipedia.org/wiki/Analog_signal" title="Analog signal — not included offline">analog</a> modulation, the modulation is applied continuously in response to the analog information signal. Common analog modulation techniques include:<sup class="reference" id="cite_ref-jg_3-1"><a href="#cite_note-jg-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup><sup class="reference nowrap"><span title="Page / location: 105–168">: 105–168 </span></sup><sup class="reference" id="cite_ref-hb_10-0"><a href="#cite_note-hb-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup><sup class="reference nowrap"><span title="Page / location: 125, 181–184">: 125, 181–184 </span></sup>
+</p>
+<ul><li><a href="Amplitude_modulation.html" title="Amplitude modulation">Amplitude modulation</a> (AM) (here the amplitude of the carrier signal is varied in accordance with the instantaneous amplitude of the modulating signal)
+<ul><li>Double-sideband modulation (DSB)
+<ul><li>Double-sideband modulation with carrier (DSB-WC) (used on the AM radio broadcasting band)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Double-sideband_suppressed-carrier_transmission" title="Double-sideband suppressed-carrier transmission — not included offline">Double-sideband suppressed-carrier transmission</a> (DSB-SC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Double-sideband_reduced-carrier_transmission" title="Double-sideband reduced-carrier transmission — not included offline">Double-sideband reduced-carrier transmission</a> (DSB-RC)</li></ul></li>
+<li><a href="Single-sideband_modulation.html" title="Single-sideband modulation">Single-sideband modulation</a> (SSB, or SSB-AM)
+<ul><li>Single-sideband modulation with carrier (SSB-WC)</li>
+<li>Single-sideband modulation suppressed carrier modulation (SSB-SC)</li></ul></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Vestigial-sideband_modulation" title="Vestigial-sideband modulation — not included offline">Vestigial-sideband modulation</a> (VSB, or VSB-AM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">Quadrature amplitude modulation</a> (QAM)</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Angle_modulation" title="Angle modulation — not included offline">Angle modulation</a>, which is approximately <a class="online" href="https://en.wikipedia.org/wiki/Constant_envelope" title="Constant envelope — not included offline">constant envelope</a>
+<ul><li><a href="Frequency_modulation.html" title="Frequency modulation">Frequency modulation</a> (FM) (here the frequency of the carrier signal is varied in accordance with the instantaneous amplitude of the modulating signal)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_modulation" title="Phase modulation — not included offline">Phase modulation</a> (PM) (here the phase shift of the carrier signal is varied in accordance with the instantaneous amplitude of the modulating signal)</li>
+<li>Transpositional Modulation (TM), in which the waveform inflection is modified, resulting in a signal where each quarter cycle is transposed in the modulation process. TM is a pseudo-analog modulation (AM). Where an AM carrier also carries a phase variable phase f(ǿ). TM is f(AM,ǿ)</li></ul></li></ul>
+<div class="" style="clear:both;"></div>
+<div class="mw-heading mw-heading2"><h2 id="Digital_modulation_methods">Digital modulation methods</h2></div>
+<p>In <a class="online" href="https://en.wikipedia.org/wiki/Digital_data" title="Digital data — not included offline">digital</a> modulation, an analog carrier signal is modulated by a discrete signal. Digital modulation methods can be considered as digital-to-analog conversion and the corresponding <a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">demodulation</a> or detection as analog-to-digital conversion. The changes in the carrier signal are chosen from a finite number of M alternative symbols (the <i>modulation alphabet</i>).
+</p>
+<blockquote><p><b>A simple example:</b> A telephone line is designed for transferring audible sounds, for example, tones, and not digital bits (zeros and ones). Computers may, however, communicate over a telephone line by means of modems, which are representing the digital bits by tones, called symbols. If there are four alternative symbols (corresponding to a musical instrument that can generate four different tones, one at a time), the first symbol may represent the bit sequence 00, the second 01, the third 10 and the fourth 11. If the modem plays a melody consisting of 1000 tones per second, the <a class="online" href="https://en.wikipedia.org/wiki/Symbol_rate" title="Symbol rate — not included offline">symbol rate</a> is 1000 symbols/second, or 1000 <a class="online" href="https://en.wikipedia.org/wiki/Baud" title="Baud — not included offline">baud</a>. Since each tone (i.e., symbol) represents a message consisting of two digital bits in this example, the <a class="online" href="https://en.wikipedia.org/wiki/Bit_rate" title="Bit rate — not included offline">bit rate</a> is twice the symbol rate, i.e. 2000 bits per second.</p></blockquote>
+<p>According to one definition of <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal" title="Digital signal — not included offline">digital signal</a>,<sup class="reference" id="cite_ref-11"><a href="#cite_note-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup> the modulated signal is a digital signal. According to another definition, the modulation is a form of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Digital-to-analog_conversion" title="Digital-to-analog conversion — not included offline">digital-to-analog conversion</a>. Most textbooks would consider digital modulation schemes as a form of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Digital_transmission" title="Digital transmission — not included offline">digital transmission</a>, synonymous to data transmission; very few would consider it as <a class="online" href="https://en.wikipedia.org/wiki/Analog_transmission" title="Analog transmission — not included offline">analog transmission</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Fundamental_digital_modulation_methods">Fundamental digital modulation methods</h3></div>
+<p>The most fundamental digital modulation techniques are based on <a class="online" href="https://en.wikipedia.org/wiki/Keying_(telecommunications)" title="Keying (telecommunications) — not included offline">keying</a>:<sup class="reference" id="cite_ref-fx_12-0"><a href="#cite_note-fx-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup>
+</p>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Phase-shift_keying" title="Phase-shift keying — not included offline">PSK (phase-shift keying)</a>: a finite number of phases are used.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">FSK (frequency-shift keying)</a>: a finite number of frequencies are used.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude-shift_keying" title="Amplitude-shift keying — not included offline">ASK (amplitude-shift keying)</a>: a finite number of amplitudes are used.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM (quadrature amplitude modulation)</a>: a finite number of at least two phases and at least two amplitudes are used.</li></ul>
+<p>In QAM, an in-phase signal (or I, with one example being a cosine waveform) and a quadrature phase signal (or Q, with an example being a sine wave) are amplitude modulated with a finite number of amplitudes and then summed. It can be seen as a two-channel system, each channel using ASK. The resulting signal is equivalent to a combination of PSK and ASK.
+</p><p>In all of the above methods, each of these phases, frequencies or amplitudes are assigned a unique pattern of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Binary_numeral_system" title="Binary numeral system — not included offline">binary</a> <a class="online" href="https://en.wikipedia.org/wiki/Bit" title="Bit — not included offline">bits</a>. Usually, each phase, frequency or amplitude encodes an equal number of bits. This number of bits comprises the <i>symbol</i> that is represented by the particular phase, frequency or amplitude.
+</p><p>If the alphabet consists of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M=2^{N}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>M</mi>
+<mo>=</mo>
+<msup>
+<mn>2</mn>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>N</mi>
+</mrow>
+</msup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M=2^{N}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M=2^{N}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/5e3e7f80b3ccbc8889cda1cf.svg" style="vertical-align: -0.338ex; width:8.395ex; height:2.676ex;"/></span> alternative symbols, each symbol represents a message consisting of <i>N</i> bits. If the <a class="online" href="https://en.wikipedia.org/wiki/Symbol_rate" title="Symbol rate — not included offline">symbol rate</a> (also known as the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Baud_rate" title="Baud rate — not included offline">baud rate</a>) is <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle f_{S}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>S</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle f_{S}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle f_{S}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4ab9efa039ae57e6f71e7cc1.svg" style="vertical-align: -0.671ex; width:2.432ex; height:2.509ex;"/></span> symbols/second (or <a class="online" href="https://en.wikipedia.org/wiki/Baud" title="Baud — not included offline">baud</a>), the data rate is <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Nf_{S}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>N</mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>S</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Nf_{S}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Nf_{S}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a18eb84358885fe3794980ad.svg" style="vertical-align: -0.671ex; width:4.495ex; height:2.509ex;"/></span> bit/second.
+</p><p>For example, with an alphabet consisting of 16 alternative symbols, each symbol represents 4 bits. Thus, the data rate is four times the baud rate.
+</p><p>In the case of PSK, ASK or QAM, where the carrier frequency of the modulated signal is constant, the modulation alphabet is often conveniently represented on a <a class="online" href="https://en.wikipedia.org/wiki/Constellation_diagram" title="Constellation diagram — not included offline">constellation diagram</a>, showing the amplitude of the I signal at the x-axis, and the amplitude of the Q signal at the y-axis for each symbol.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Modulator_and_detector_principles_of_operation">Modulator and detector principles of operation</h3></div>
+<p>PSK and ASK, and sometimes also FSK, are often generated and detected using the principle of QAM. The I and Q signals can be combined into a <a class="mw-redirect" href="Complex_number.html" title="Complex-valued">complex-valued</a> signal <i>I</i>+<i>jQ</i> (where <i>j</i> is the <a class="online" href="https://en.wikipedia.org/wiki/Imaginary_unit" title="Imaginary unit — not included offline">imaginary unit</a>). The resulting so-called <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Equivalent_lowpass_signal" title="Equivalent lowpass signal — not included offline">equivalent lowpass signal</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Equivalent_baseband_signal" title="Equivalent baseband signal — not included offline">equivalent baseband signal</a> is a complex-valued representation of the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Real-valued" title="Real-valued — not included offline">real-valued</a> modulated physical signal (the so-called <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Passband_signal" title="Passband signal — not included offline">passband signal</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/RF_signal" title="RF signal — not included offline">RF signal</a>).
+</p><p>These are the general steps used by the <a class="mw-redirect" href="Signal_modulation.html" title="Modulator">modulator</a> to transmit data:
+</p>
+<ol><li>Group the incoming data bits into codewords, one for each symbol that will be transmitted.</li>
+<li>Map the codewords to attributes, for example, amplitudes of the I and Q signals (the equivalent low-pass signal), or frequency or phase values.</li>
+<li>Adapt <a class="online" href="https://en.wikipedia.org/wiki/Pulse_shaping" title="Pulse shaping — not included offline">pulse shaping</a> or some other filtering to limit the bandwidth and form the spectrum of the equivalent low-pass signal, typically using digital signal processing.</li>
+<li>Perform digital to analog conversion (DAC) of the I and Q signals (since today all of the above is normally achieved using <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal_processing" title="Digital signal processing — not included offline">digital signal processing</a>, DSP).</li>
+<li>Generate a high-frequency sine carrier waveform, and perhaps also a cosine quadrature component. Carry out the modulation, for example, by multiplying the sine and cosine waveforms with the I and Q signals, resulting in the equivalent low-pass signal being frequency shifted to the modulated <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Passband_signal" title="Passband signal — not included offline">passband signal</a> or RF signal. Sometimes this is achieved using DSP technology, for example, <a class="online" href="https://en.wikipedia.org/wiki/Direct_digital_synthesis" title="Direct digital synthesis — not included offline">direct digital synthesis</a> using a waveform table, instead of analog signal processing. In that case, the above DAC step should be done after this step.</li>
+<li>Amplification and analog bandpass filtering to avoid harmonic distortion and periodic spectrum.</li></ol>
+<p>At the receiver side, the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Demodulator" title="Demodulator — not included offline">demodulator</a> typically performs:
+</p>
+<ol><li>Bandpass filtering.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Automatic_gain_control" title="Automatic gain control — not included offline">Automatic gain control</a>, AGC (to compensate for <a class="online" href="https://en.wikipedia.org/wiki/Attenuation" title="Attenuation — not included offline">attenuation</a>, for example <a class="online" href="https://en.wikipedia.org/wiki/Fading" title="Fading — not included offline">fading</a>).</li>
+<li>Frequency shifting of the RF signal to the equivalent baseband I and Q signals, or to an intermediate frequency (IF) signal, by multiplying the RF signal with a local oscillator sine wave and cosine wave frequency (see the <a class="online" href="https://en.wikipedia.org/wiki/Superheterodyne_receiver" title="Superheterodyne receiver — not included offline">superheterodyne receiver</a> principle).</li>
+<li>Sampling and analog-to-digital conversion (ADC) (sometimes before or instead of the above point, for example by means of <a class="online" href="https://en.wikipedia.org/wiki/Undersampling" title="Undersampling — not included offline">undersampling</a>).</li>
+<li>Equalization filtering, for example, a <a class="online" href="https://en.wikipedia.org/wiki/Matched_filter" title="Matched filter — not included offline">matched filter</a>, compensation for multipath propagation, time spreading, phase distortion and frequency selective fading, to avoid <a class="online" href="https://en.wikipedia.org/wiki/Intersymbol_interference" title="Intersymbol interference — not included offline">intersymbol interference</a> and symbol distortion.</li>
+<li>Detection of the amplitudes of the I and Q signals, or the frequency or phase of the IF signal.</li>
+<li>Quantization of the amplitudes, frequencies or phases to the nearest allowed symbol values.</li>
+<li>Mapping of the quantized amplitudes, frequencies or phases to codewords (bit groups).</li>
+<li>Parallel-to-serial conversion of the codewords into a bit stream.</li>
+<li>Pass the resultant bit stream on for further processing, such as removal of any error-correcting codes.</li></ol>
+<p>As is common to all digital communication systems, the design of both the modulator and demodulator must be done simultaneously. Digital modulation schemes are possible because the transmitter-receiver pair has prior knowledge of how data is encoded and represented in the communications system. In all digital communication systems, both the modulator at the transmitter and the demodulator at the receiver are structured so that they perform inverse operations.
+</p><p>Asynchronous methods do not require a receiver reference clock signal that is <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Phase_synchronisation" title="Phase synchronisation — not included offline">phase synchronized</a> with the sender <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Carrier_signal" title="Carrier signal — not included offline">carrier signal</a>. In this case, modulation symbols (rather than bits, characters, or data packets) are <a class="online" href="https://en.wikipedia.org/wiki/Asynchronous_communication" title="Asynchronous communication — not included offline">asynchronously</a> transferred. The opposite is <a class="online" href="https://en.wikipedia.org/wiki/Bit-synchronous_operation" title="Bit-synchronous operation — not included offline">synchronous modulation</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="List_of_common_digital_modulation_techniques">List of common digital modulation techniques</h3></div>
+<p>The most common digital modulation techniques are:
+</p>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Phase-shift_keying" title="Phase-shift keying — not included offline">Phase-shift keying</a> (PSK)
+<ul><li>Binary PSK (BPSK), using M=2 symbols</li>
+<li>Quadrature PSK (QPSK), using M=4 symbols</li>
+<li>8PSK, using M=8 symbols</li>
+<li>16PSK, using M=16 symbols</li>
+<li>Differential PSK (DPSK)</li>
+<li>Differential QPSK (DQPSK)</li>
+<li>Offset QPSK (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/OQPSK" title="OQPSK — not included offline">OQPSK</a>)</li>
+<li>π/4–QPSK</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">Frequency-shift keying</a> (FSK)
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Audio_frequency-shift_keying" title="Audio frequency-shift keying — not included offline">Audio frequency-shift keying</a> (AFSK)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Multi-frequency_shift_keying" title="Multi-frequency shift keying — not included offline">Multi-frequency shift keying</a> (<a class="online" href="https://en.wikipedia.org/wiki/M-ary_transmission" title="M-ary transmission — not included offline">M-ary</a> FSK or MFSK)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Dual-tone_multi-frequency_signaling" title="Dual-tone multi-frequency signaling — not included offline">Dual-tone multi-frequency signaling</a> (DTMF)</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude-shift_keying" title="Amplitude-shift keying — not included offline">Amplitude-shift keying</a> (ASK)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/On-off_keying" title="On-off keying — not included offline">On-off keying</a> (OOK), the most common ASK form
+<ul><li>M-ary <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Vestigial_sideband_modulation" title="Vestigial sideband modulation — not included offline">vestigial sideband modulation</a>, for example <a class="online" href="https://en.wikipedia.org/wiki/8VSB" title="8VSB — not included offline">8VSB</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">Quadrature amplitude modulation</a> (QAM), a combination of PSK and ASK
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Polar_modulation" title="Polar modulation — not included offline">Polar modulation</a> like QAM a combination of PSK and ASK</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_phase_modulation" title="Continuous phase modulation — not included offline">Continuous phase modulation</a> (CPM) methods
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Minimum-shift_keying" title="Minimum-shift keying — not included offline">Minimum-shift keying</a> (MSK)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Gaussian_minimum-shift_keying" title="Gaussian minimum-shift keying — not included offline">Gaussian minimum-shift keying</a> (GMSK)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Continuous-phase_frequency-shift_keying" title="Continuous-phase frequency-shift keying — not included offline">Continuous-phase frequency-shift keying</a> (CPFSK)</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing" title="Orthogonal frequency-division multiplexing — not included offline">Orthogonal frequency-division multiplexing</a> (OFDM) modulation
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Discrete_multitone" title="Discrete multitone — not included offline">Discrete multitone</a> (DMT), including adaptive modulation and bit-loading</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wavelet_modulation" title="Wavelet modulation — not included offline">Wavelet modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trellis_coded_modulation" title="Trellis coded modulation — not included offline">Trellis coded modulation</a> (TCM), also known as <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Trellis_modulation" title="Trellis modulation — not included offline">Trellis modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spread_spectrum" title="Spread spectrum — not included offline">Spread spectrum</a> techniques
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Direct-sequence_spread_spectrum" title="Direct-sequence spread spectrum — not included offline">Direct-sequence spread spectrum</a> (DSSS)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chirp_spread_spectrum" title="Chirp spread spectrum — not included offline">Chirp spread spectrum</a> (CSS) according to IEEE 802.15.4a CSS uses pseudo-stochastic coding</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum" title="Frequency-hopping spread spectrum — not included offline">Frequency-hopping spread spectrum</a> (FHSS) applies a special scheme for channel release</li></ul></li></ul>
+<p><a class="online" href="https://en.wikipedia.org/wiki/Minimum-shift_keying" title="Minimum-shift keying — not included offline">MSK</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/GMSK" title="GMSK — not included offline">GMSK</a> are particular cases of continuous phase modulation. Indeed, MSK is a particular case of the sub-family of CPM known as <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Continuous-phase_frequency-shift_keying" title="Continuous-phase frequency-shift keying — not included offline">continuous-phase frequency-shift keying</a> (CPFSK) which is defined by a rectangular frequency pulse (i.e. a linearly increasing phase pulse) of one-symbol-time duration (total response signaling).
+</p><p><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/OFDM" title="OFDM — not included offline">OFDM</a> is based on the idea of <a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">frequency-division multiplexing</a> (FDM), but the multiplexed streams are all parts of a single original stream. The bit stream is split into several parallel data streams, each transferred over its own sub-carrier using some conventional digital modulation scheme. The modulated subcarriers are summed to form an OFDM signal. This dividing and recombining help with handling channel impairments. OFDM is considered as a modulation technique rather than a multiplex technique since it transfers one bit stream over one communication channel using one sequence of so-called OFDM symbols. OFDM can be extended to multi-user <a class="online" href="https://en.wikipedia.org/wiki/Channel_access_method" title="Channel access method — not included offline">channel access method</a> in the <a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiple_access" title="Orthogonal frequency-division multiple access — not included offline">orthogonal frequency-division multiple access</a> (OFDMA) and <a class="online" href="https://en.wikipedia.org/wiki/Multi-carrier_code-division_multiple_access" title="Multi-carrier code-division multiple access — not included offline">multi-carrier code-division multiple access</a> (MC-CDMA) schemes, allowing several users to share the same physical medium by giving different sub-carriers or spreading codes to different users.
+</p><p>Of the two kinds of <a class="online" href="https://en.wikipedia.org/wiki/RF_power_amplifier" title="RF power amplifier — not included offline">RF power amplifier</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Switching_amplifier" title="Switching amplifier — not included offline">switching amplifiers</a> (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Class_D_amplifier" title="Class D amplifier — not included offline">Class D amplifiers</a>) cost less and use less battery power than <a class="online" href="https://en.wikipedia.org/wiki/Linear_amplifier" title="Linear amplifier — not included offline">linear amplifiers</a> of the same output power. However, they only work with relatively constant-amplitude-modulation signals such as angle modulation (FSK or PSK) and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/CDMA" title="CDMA — not included offline">CDMA</a>, but not with QAM and OFDM. Nevertheless, even though switching amplifiers are completely unsuitable for normal QAM constellations, often the QAM modulation principle are used to drive switching amplifiers with these FM and other waveforms, and sometimes QAM demodulators are used to receive the signals put out by these switching amplifiers.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Automatic_digital_modulation_recognition_(ADMR)"><span id="Automatic_digital_modulation_recognition_.28ADMR.29"></span>Automatic digital modulation recognition (ADMR)</h3></div>
+<p>Automatic digital modulation recognition in intelligent communication systems is one of the most important issues in <a class="online" href="https://en.wikipedia.org/wiki/Software-defined_radio" title="Software-defined radio — not included offline">software-defined radio</a> and <a class="online" href="https://en.wikipedia.org/wiki/Cognitive_radio" title="Cognitive radio — not included offline">cognitive radio</a>. According to incremental expanse of intelligent receivers, automatic modulation recognition becomes a challenging topic in telecommunication systems and computer engineering. Such systems have many civil and military applications. Moreover, blind recognition of modulation type is an important problem in commercial systems, especially in <a class="online" href="https://en.wikipedia.org/wiki/Software-defined_radio" title="Software-defined radio — not included offline">software-defined radio</a>. Usually, in such systems, there are some extra information for system configuration, but considering blind approaches in intelligent receivers, we can reduce information overload and increase transmission performance. Obviously, with no knowledge of the transmitted data and many unknown parameters at the receiver, such as the signal power, carrier frequency and phase offsets, timing information, etc., blind identification of the modulation is made fairly difficult. This becomes even more challenging in real-world scenarios with multipath fading, frequency-selective and time-varying channels.<sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup>
+</p><p>There are two main approaches to automatic modulation recognition. The first approach uses likelihood-based methods to assign an input signal to a proper class. Another recent approach is based on feature extraction.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Digital_baseband_modulation">Digital baseband modulation</h3></div>
+<p>Digital baseband modulation changes the characteristics of a baseband signal, i.e., one without a carrier at a higher frequency.
+</p><p>This can be used as an equivalent signal to be later <a class="online" href="https://en.wikipedia.org/wiki/Frequency_mixer" title="Frequency mixer — not included offline">frequency-converted</a> to a carrier frequency, or for direct communication in baseband. The latter methods both involve relatively simple <a class="online" href="https://en.wikipedia.org/wiki/Line_code" title="Line code — not included offline">line codes</a>, as often used in local buses, and complicated baseband signalling schemes such as used in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DSL" title="DSL — not included offline">DSL</a>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Pulse_modulation_methods">Pulse modulation methods</h2></div>
+<p>Pulse modulation schemes aim at transferring a narrowband analog signal over an analog baseband channel as a two-level signal by modulating a <a class="online" href="https://en.wikipedia.org/wiki/Pulse_wave" title="Pulse wave — not included offline">pulse wave</a>. Some pulse modulation schemes also allow the narrowband analog signal to be transferred as a digital signal (i.e., as a <a class="online" href="https://en.wikipedia.org/wiki/Quantization_(signal_processing)" title="Quantization (signal processing) — not included offline">quantized</a> <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Discrete-time_signal" title="Discrete-time signal — not included offline">discrete-time signal</a>) with a fixed bit rate, which can be transferred over an underlying digital transmission system, for example, some <a class="online" href="https://en.wikipedia.org/wiki/Line_code" title="Line code — not included offline">line code</a>. These are not modulation schemes in the conventional sense since they are not <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Channel_coding" title="Channel coding — not included offline">channel coding</a> schemes, but should be considered as <a class="mw-redirect" href="Data_compression.html" title="Source coding">source coding</a> schemes, and in some cases, analog-to-digital conversion techniques.<sup class="reference" id="cite_ref-jg_3-2"><a href="#cite_note-jg-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup><sup class="reference nowrap"><span title="Page / location: 233–259">: 233–259 </span></sup><sup class="reference" id="cite_ref-hb_10-1"><a href="#cite_note-hb-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup>
+</p>
+<dl><dt>Analog-over-analog methods</dt></dl>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-amplitude_modulation" title="Pulse-amplitude modulation — not included offline">Pulse-amplitude modulation</a> (PAM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-width_modulation" title="Pulse-width modulation — not included offline">Pulse-width modulation</a> (PWM) and pulse-depth modulation (PDM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-frequency_modulation" title="Pulse-frequency modulation — not included offline">Pulse-frequency modulation</a> (PFM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-position_modulation" title="Pulse-position modulation — not included offline">Pulse-position modulation</a> (PPM)</li></ul>
+<dl><dt>Analog-over-digital methods</dt></dl>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-code_modulation" title="Pulse-code modulation — not included offline">Pulse-code modulation</a> (PCM)
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Differential_PCM" title="Differential PCM — not included offline">Differential PCM</a> (DPCM)
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Adaptive_DPCM" title="Adaptive DPCM — not included offline">Adaptive DPCM</a> (ADPCM)</li></ul></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delta_modulation" title="Delta modulation — not included offline">Delta modulation</a> (DM or Δ-modulation)
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation" title="Delta-sigma modulation — not included offline">Delta-sigma modulation</a> (ΣΔ)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuously_variable_slope_delta_modulation" title="Continuously variable slope delta modulation — not included offline">Continuously variable slope delta modulation</a> (CVSDM), also called <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Adaptive_delta_modulation" title="Adaptive delta modulation — not included offline">adaptive delta modulation</a> (ADM)</li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-density_modulation" title="Pulse-density modulation — not included offline">Pulse-density modulation</a> (PDM)</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Miscellaneous_modulation_techniques">Miscellaneous modulation techniques</h2></div>
+<ul><li>The use of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/On-off_keying" title="On-off keying — not included offline">on-off keying</a> to transmit <a href="Morse_code.html" title="Morse code">Morse code</a> at <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Radio_frequencies" title="Radio frequencies — not included offline">radio frequencies</a> is known as <a class="online" href="https://en.wikipedia.org/wiki/Continuous_wave" title="Continuous wave — not included offline">continuous wave</a> (CW) operation.</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Adaptive_modulation" title="Adaptive modulation — not included offline">Adaptive modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Space_modulation" title="Space modulation — not included offline">Space modulation</a> is a method whereby signals are modulated within airspace such as that used in <a class="online" href="https://en.wikipedia.org/wiki/Instrument_landing_system" title="Instrument landing system — not included offline">instrument landing systems</a>.</li>
+<li>The <a class="online" href="https://en.wikipedia.org/wiki/Microwave_auditory_effect" title="Microwave auditory effect — not included offline">microwave auditory effect</a> has been pulse modulated with audio waveforms to evoke understandable spoken numbers.<sup class="reference" id="cite_ref-14"><a href="#cite_note-14"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-15"><a href="#cite_note-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-16"><a href="#cite_note-16"><span class="cite-bracket">[</span>16<span class="cite-bracket">]</span></a></sup></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1314755338">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .side-box{margin:4px 0;box-sizing:border-box;border:1px solid #aaa;font-size:88%;line-height:1.25em;background-color:var(--background-color-interactive-subtle,#f8f9fa);color:inherit;display:flow-root}.mw-parser-output .infobox .side-box{font-size:100%}.mw-parser-output .side-box-abovebelow,.mw-parser-output .side-box-text{padding:0.25em 0.9em}.mw-parser-output .side-box-image{padding:2px 0 2px 0.9em;text-align:center}.mw-parser-output .side-box-imageright{padding:2px 0.9em 2px 0;text-align:center}@media(min-width:500px){.mw-parser-output .side-box-flex{display:flex;align-items:center}.mw-parser-output .side-box-text{flex:1;min-width:0}}@media(min-width:640px){.mw-parser-output .side-box{width:238px}.mw-parser-output .side-box-right{clear:right;float:right;margin-left:1em}.mw-parser-output .side-box-left{margin-right:1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1311551236">
+/* start https://en.wikipedia.org/ */
+
+
+@media print{body.ns-0 .mw-parser-output .sistersitebox{display:none!important}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="side-box side-box-right sistersitebox"><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Wikimedia Commons has media related to <span style="font-weight: bold; font-style: italic;"><a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Modulation" title="commons:Category:Modulation">Modulation</a></span>.</div></div>
+</div>
+<style data-mw-deduplicate="TemplateStyles:r1184024115">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .div-col{margin-top:0.3em;column-width:30em}.mw-parser-output .div-col-small{font-size:90%}.mw-parser-output .div-col-rules{column-rule:1px solid #aaa}.mw-parser-output .div-col dl,.mw-parser-output .div-col ol,.mw-parser-output .div-col ul{margin-top:0}.mw-parser-output .div-col li,.mw-parser-output .div-col dd{page-break-inside:avoid;break-inside:avoid-column}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="div-col" style="column-width: 20em;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Channel_access_method" title="Channel access method — not included offline">Channel access methods</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Channel_coding" title="Channel coding — not included offline">Channel coding</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Codec" title="Codec — not included offline">Codec</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">Demodulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrical_resonance" title="Electrical resonance — not included offline">Electrical resonance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heterodyne" title="Heterodyne — not included offline">Heterodyne</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Line_code" title="Line code — not included offline">Line code</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Modem" title="Modem — not included offline">Modem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Neuromodulation" title="Neuromodulation — not included offline">Neuromodulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RF_modulator" title="RF modulator — not included offline">RF modulator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ring_modulation" title="Ring modulation — not included offline">Ring modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Types_of_radio_emissions" title="Types of radio emissions — not included offline">Types of radio emissions</a></li></ul>
+</div>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-tait-1"><span class="mw-cite-backlink">^ <a href="#cite_ref-tait_1-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-tait_1-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation web cs1"><a class="external text online" href="https://www.taitradioacademy.com/topic/how-does-modulation-work-1-1/" rel="nofollow">"How does modulation work? | Tait Radio Academy"</a>. <i>Tait Radio Academy</i>. 2014-10-22<span class="reference-accessdate">. Retrieved <span class="nowrap">2024-06-17</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Tait+Radio+Academy&amp;rft.atitle=How+does+modulation+work%3F+%7C+Tait+Radio+Academy&amp;rft.date=2014-10-22&amp;rft_id=https%3A%2F%2Fwww.taitradioacademy.com%2Ftopic%2Fhow-does-modulation-work-1-1%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFHerrera2024">Herrera, Rodrigo "Rod" (April 23, 2024). <a class="external text online" href="https://www.wimo.com/en/faq/post/what-antenna-length-do-i-need-for-which-frequency" rel="nofollow">"General Antennas: What antenna length do I need for which frequency?"</a>. <i>wimo.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">June 19,</span> 2024</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=wimo.com&amp;rft.atitle=General+Antennas%3A+What+antenna+length+do+I+need+for+which+frequency%3F&amp;rft.date=2024-04-23&amp;rft.aulast=Herrera&amp;rft.aufirst=Rodrigo+%22Rod%22&amp;rft_id=https%3A%2F%2Fwww.wimo.com%2Fen%2Ffaq%2Fpost%2Fwhat-antenna-length-do-i-need-for-which-frequency&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-jg-3"><span class="mw-cite-backlink">^ <a href="#cite_ref-jg_3-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-jg_3-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-jg_3-2"><sup><i><b>c</b></i></sup></a></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFGibson1993">Gibson, Jerry (1993). <i>Principles of Digital and Analog Communications</i>. New York: Macmillan Publishing Company. p. 105. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0023418605</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Principles+of+Digital+and+Analog+Communications&amp;rft.place=New+York&amp;rft.pages=105&amp;rft.pub=Macmillan+Publishing+Company&amp;rft.date=1993&amp;rft.isbn=0023418605&amp;rft.aulast=Gibson&amp;rft.aufirst=Jerry&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.geeksforgeeks.org/computer-networks/what-is-modem/" rel="nofollow">"What is Modem?"</a>. <i>GeeksforGeeks</i>. 2023-09-11<span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=GeeksforGeeks&amp;rft.atitle=What+is+Modem%3F&amp;rft.date=2023-09-11&amp;rft_id=https%3A%2F%2Fwww.geeksforgeeks.org%2Fcomputer-networks%2Fwhat-is-modem%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFTechnology2019">Technology, Electrical (2019-01-29). <a class="external text online" href="https://www.electricaltechnology.org/2019/01/types-of-modulation.html" rel="nofollow">"Types of Modulation - AM, FM, PM Modulation &amp; Modulated Signals"</a>. <i>ELECTRICAL TECHNOLOGY</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=ELECTRICAL+TECHNOLOGY&amp;rft.atitle=Types+of+Modulation+-+AM%2C+FM%2C+PM+Modulation+%26+Modulated+Signals&amp;rft.date=2019-01-29&amp;rft.aulast=Technology&amp;rft.aufirst=Electrical&amp;rft_id=https%3A%2F%2Fwww.electricaltechnology.org%2F2019%2F01%2Ftypes-of-modulation.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.waveform.com/a/b/guides/modulation-coding-speeds" rel="nofollow">"Modulation Schemes, Coding Rates, and 4G/5G Data Speeds"</a>. <i>Waveform</i>. 2024-07-11<span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Waveform&amp;rft.atitle=Modulation+Schemes%2C+Coding+Rates%2C+and+4G%2F5G+Data+Speeds&amp;rft.date=2024-07-11&amp;rft_id=https%3A%2F%2Fwww.waveform.com%2Fa%2Fb%2Fguides%2Fmodulation-coding-speeds&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://documentation.meraki.com/MR/Wi-Fi_Basics_and_Best_Practices/Wireless_Fundamentals%3A_Modulation" rel="nofollow">"Wireless Fundamentals: Modulation"</a>. <i>Cisco Meraki Documentation</i>. 2020-10-05<span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Cisco+Meraki+Documentation&amp;rft.atitle=Wireless+Fundamentals%3A+Modulation&amp;rft.date=2020-10-05&amp;rft_id=https%3A%2F%2Fdocumentation.meraki.com%2FMR%2FWi-Fi_Basics_and_Best_Practices%2FWireless_Fundamentals%253A_Modulation&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.rohm.com/electronics-basics/wireless/wireless_what3" rel="nofollow">"Modulation Methods | Electronics Basics | ROHM"</a>. <i>www.rohm.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.rohm.com&amp;rft.atitle=Modulation+Methods+%7C+Electronics+Basics+%7C+ROHM&amp;rft_id=https%3A%2F%2Fwww.rohm.com%2Felectronics-basics%2Fwireless%2Fwireless_what3&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-:0-9"><span class="mw-cite-backlink">^ <a href="#cite_ref-:0_9-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-:0_9-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-:0_9-2"><sup><i><b>c</b></i></sup></a> <a href="#cite_ref-:0_9-3"><sup><i><b>d</b></i></sup></a> <a href="#cite_ref-:0_9-4"><sup><i><b>e</b></i></sup></a></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.rohm.com/electronics-basics/wireless/wireless_what3" rel="nofollow">"Modulation Methods | Electronics Basics | ROHM"</a>. <i>www.rohm.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2025-07-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.rohm.com&amp;rft.atitle=Modulation+Methods+%7C+Electronics+Basics+%7C+ROHM&amp;rft_id=https%3A%2F%2Fwww.rohm.com%2Felectronics-basics%2Fwireless%2Fwireless_what3&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-hb-10"><span class="mw-cite-backlink">^ <a href="#cite_ref-hb_10-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-hb_10-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFBlack1953">Black, Harold (1953). <i>Modulation Theory</i>. New York: D. Van Nostrand Company, Inc. p. 237.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Modulation+Theory&amp;rft.place=New+York&amp;rft.pages=237&amp;rft.pub=D.+Van+Nostrand+Company%2C+Inc.&amp;rft.date=1953&amp;rft.aulast=Black&amp;rft.aufirst=Harold&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.rohm.com/electronics-basics/wireless/modulation-methods" rel="nofollow">"Modulation Methods | Electronics Basics | ROHM"</a>. <i>www.rohm.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2020-05-15</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.rohm.com&amp;rft.atitle=Modulation+Methods+%7C+Electronics+Basics+%7C+ROHM&amp;rft_id=https%3A%2F%2Fwww.rohm.com%2Felectronics-basics%2Fwireless%2Fmodulation-methods&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-fx-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-fx_12-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFXiong2000">Xiong, Fuqin (2000). <i>Digital Modulation Techniques</i>. Norwood: Artech House. p. 8-9,13. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9780890069707</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Digital+Modulation+Techniques&amp;rft.place=Norwood&amp;rft.pages=8-9%2C13&amp;rft.pub=Artech+House&amp;rft.date=2000&amp;rft.isbn=9780890069707&amp;rft.aulast=Xiong&amp;rft.aufirst=Fuqin&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text">
+<cite class="citation journal cs1" id="CITEREFDobre,_Octavia_A.,_Ali_Abdi,_Yeheskel_Bar-Ness,_and_Wei_Su._Communications,_IET_1,_no._2_(2007):_137–156.2007">Dobre, Octavia A., Ali Abdi, Yeheskel Bar-Ness, and Wei Su. Communications, IET 1, no. 2 (2007): 137–156. (2007). <a class="external text online" href="http://web.njit.edu/~abdi/IEE_COM0176_WithFigures.pdf" rel="nofollow">"Survey of automatic modulation classification techniques: classical approaches and new trends"</a> <span class="cs1-format">(PDF)</span>. <i>IET Communications</i>. <b>1</b> (2): <span class="nowrap">137–</span>156. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1049%2Fiet-com%3A20050176" rel="nofollow">10.1049/iet-com:20050176</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IET+Communications&amp;rft.atitle=Survey+of+automatic+modulation+classification+techniques%3A+classical+approaches+and+new+trends&amp;rft.volume=1&amp;rft.issue=2&amp;rft.pages=137-156&amp;rft.date=2007&amp;rft_id=info%3Adoi%2F10.1049%2Fiet-com%3A20050176&amp;rft.au=Dobre%2C+Octavia+A.%2C+Ali+Abdi%2C+Yeheskel+Bar-Ness%2C+and+Wei+Su.+Communications%2C+IET+1%2C+no.+2+%282007%29%3A+137%E2%80%93156.&amp;rft_id=http%3A%2F%2Fweb.njit.edu%2F~abdi%2FIEE_COM0176_WithFigures.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span><span class="cs1-maint citation-comment"><code class="cs1-code">{{cite journal}}</code>:  CS1 maint: multiple names: authors list (link) CS1 maint: numeric names: authors list (link)</span></span>
+</li>
+<li id="cite_note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFLin2021">Lin, James C. (August 20, 2021). <i>Auditory Effects of Microwave Radiation</i>. Chicago: Springer. p. 326. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-3030645434</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Auditory+Effects+of+Microwave+Radiation&amp;rft.place=Chicago&amp;rft.pages=326&amp;rft.pub=Springer&amp;rft.date=2021-08-20&amp;rft.isbn=978-3030645434&amp;rft.aulast=Lin&amp;rft.aufirst=James+C.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-15"><span class="mw-cite-backlink"><b><a href="#cite_ref-15">^</a></b></span> <span class="reference-text"><cite class="citation magazine cs1" id="CITEREFJustesen1975">Justesen, Don (March 1, 1975). <a class="external text online" href="https://web.archive.org/web/20160910133313/http://www.mitchelleffect.com/1973_voice_to_skull.pdf" rel="nofollow">"Microwaves and Behavior"</a> <span class="cs1-format">(PDF)</span>. <i>American Psychologist</i>. Washington, D.C.: American Psychological Association. Archived from <a class="external text online" href="http://www.mitchelleffect.com/1973_voice_to_skull.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 2016-09-10<span class="reference-accessdate">. Retrieved <span class="nowrap">October 5,</span> 2021</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=American+Psychologist&amp;rft.atitle=Microwaves+and+Behavior&amp;rft.date=1975-03-01&amp;rft.aulast=Justesen&amp;rft.aufirst=Don&amp;rft_id=http%3A%2F%2Fwww.mitchelleffect.com%2F1973_voice_to_skull.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+<li id="cite_note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><cite class="citation magazine cs1" id="CITEREFJustesen1975">Justesen, Don (March 1, 1975). "Microwaves and Behavior". <i>American Psychologist</i>. Vol. 30, no. 3. Washington, D.C.: American Psychological Association. pp. <span class="nowrap">391–</span>401. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1037%2F0003-066x.30.3.391" rel="nofollow">10.1037/0003-066x.30.3.391</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMID_(identifier)" title="PMID (identifier) — not included offline">PMID</a> <a class="external text online" href="https://pubmed.ncbi.nlm.nih.gov/1137231" rel="nofollow">1137231</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=American+Psychologist&amp;rft.atitle=Microwaves+and+Behavior&amp;rft.volume=30&amp;rft.issue=3&amp;rft.pages=391-401&amp;rft.date=1975-03-01&amp;rft_id=info%3Adoi%2F10.1037%2F0003-066x.30.3.391&amp;rft_id=info%3Apmid%2F1137231&amp;rft.aulast=Justesen&amp;rft.aufirst=Don&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation journal cs1" id="CITEREFBryantAnalog_Devices2013">Bryant, James; Analog Devices (2013). <a class="external text online" href="http://www.analog.com/library/analogDialogue/archives/47-06/multipliers_modulators.pdf" rel="nofollow">"Multipliers vs. Modulators"</a> <span class="cs1-format">(PDF)</span>. <i>Analog Dialogue</i>. <b>47</b> (2): 3.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Analog+Dialogue&amp;rft.atitle=Multipliers+vs.+Modulators&amp;rft.volume=47&amp;rft.issue=2&amp;rft.pages=3&amp;rft.date=2013&amp;rft.aulast=Bryant&amp;rft.aufirst=James&amp;rft.au=Analog+Devices&amp;rft_id=http%3A%2F%2Fwww.analog.com%2Flibrary%2FanalogDialogue%2Farchives%2F47-06%2Fmultipliers_modulators.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASignal+modulation"></span></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2></div>
+<ul><li><a class="external text online" href="http://webdemo.inue.uni-stuttgart.de/webdemos/02_lectures/communication_3/soft_demapping" rel="nofollow">Interactive presentation of soft-demapping for AWGN-channel in a web-demo</a> Institute of Telecommunications, University of Stuttgart</li>
+<li><a class="external text online" href="http://ittrap.com/modemmodulation-and-demodulation/" rel="nofollow">Modem (Modulation and Demodulation)</a></li>
+<li><a class="external text online" href="https://www.ac.uma.es/~guille/codsim2.0/" rel="nofollow">CodSim 2.0: Open source Virtual Laboratory for Digital Data Communications Model</a> Department of Computer Architecture, University of Malaga. Simulates Digital line encodings and Digital Modulations. Written in HTML for any web browser.</li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Analog_and_digital_audio_broadcasting4934" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Analog_and_digital_audio_broadcasting4934" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Analog_recording" title="Analog recording — not included offline">Analog</a> and <a class="online" href="https://en.wikipedia.org/wiki/Digital_audio" title="Digital audio — not included offline">digital audio</a> <a class="online" href="https://en.wikipedia.org/wiki/Broadcasting" title="Broadcasting — not included offline">broadcasting</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Terrestrial</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Radio.html" title="Radio">Radio</a> <a class="mw-redirect" href="Signal_modulation.html" title="Modulation">modulation</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Amplitude_modulation.html" title="Amplitude modulation">AM</a></li>
+<li><a href="Frequency_modulation.html" title="Frequency modulation">FM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing" title="Orthogonal frequency-division multiplexing — not included offline">COFDM</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Frequency_allocation" title="Frequency allocation — not included offline">Frequency allocations</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Longwave" title="Longwave — not included offline">LW</a> (<a class="online" href="https://en.wikipedia.org/wiki/Low_frequency" title="Low frequency — not included offline">LF</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Medium_wave" title="Medium wave — not included offline">MW</a> (<a class="online" href="https://en.wikipedia.org/wiki/Medium_frequency" title="Medium frequency — not included offline">MF</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shortwave_radio" title="Shortwave radio — not included offline">SW</a> (<a class="online" href="https://en.wikipedia.org/wiki/High_frequency" title="High frequency — not included offline">HF</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Very_high_frequency" title="Very high frequency — not included offline">VHF</a> (<a class="online" href="https://en.wikipedia.org/wiki/Band_I" title="Band I — not included offline">low</a> / <a class="online" href="https://en.wikipedia.org/wiki/Band_II" title="Band II — not included offline">mid</a> / <a class="online" href="https://en.wikipedia.org/wiki/Band_III" title="Band III — not included offline">high</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/L_band" title="L band — not included offline">L band</a> (<a class="online" href="https://en.wikipedia.org/wiki/Ultra_high_frequency" title="Ultra high frequency — not included offline">UHF</a>)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Digital systems</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/CAM-D" title="CAM-D — not included offline">CAM-D</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Audio_Broadcasting" title="Digital Audio Broadcasting — not included offline">DAB/DAB+</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Radio_Mondiale" title="Digital Radio Mondiale — not included offline">DRM/DRM+</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISDB-T#ISDB-Tsb" title="ISDB-T — not included offline">ISDB-Tsb</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FMeXtra" title="FMeXtra — not included offline">FMeXtra</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HD_Radio" title="HD Radio — not included offline">HD Radio</a></li>
+<li>CDR</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVB-T2" title="DVB-T2 — not included offline">DVB-T2 Lite</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Satellite</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Frequency allocations</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/C_band_(IEEE)" title="C band (IEEE) — not included offline">C band</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ku_band" title="Ku band — not included offline">K<sub>u</sub> band</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/L_band" title="L band — not included offline">L band</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/S_band" title="S band — not included offline">S band</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Digital systems</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Astra_Digital_Radio" title="Astra Digital Radio — not included offline">ADR</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Digital_audio_broadcasting" title="Digital audio broadcasting — not included offline">DAB-S</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DVB-SH" title="DVB-SH — not included offline">DVB-SH</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/S-DMB" title="S-DMB — not included offline">S-DMB</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ETSI_Satellite_Digital_Radio" title="ETSI Satellite Digital Radio — not included offline">SDR</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Commercial_broadcasting" title="Commercial broadcasting — not included offline">Commercial radio</a> providers</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/SiriusXM" title="SiriusXM — not included offline">SiriusXM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/SiriusXM_Canada" title="SiriusXM Canada — not included offline">Canada</a></li></ul></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Audio_codec" title="Audio codec — not included offline">Codecs</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Advanced_Audio_Coding" title="Advanced Audio Coding — not included offline">AAC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Extended_Adaptive_Multi-Rate_%E2%80%93_Wideband" title="Extended Adaptive Multi-Rate – Wideband — not included offline">AMR-WB+</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/High-Definition_Coding" title="High-Definition Coding — not included offline">HDC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/High-Efficiency_Advanced_Audio_Coding" title="High-Efficiency Advanced Audio Coding — not included offline">HE-AAC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II" title="MPEG-1 Audio Layer II — not included offline">MPEG-1 Audio Layer II</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dynamic_Resolution_Adaptation" title="Dynamic Resolution Adaptation — not included offline">DRA+</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Subcarrier" title="Subcarrier — not included offline">Subcarrier</a> signals</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude_modulation_signalling_system" title="Amplitude modulation signalling system — not included offline">AMSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DirectBand" title="DirectBand — not included offline">DirectBand</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Program-associated_data" title="Program-associated data — not included offline">PAD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radio_Data_System" title="Radio Data System — not included offline">RDS/RBDS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Subsidiary_communications_authority" title="Subsidiary communications authority — not included offline">SCA/SCMO</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_Radio_Channel" title="Data Radio Channel — not included offline">DARC</a></li></ul>
+</div></td></tr><tr><td class="navbox-list navbox-odd" colspan="2" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Related_topics786" style="font-size:114%;margin:0 4em">Related topics</div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Technical (audio)</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Audio_data_compression" title="Audio data compression — not included offline">Audio data compression</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Audio_signal_processing" title="Audio signal processing — not included offline">Audio signal processing</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Technical (<a class="online" href="https://en.wikipedia.org/wiki/AM_stereo" title="AM stereo — not included offline">AM stereo</a> formats)</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/AM_stereo#Belar_System" title="AM stereo — not included offline">Belar</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/C-QUAM" title="C-QUAM — not included offline">C-QUAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AM_stereo#Harris_System" title="AM stereo — not included offline">Harris</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AM_stereo#Kahn-Hazeltine" title="AM stereo — not included offline">Kahn-Hazeltine</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AM_stereo#Magnavox_System" title="AM stereo — not included offline">Magnavox</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Technical (emission)</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/AM_broadcasting" title="AM broadcasting — not included offline">AM broadcasting</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AM_expanded_band" title="AM expanded band — not included offline">AM expanded band</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cable_radio" title="Cable radio — not included offline">Cable radio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_radio" title="Digital radio — not included offline">Digital radio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Error_detection_and_correction" title="Error detection and correction — not included offline">Error detection and correction</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FM_broadcast_band" title="FM broadcast band — not included offline">FM broadcast band</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FM_broadcasting" title="FM broadcasting — not included offline">FM broadcasting</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FM_extended_band_in_Brazil" title="FM extended band in Brazil — not included offline">FM extended band in Brazil</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multipath_propagation" title="Multipath propagation — not included offline">Multipath propagation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shortwave_relay_station" title="Shortwave relay station — not included offline">Shortwave relay station</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Cultural</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/History_of_radio" title="History of radio — not included offline">History of radio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/International_broadcasting" title="International broadcasting — not included offline">International broadcasting</a></li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><b><span class="nowrap"><span class="noviewer" typeof="mw:File"><span></span></span> </span><a class="online" href="https://en.wikipedia.org/wiki/Portal:Radio" title="Portal:Radio — not included offline">Radio portal</a></b></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Comparison_of_radio_systems" title="Comparison of radio systems — not included offline">Comparison of radio systems</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Amateur_radio_digital_modes1099" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="3" scope="col"><div id="Amateur_radio_digital_modes1099" style="font-size:114%;margin:0 4em"><a href="Amateur_radio.html" title="Amateur radio">Amateur radio</a> digital modes</div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">Frequency-shift keying (FSK)</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Radioteletype" title="Radioteletype — not included offline">RTTY</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AMTOR" title="AMTOR — not included offline">AMTOR</a> / <a class="online" href="https://en.wikipedia.org/wiki/SITOR" title="SITOR — not included offline">SITOR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PACTOR" title="PACTOR — not included offline">PACTOR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CLOVER2000" title="CLOVER2000 — not included offline">CLOVER2000</a></li>
+<li><a href="Packet_radio.html" title="Packet radio">Packet radio</a> (<a class="online" href="https://en.wikipedia.org/wiki/Bell_103" title="Bell 103 — not included offline">Bell 103</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bell_202" title="Bell 202 — not included offline">Bell 202</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/M17_(amateur_radio)" title="M17 (amateur radio) — not included offline">M17</a></li></ul>
+</div></td><td class="noviewer navbox-image" rowspan="5" style="width:1px;padding:0 0 0 2px"><div><span typeof="mw:File"><span></span></span></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Multiple_frequency-shift_keying" title="Multiple frequency-shift keying — not included offline">Multiple frequency-shift keying (MFSK)</a></th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Olivia_MFSK" title="Olivia MFSK — not included offline">Olivia MFSK</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Contestia" title="Contestia — not included offline">Contestia</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#JT65" title="WSJT (amateur radio software) — not included offline">JT65</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#FSK441" title="WSJT (amateur radio software) — not included offline">FSK441</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/WSJT_(amateur_radio_software)#JT6M" title="WSJT (amateur radio software) — not included offline">JT6M</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/WSPR_(amateur_radio_software)" title="WSPR (amateur radio software) — not included offline">WSPR</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FT8" title="FT8 — not included offline">FT8</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Phase-shift_keying" title="Phase-shift keying — not included offline">Phase-shift keying (PSK)</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/PSK31" title="PSK31 — not included offline">PSK31</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PSK63" title="PSK63 — not included offline">PSK63</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Q15X25" title="Q15X25 — not included offline">Q15X25</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/COFDM" title="COFDM — not included offline">COFDM</a></th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/MT63" title="MT63 — not included offline">MT63</a> (based on PSK)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Non-traditional digital modes</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Hellschreiber" title="Hellschreiber — not included offline">Hellschreiber (Feld-Hell)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/On%E2%80%93off_keying" title="On–off keying — not included offline">On–off keying</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_wave" title="Continuous wave — not included offline">Continuous wave</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Modulated_continuous_wave" title="Modulated continuous wave — not included offline">Modulated continuous wave</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pulse_modulation" title="Pulse modulation — not included offline">Pulse modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum" title="Frequency-hopping spread spectrum — not included offline">Frequency-hopping spread spectrum (FHSS)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Direct-sequence_spread_spectrum" title="Direct-sequence spread spectrum — not included offline">Direct-sequence spread spectrum (DSSS)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AMPRNet" title="AMPRNet — not included offline">AMPRNet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DAPNET" title="DAPNET — not included offline">DAPNET</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Telecommunications6248" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible mw-collapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Telecommunications6248" style="font-size:114%;margin:0 4em"><a href="Telecommunications.html" title="Telecommunications">Telecommunications</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/History_of_telecommunication" title="History of telecommunication — not included offline">History</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Beacon#For_defensive_communications" title="Beacon — not included offline">Beacon</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_broadcasting" title="History of broadcasting — not included offline">Broadcasting</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cable_protection_system" title="Cable protection system — not included offline">Cable protection system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cable_television" title="Cable television — not included offline">Cable TV</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Communications_satellite#History" title="Communications satellite — not included offline">Communications satellite</a></li>
+<li><a href="Computer_network.html#History" title="Computer network">Computer network</a></li>
+<li><a href="Data_compression.html" title="Data compression">Data compression</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Audio_coding_format" title="Audio coding format — not included offline">audio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Discrete_cosine_transform" title="Discrete cosine transform — not included offline">DCT</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Image_compression" title="Image compression — not included offline">image</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Video_coding_format" title="Video coding format — not included offline">video</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_media" title="Digital media — not included offline">Digital media</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Internet_video" title="Internet video — not included offline">Internet video</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Online_video_platform" title="Online video platform — not included offline">online video platform</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Social_media" title="Social media — not included offline">social media</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Streaming_media" title="Streaming media — not included offline">streaming</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drums_in_communication" title="Drums in communication — not included offline">Drums</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Edholm%27s_law" title="Edholm's law — not included offline">Edholm's law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrical_telegraph#History" title="Electrical telegraph — not included offline">Electrical telegraph</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fax#History" title="Fax — not included offline">Fax</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heliograph#History" title="Heliograph — not included offline">Heliographs</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hydraulic_telegraph#Greek_hydraulic_semaphore_system" title="Hydraulic telegraph — not included offline">Hydraulic telegraph</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_Age" title="Information Age — not included offline">Information Age</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Information_revolution" title="Information revolution — not included offline">Information revolution</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_the_Internet" title="History of the Internet — not included offline">Internet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mass_media#History" title="Mass media — not included offline">Mass media</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_mobile_phones" title="History of mobile phones — not included offline">Mobile phone</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Smartphone" title="Smartphone — not included offline">Smartphone</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optical_communication" title="Optical communication — not included offline">Optical telecommunication</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optical_telegraph" title="Optical telegraph — not included offline">Optical telegraphy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pager" title="Pager — not included offline">Pager</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photophone" title="Photophone — not included offline">Photophone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_prepaid_mobile_phones" title="History of prepaid mobile phones — not included offline">Prepaid mobile phone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_radio" title="History of radio — not included offline">Radio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radiotelephone" title="Radiotelephone — not included offline">Radiotelephone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Communications_satellite" title="Communications satellite — not included offline">Satellite communications</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semaphore" title="Semaphore — not included offline">Semaphore</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Phryctoria" title="Phryctoria — not included offline">Phryctoria</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor" title="Semiconductor — not included offline">Semiconductor</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor_device" title="Semiconductor device — not included offline">device</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MOSFET" title="MOSFET — not included offline">MOSFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_the_transistor" title="History of the transistor — not included offline">transistor</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Smoke_signal" title="Smoke signal — not included offline">Smoke signals</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_telecommunication" title="History of telecommunication — not included offline">Telecommunications history</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telautograph" title="Telautograph — not included offline">Telautograph</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telegraphy" title="Telegraphy — not included offline">Telegraphy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Teleprinter" title="Teleprinter — not included offline">Teleprinter</a> (teletype)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telephone" title="Telephone — not included offline">Telephone</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/History_of_the_telephone" title="History of the telephone — not included offline">history</a></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/The_Telephone_Cases" title="The Telephone Cases — not included offline">The Telephone Cases</a></i></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_television" title="History of television — not included offline">Television</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Digital_television" title="Digital television — not included offline">digital</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Streaming_television" title="Streaming television — not included offline">streaming</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Submarine_communications_cable#Early_history:_telegraph_and_coaxial_cables" title="Submarine communications cable — not included offline">Undersea telegraph line</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_videotelephony" title="History of videotelephony — not included offline">Videotelephony</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Whistled_language" title="Whistled language — not included offline">Whistled language</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Wireless_revolution" title="Wireless revolution — not included offline">Wireless revolution</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Pioneers</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Nasir_Ahmed_(engineer)" title="Nasir Ahmed (engineer) — not included offline">Nasir Ahmed</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Edwin_Howard_Armstrong" title="Edwin Howard Armstrong — not included offline">Edwin Howard Armstrong</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mohamed_M._Atalla" title="Mohamed M. Atalla — not included offline">Mohamed M. Atalla</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Logie_Baird" title="John Logie Baird — not included offline">John Logie Baird</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Paul_Baran" title="Paul Baran — not included offline">Paul Baran</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Bardeen" title="John Bardeen — not included offline">John Bardeen</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alexander_Graham_Bell" title="Alexander Graham Bell — not included offline">Alexander Graham Bell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Emile_Berliner" title="Emile Berliner — not included offline">Emile Berliner</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tim_Berners-Lee" title="Tim Berners-Lee — not included offline">Tim Berners-Lee</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Francis_Blake_(inventor)" title="Francis Blake (inventor) — not included offline">Francis Blake</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose" title="Jagadish Chandra Bose — not included offline">Jagadish Chandra Bose</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_Bourseul" title="Charles Bourseul — not included offline">Charles Bourseul</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Walter_Houser_Brattain" title="Walter Houser Brattain — not included offline">Walter Houser Brattain</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vint_Cerf" title="Vint Cerf — not included offline">Vint Cerf</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Claude_Chappe" title="Claude Chappe — not included offline">Claude Chappe</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Yogen_Dalal" title="Yogen Dalal — not included offline">Yogen Dalal</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Donald_Davies" title="Donald Davies — not included offline">Donald Davies</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Daniel_Davis_Jr." title="Daniel Davis Jr. — not included offline">Daniel Davis Jr.</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amos_Dolbear" title="Amos Dolbear — not included offline">Amos Dolbear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thomas_Edison" title="Thomas Edison — not included offline">Thomas Edison</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Philo_Farnsworth" title="Philo Farnsworth — not included offline">Philo Farnsworth</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Reginald_Fessenden" title="Reginald Fessenden — not included offline">Reginald Fessenden</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lee_de_Forest" title="Lee de Forest — not included offline">Lee de Forest</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Elisha_Gray" title="Elisha Gray — not included offline">Elisha Gray</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oliver_Heaviside" title="Oliver Heaviside — not included offline">Oliver Heaviside</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Robert_Hooke" title="Robert Hooke — not included offline">Robert Hooke</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Erna_Schneider_Hoover" title="Erna Schneider Hoover — not included offline">Erna Schneider Hoover</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Harold_Hopkins_(physicist)" title="Harold Hopkins (physicist) — not included offline">Harold Hopkins</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gardiner_Greene_Hubbard" title="Gardiner Greene Hubbard — not included offline">Gardiner Greene Hubbard</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bob_Kahn" title="Bob Kahn — not included offline">Bob Kahn</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dawon_Kahng" title="Dawon Kahng — not included offline">Dawon Kahng</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_K._Kao" title="Charles K. Kao — not included offline">Charles K. Kao</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Narinder_Singh_Kapany" title="Narinder Singh Kapany — not included offline">Narinder Singh Kapany</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hedy_Lamarr" title="Hedy Lamarr — not included offline">Hedy Lamarr</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Roberto_Landell_de_Moura" title="Roberto Landell de Moura — not included offline">Roberto Landell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Innocenzo_Manzetti" title="Innocenzo Manzetti — not included offline">Innocenzo Manzetti</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Guglielmo_Marconi" title="Guglielmo Marconi — not included offline">Guglielmo Marconi</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Robert_Metcalfe" title="Robert Metcalfe — not included offline">Robert Metcalfe</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Antonio_Meucci" title="Antonio Meucci — not included offline">Antonio Meucci</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Samuel_Morse" title="Samuel Morse — not included offline">Samuel Morse</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jun-ichi_Nishizawa" title="Jun-ichi Nishizawa — not included offline">Jun-ichi Nishizawa</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_Grafton_Page" title="Charles Grafton Page — not included offline">Charles Grafton Page</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radia_Perlman" title="Radia Perlman — not included offline">Radia Perlman</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Alexander_Stepanovich_Popov" title="Alexander Stepanovich Popov — not included offline">Alexander Stepanovich Popov</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tivadar_Pusk%C3%A1s" title="Tivadar Puskás — not included offline">Tivadar Puskás</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Johann_Philipp_Reis" title="Johann Philipp Reis — not included offline">Johann Philipp Reis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Claude_Shannon" title="Claude Shannon — not included offline">Claude Shannon</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Almon_Brown_Strowger" title="Almon Brown Strowger — not included offline">Almon Brown Strowger</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Henry_Sutton_(inventor)" title="Henry Sutton (inventor) — not included offline">Henry Sutton</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_Sumner_Tainter" title="Charles Sumner Tainter — not included offline">Charles Sumner Tainter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nikola_Tesla" title="Nikola Tesla — not included offline">Nikola Tesla</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Camille_Tissot" title="Camille Tissot — not included offline">Camille Tissot</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alfred_Vail" title="Alfred Vail — not included offline">Alfred Vail</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thomas_A._Watson" title="Thomas A. Watson — not included offline">Thomas A. Watson</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_Wheatstone" title="Charles Wheatstone — not included offline">Charles Wheatstone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vladimir_K._Zworykin" title="Vladimir K. Zworykin — not included offline">Vladimir K. Zworykin</a></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/List_of_Internet_pioneers" title="List of Internet pioneers — not included offline">Internet pioneers</a></i></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Transmission_medium" title="Transmission medium — not included offline">Transmission<br/>media</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Coaxial_cable.html" title="Coaxial cable">Coaxial cable</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fiber-optic_communication" title="Fiber-optic communication — not included offline">Fiber-optic communication</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Optical_fiber" title="Optical fiber — not included offline">optical fiber</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Free-space_optical_communication" title="Free-space optical communication — not included offline">Free-space optical communication</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Molecular_communication" title="Molecular communication — not included offline">Molecular communication</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radio_wave" title="Radio wave — not included offline">Radio waves</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Wireless" title="Wireless — not included offline">wireless</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Transmission_line" title="Transmission line — not included offline">Transmission line</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Telecommunication_circuit" title="Telecommunication circuit — not included offline">telecommunication circuit</a></li></ul></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Network_topology" title="Network topology — not included offline">Network topology</a><br/>and switching</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Bandwidth_(computing)" title="Bandwidth (computing) — not included offline">Bandwidth</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telecommunications_link" title="Telecommunications link — not included offline">Links</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Network_switch" title="Network switch — not included offline">Network switching</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Circuit_switching" title="Circuit switching — not included offline">circuit</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Packet_switching" title="Packet switching — not included offline">packet</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Node_(networking)" title="Node (networking) — not included offline">Nodes</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Terminal_(telecommunication)" title="Terminal (telecommunication) — not included offline">terminal</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telephone_exchange" title="Telephone exchange — not included offline">Telephone exchange</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Multiplexing" title="Multiplexing — not included offline">Multiplexing</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Space-division_multiple_access" title="Space-division multiple access — not included offline">Space-division</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">Frequency-division</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Time-division_multiplexing" title="Time-division multiplexing — not included offline">Time-division</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Polarization-division_multiplexing" title="Polarization-division multiplexing — not included offline">Polarization-division</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Orbital_angular_momentum_multiplexing" title="Orbital angular momentum multiplexing — not included offline">Orbital angular-momentum</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Code-division_multiple_access" title="Code-division multiple access — not included offline">Code-division</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Concepts</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Communication_protocol" title="Communication protocol — not included offline">Communication protocol</a></li>
+<li><a href="Computer_network.html" title="Computer network">Computer network</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Data_communication" title="Data communication — not included offline">Data transmission</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Store_and_forward" title="Store and forward — not included offline">Store and forward</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telecommunications_equipment" title="Telecommunications equipment — not included offline">Telecommunications equipment</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Telecommunications_network" title="Telecommunications network — not included offline">Types of network</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Cellular_network" title="Cellular network — not included offline">Cellular network</a></li>
+<li><a href="Ethernet.html" title="Ethernet">Ethernet</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Integrated_Services_Digital_Network" title="Integrated Services Digital Network — not included offline">ISDN</a></li>
+<li><a href="Local_area_network.html" title="Local area network">LAN</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mobile_telephony" title="Mobile telephony — not included offline">Mobile</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Next-generation_network" title="Next-generation network — not included offline">NGN</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Public_switched_telephone_network" title="Public switched telephone network — not included offline">Public Switched Telephone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radio_network" title="Radio network — not included offline">Radio</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Television_broadcasting" title="Television broadcasting — not included offline">Television</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Telex" title="Telex — not included offline">Telex</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/UUCP" title="UUCP — not included offline">UUCP</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wide_area_network" title="Wide area network — not included offline">WAN</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wireless_network" title="Wireless network — not included offline">Wireless network</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Telecommunications_network" title="Telecommunications network — not included offline">Notable networks</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/ARPANET" title="ARPANET — not included offline">ARPANET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/BITNET" title="BITNET — not included offline">BITNET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CYCLADES" title="CYCLADES — not included offline">CYCLADES</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FidoNet" title="FidoNet — not included offline">FidoNet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Internet" title="Internet — not included offline">Internet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Internet2" title="Internet2 — not included offline">Internet2</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/JANET" title="JANET — not included offline">JANET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NPL_network" title="NPL network — not included offline">NPL network</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TANet" title="TANet — not included offline">TANet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Toasternet" title="Toasternet — not included offline">Toasternet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Usenet" title="Usenet — not included offline">Usenet</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Locations</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Africa</li>
+<li>Americas
+<ul><li>North</li>
+<li>South</li></ul></li>
+<li>Antarctica</li>
+<li>Asia</li>
+<li>Europe</li>
+<li>Oceania</li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/List_of_telecommunications_regulatory_bodies" title="List of telecommunications regulatory bodies — not included offline">Global telecommunications regulation bodies</a></i></li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><span class="nowrap"><span class="noviewer" typeof="mw:File"><span></span></span> </span><a class="online" href="https://en.wikipedia.org/wiki/Portal:Telecommunication" title="Portal:Telecommunication — not included offline">Telecommunication portal</a></li>
+<li><span class="noviewer" typeof="mw:File"><span title="Category"></span></span> Category</li>
+<li><span class="noviewer" typeof="mw:File"><span title="List-Class article"></span></span> <a class="online" href="https://en.wikipedia.org/wiki/Outline_of_telecommunication" title="Outline of telecommunication — not included offline">Outline</a></li>
+<li><span class="noviewer" typeof="mw:File"></span> <a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Telecommunications" title="commons:Category:Telecommunications">Commons</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q170474#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1212" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q170474#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1212" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://d-nb.info/gnd/4039849-3" rel="nofollow">GND</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://id.loc.gov/authorities/sh85086466" rel="nofollow">United States</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Modulation (électronique)"><a class="external text online" href="https://catalogue.bnf.fr/ark:/12148/cb11941892m" rel="nofollow">France</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Modulation (électronique)"><a class="external text online" href="https://data.bnf.fr/ark:/12148/cb11941892m" rel="nofollow">BnF data</a></span></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007541016105171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/23b6f612-f83c-4d7c-bcf8-c4b88f303672" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Signal_modulation&amp;oldid=1340226293" title="Last edited on 2026-02-24">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

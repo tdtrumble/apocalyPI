@@ -1,0 +1,800 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Dead reckoning</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Dead reckoning</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">For other uses, see <a class="mw-redirect mw-disambig online" href="https://en.wikipedia.org/wiki/Dead_reckoning_(disambiguation)" title="Dead reckoning (disambiguation) — not included offline">Dead reckoning (disambiguation)</a>.</div>
+<p>
+<span class="anchor" id="2D"></span><span class="anchor" id="3D"></span>
+</p>
+<p>In <a href="Navigation.html" title="Navigation">navigation</a>, <b>dead reckoning</b> is the process of calculating the current position of a moving object by using a previously determined position, or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Fix_(position)" title="Fix (position) — not included offline">fix</a>, and incorporating estimates of speed, heading (or direction or course), and elapsed time. The corresponding term in biology, to describe the processes by which animals update their estimates of position or heading, is <a class="online" href="https://en.wikipedia.org/wiki/Path_integration" title="Path integration — not included offline">path integration</a>.
+</p><p>Advances in <a class="online" href="https://en.wikipedia.org/wiki/Navigational_aid" title="Navigational aid — not included offline">navigational aids</a> that give accurate information on position, in particular <a class="online" href="https://en.wikipedia.org/wiki/Satellite_navigation" title="Satellite navigation — not included offline">satellite navigation</a> using the <a href="Global_Positioning_System.html" title="Global Positioning System">Global Positioning System</a>, have made simple dead reckoning by humans obsolete for most purposes. However, <a class="online" href="https://en.wikipedia.org/wiki/Inertial_navigation_system" title="Inertial navigation system — not included offline">inertial navigation systems</a>, which provide very accurate directional information, use dead reckoning and are very widely applied.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Etymology">Etymology</h2></div>
+<p>Contrary to myth, the term "dead reckoning" was not originally used to abbreviate "deduced reckoning", nor is it a misspelling of the term "ded reckoning". The use of "ded" or "deduced reckoning" is not known to have appeared earlier than 1931, much later in history than "dead reckoning", which appeared as early as 1613 according to the <a class="online" href="https://en.wikipedia.org/wiki/Oxford_English_Dictionary" title="Oxford English Dictionary — not included offline">Oxford English Dictionary</a>. The original intention of "dead" in the term is generally assumed to mean using a stationary object that is "dead in the water" as a basis for calculations. Additionally, at the time the first appearance of "dead reckoning", "ded" was considered a common spelling of "dead". This potentially led to later confusion of the origin of the term.<sup class="reference" id="cite_ref-1"><a href="#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>
+</p><p>By analogy with their navigational use, the words <i>dead reckoning</i> are also used to mean the process of estimating the value of any variable quantity by using an earlier value and adding whatever changes have occurred in the meantime. Often, this usage implies that the changes are not known accurately. The earlier value and the changes may be measured or calculated quantities.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Errors">Errors</h2></div>
+<p>While dead reckoning can give the best available information on the present position with little math or analysis, it is subject to significant errors of approximation. For precise positional information, both speed and direction must be accurately known at all times during travel. Most notably, dead reckoning does not account for directional drift during travel through a fluid medium. These errors tend to compound themselves over greater distances, making dead reckoning a difficult method of navigation for longer journeys.
+</p><p>For example, if displacement is measured by the number of rotations of a wheel, any discrepancy between the actual and assumed traveled distance per rotation, due perhaps to slippage or surface irregularities, will be a source of error. As each estimate of position is relative to the previous one, errors are <a class="online" href="https://en.wikipedia.org/wiki/Propagation_of_uncertainty" title="Propagation of uncertainty — not included offline">cumulative</a>, or compounding, over time.
+</p><p>The accuracy of dead reckoning can be increased significantly by using other, more reliable methods to get a new fix part way through the journey.  For example, if one was navigating on land in poor visibility, then dead reckoning could be used to get close enough to the known position of a landmark to be able to see it, before walking to the landmark itself—giving a precisely known starting point—and then setting off again.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Localization_of_mobile_sensor_nodes">Localization of mobile sensor nodes</h2></div>
+<p><a class="online" href="https://en.wikipedia.org/wiki/Location_estimation_in_sensor_networks" title="Location estimation in sensor networks — not included offline">Localizing</a> a static <a class="online" href="https://en.wikipedia.org/wiki/Sensor_node" title="Sensor node — not included offline">sensor node</a> is not a difficult task because attaching a <a href="Global_Positioning_System.html" title="Global Positioning System">Global Positioning System</a> (GPS) device suffices the need of localization. But a <a class="online" href="https://en.wikipedia.org/wiki/Mobile_wireless_sensor_network" title="Mobile wireless sensor network — not included offline">mobile sensor node</a>, which continuously changes its geographical location with time is difficult to localize. Mostly mobile sensor nodes within some particular domain for data collection can be used, <i>i.e</i>, sensor node attached to an animal within a grazing field or attached to a soldier on a battlefield. Within these scenarios a GPS device for each sensor node cannot be afforded. Some of the reasons for this include cost, size and battery drainage of constrained sensor nodes.
+To overcome this problem a limited number of reference nodes (with GPS) within a field is employed. These nodes continuously broadcast their locations and other nodes in proximity receive these locations and calculate their position using some mathematical technique like <a class="online" href="https://en.wikipedia.org/wiki/Trilateration" title="Trilateration — not included offline">trilateration</a>. For localization, at least three known reference locations are necessary to localize. Several localization algorithms based on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Sequential_Monte_Carlo" title="Sequential Monte Carlo — not included offline">Sequential Monte Carlo</a> (SMC) method have been proposed in literature.<sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-3"><a href="#cite_note-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup> Sometimes a node at some places receives only two known locations and hence it becomes impossible to localize. To overcome this problem, dead reckoning technique is used. With this technique a sensor node uses its previous calculated location for localization at later time intervals.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup> For example, at time instant 1 if node A calculates its  position as <i>loca_1</i> with the help of three known reference locations; then at time instant 2 it uses <i>loca_1</i> along with two other reference locations received from other two reference nodes.  This not only localizes a node in less time but also localizes in positions where it is difficult to get three reference locations.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Animal_navigation">Animal navigation</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Animal_navigation" title="Animal navigation — not included offline">Animal navigation</a></div>
+<p>In studies of animal navigation, dead reckoning is more commonly (though not exclusively) known as <a class="online" href="https://en.wikipedia.org/wiki/Path_integration" title="Path integration — not included offline">path integration</a>. Animals use it to estimate their current location based on their movements from their last known location. Animals such as ants, rodents, and geese have been shown to track their locations continuously relative to a starting point and to return to it, an important skill for foragers with a fixed home.<sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-7"><a href="#cite_note-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Vehicular_navigation">Vehicular navigation</h2></div>
+<div class="mw-heading mw-heading3"><h3 id="Marine">Marine</h3></div>
+<p>In marine navigation a "dead" reckoning plot generally does not take into account the effect of <a class="online" href="https://en.wikipedia.org/wiki/Ocean_current" title="Ocean current — not included offline">currents</a> or <a class="online" href="https://en.wikipedia.org/wiki/Wind" title="Wind — not included offline">wind</a>. Aboard ship a dead reckoning plot is considered important in evaluating position information and planning the movement of the vessel.<sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>
+</p><p>Dead reckoning begins with a known position, or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Fix_(position)" title="Fix (position) — not included offline">fix</a>, which is then advanced, mathematically or directly on the chart, by means of recorded heading, speed, and time. Speed can be determined by many methods. Before modern instrumentation, it was determined aboard ship using a <a class="online" href="https://en.wikipedia.org/wiki/Chip_log" title="Chip log — not included offline">chip log</a>. More modern methods include <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pit_log" title="Pit log — not included offline">pit log</a> referencing engine speed (<i>e.g</i>. in <a class="online" href="https://en.wikipedia.org/wiki/Revolutions_per_minute" title="Revolutions per minute — not included offline">rpm</a>) against a table of total displacement (for ships) or referencing one's indicated airspeed fed by the pressure from a <a class="online" href="https://en.wikipedia.org/wiki/Pitot_tube" title="Pitot tube — not included offline">pitot tube</a>. This measurement is converted to an <a class="online" href="https://en.wikipedia.org/wiki/Equivalent_airspeed" title="Equivalent airspeed — not included offline">equivalent airspeed</a> based upon known atmospheric conditions and measured errors in the indicated airspeed system. A naval vessel uses a device called a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pit_sword" title="Pit sword — not included offline">pit sword</a> (rodmeter), which uses two sensors on a metal rod to measure the electromagnetic variance caused by the ship moving through water. This change is then converted to ship's speed. Distance is determined by multiplying the speed and the time. This initial position can  then be adjusted resulting in an estimated  position by taking into account the current (known as <a class="online" href="https://en.wikipedia.org/wiki/Set_and_drift" title="Set and drift — not included offline">set and drift</a> in marine navigation). If there is  no positional information available, a new dead reckoning plot may start from an estimated position. In this case subsequent dead reckoning positions will have taken into account estimated set and drift.
+</p><p>Dead reckoning positions are calculated at predetermined intervals, and are maintained between fixes. The duration of the interval varies. Factors including one's speed made good and the nature of heading and other course changes, and the navigator's judgment determine when dead reckoning positions are calculated.
+</p><p>Before the 18th-century development of the <a class="online" href="https://en.wikipedia.org/wiki/Marine_chronometer" title="Marine chronometer — not included offline">marine chronometer</a> by <a class="online" href="https://en.wikipedia.org/wiki/John_Harrison" title="John Harrison — not included offline">John Harrison</a> and the <a class="online" href="https://en.wikipedia.org/wiki/Lunar_distance_(navigation)" title="Lunar distance (navigation) — not included offline">lunar distance method</a>, dead reckoning was the primary method of determining <a href="Longitude.html" title="Longitude">longitude</a> available to mariners such as <a class="online" href="https://en.wikipedia.org/wiki/Christopher_Columbus" title="Christopher Columbus — not included offline">Christopher Columbus</a> and <a class="online" href="https://en.wikipedia.org/wiki/John_Cabot" title="John Cabot — not included offline">John Cabot</a> on their trans-Atlantic voyages. Tools such as the <a class="online" href="https://en.wikipedia.org/wiki/Traverse_board" title="Traverse board — not included offline">traverse board</a> were developed to enable even illiterate crew members to collect the data needed for dead reckoning. <a class="online" href="https://en.wikipedia.org/wiki/Polynesian_navigation" title="Polynesian navigation — not included offline">Polynesian navigation</a>, however, uses different <a class="online" href="https://en.wikipedia.org/wiki/Wayfinding" title="Wayfinding — not included offline">wayfinding</a> techniques.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Air">Air</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Air_navigation" title="Air navigation — not included offline">Air navigation</a></div>
+<p>On 14 June, 1919, <a class="online" href="https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown" title="Transatlantic flight of Alcock and Brown — not included offline">John Alcock and Arthur Brown</a> took off from Lester's Field in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/St._John%27s,_Newfoundland" title="St. John's, Newfoundland — not included offline">St. John's</a>, <a class="online" href="https://en.wikipedia.org/wiki/Dominion_of_Newfoundland" title="Dominion of Newfoundland — not included offline">Newfoundland</a> in a <a class="online" href="https://en.wikipedia.org/wiki/Vickers_Vimy" title="Vickers Vimy — not included offline">Vickers Vimy</a>. They navigated across the <a class="online" href="https://en.wikipedia.org/wiki/Atlantic_Ocean" title="Atlantic Ocean — not included offline">Atlantic Ocean</a> by dead reckoning and landed in <a class="online" href="https://en.wikipedia.org/wiki/County_Galway" title="County Galway — not included offline">County Galway</a>, <a class="online" href="https://en.wikipedia.org/wiki/Ireland" title="Ireland — not included offline">Ireland</a> at 8:40 a.m. on 15 June completing the first non-stop <a class="online" href="https://en.wikipedia.org/wiki/Transatlantic_flight" title="Transatlantic flight — not included offline">transatlantic flight</a>. 
+</p><p>On 21 May 1927 <a class="online" href="https://en.wikipedia.org/wiki/Charles_Lindbergh" title="Charles Lindbergh — not included offline">Charles Lindbergh</a> landed in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Paris,_France" title="Paris, France — not included offline">Paris, France</a> after a successful non-stop flight from the United States in the single-engined <i><a class="online" href="https://en.wikipedia.org/wiki/Spirit_of_St._Louis" title="Spirit of St. Louis — not included offline">Spirit of St. Louis</a></i>. As the aircraft was equipped with very basic instruments, Lindbergh used dead reckoning to navigate.
+</p><p>Dead reckoning in the air is similar to dead reckoning on the sea, but slightly more complicated. The density of the air the aircraft moves through affects its performance as well as winds, weight, and power settings.
+</p><p>The basic formula for DR is Distance = Speed x Time. An aircraft flying at 250 knots airspeed for 2 hours has flown 500 nautical miles through the air. The <a class="online" href="https://en.wikipedia.org/wiki/Wind_triangle" title="Wind triangle — not included offline">wind triangle</a> is used to calculate the effects of wind on heading and airspeed to obtain a magnetic heading to steer and the speed over the ground (groundspeed). Printed tables, formulae, or an <a class="online" href="https://en.wikipedia.org/wiki/E6B" title="E6B — not included offline">E6B</a> flight computer are used to calculate the effects of air density on aircraft rate of climb, rate of fuel burn, and airspeed.<sup class="reference" id="cite_ref-9"><a href="#cite_note-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup>
+</p><p>A course line is drawn on the aeronautical chart along with estimated positions at fixed intervals (say every half hour). Visual observations of ground features are used to obtain fixes. By comparing the fix and the estimated position corrections are made to the aircraft's heading and groundspeed.
+</p><p>Dead reckoning is on the curriculum for VFR (visual flight rules – or basic level) pilots worldwide.<sup class="reference" id="cite_ref-10"><a href="#cite_note-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup>  It is taught regardless of whether the aircraft has navigation aids such as GPS, <a class="online" href="https://en.wikipedia.org/wiki/Automatic_direction_finder" title="Automatic direction finder — not included offline">ADF</a> and <a class="online" href="https://en.wikipedia.org/wiki/VHF_omnidirectional_range" title="VHF omnidirectional range — not included offline">VOR</a> and is an <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ICAO" title="ICAO — not included offline">ICAO</a> Requirement. Many flying training schools will prevent a student from using electronic aids until they have mastered dead reckoning.
+</p><p><a class="online" href="https://en.wikipedia.org/wiki/Inertial_navigation_system" title="Inertial navigation system — not included offline">Inertial navigation systems</a> (INSes), which are nearly universal on more advanced aircraft, use dead reckoning internally. The INS provides reliable navigation capability under virtually any conditions, without the need for external navigation references, although it is still prone to slight errors.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Automotive"><span class="anchor" id="ADR"></span>Automotive</h3></div>
+<style data-mw-deduplicate="TemplateStyles:r1360160623">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.ambox,.mw-parser-output .ambox+.mw-empty-elt+.mw-empty-elt+.mw-empty-elt+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}@media print{body.ns-0 .mw-parser-output .ambox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<p>The first <a class="online" href="https://en.wikipedia.org/wiki/Automotive_navigation_system" title="Automotive navigation system — not included offline">automotive navigation systems</a> pre-dated the availability of GPS and relied instead on dead reckoning-based systems.  Honda's <a class="online" href="https://en.wikipedia.org/wiki/Electro_Gyrocator" title="Electro Gyrocator — not included offline">Electro Gyrocator</a>, launched in 1981, was the first commercially available car navigation system. It used inertial navigation systems, which tracked the distance traveled, the start point, and direction headed.<sup class="reference" id="cite_ref-akerman279_11-0"><a href="#cite_note-akerman279-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup>
+</p><p>Dead reckoning is today implemented in some high-end <a class="online" href="https://en.wikipedia.org/wiki/Automotive_navigation_system" title="Automotive navigation system — not included offline">automotive navigation systems</a> in order to overcome the limitations of GPS/<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/GNSS" title="GNSS — not included offline">GNSS</a> technology alone. Satellite microwave signals are unavailable in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Parking_garage" title="Parking garage — not included offline">parking garages</a> and tunnels, and often severely degraded in <a class="online" href="https://en.wikipedia.org/wiki/Urban_canyon" title="Urban canyon — not included offline">urban canyons</a> and near trees due to blocked lines of sight to the satellites or <a class="online" href="https://en.wikipedia.org/wiki/Multipath_propagation" title="Multipath propagation — not included offline">multipath propagation</a>. In a dead-reckoning navigation system, the car is equipped with sensors that know the wheel circumference and record wheel rotations and steering direction. These sensors are often already present in cars for other purposes (<a class="online" href="https://en.wikipedia.org/wiki/Anti-lock_braking_system" title="Anti-lock braking system — not included offline">anti-lock braking system</a>, <a class="online" href="https://en.wikipedia.org/wiki/Electronic_stability_control" title="Electronic stability control — not included offline">electronic stability control</a>) and can be read by the navigation system from the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Controller-area_network" title="Controller-area network — not included offline">controller-area network</a> bus. The navigation system then uses a <a class="online" href="https://en.wikipedia.org/wiki/Kalman_filter" title="Kalman filter — not included offline">Kalman filter</a> to integrate the always-available sensor data with the accurate but occasionally unavailable position information from the satellite data into a combined position fix.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Autonomous_navigation_in_robotics">Autonomous navigation in robotics</h2></div>
+<p>Dead reckoning is utilized in some robotic applications.<sup class="reference" id="cite_ref-ChosetHutchinson2005_12-0"><a href="#cite_note-ChosetHutchinson2005-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup> It is usually used to reduce the need for sensing technology, such as <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Ultrasonic_sensor" title="Ultrasonic sensor — not included offline">ultrasonic sensors</a>, GPS, or placement of some <a class="online" href="https://en.wikipedia.org/wiki/Linear_encoder" title="Linear encoder — not included offline">linear</a> and <a class="online" href="https://en.wikipedia.org/wiki/Rotary_encoder" title="Rotary encoder — not included offline">rotary encoders</a>, in an <a class="online" href="https://en.wikipedia.org/wiki/Autonomous_robot" title="Autonomous robot — not included offline">autonomous robot</a>, thus greatly reducing cost and complexity at the expense of performance and repeatability. The proper utilization of dead reckoning in this sense would be to supply a known percentage of electrical power or <a href="Hydraulics.html" title="Hydraulics">hydraulic</a> pressure to the robot's drive motors over a given amount of time from a general starting point. Dead reckoning is not totally accurate, which can lead to errors in distance estimates ranging from a few millimeters (in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Numerical_control" title="Numerical control — not included offline">CNC machining</a>) to kilometers (in <a class="online" href="https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle" title="Unmanned aerial vehicle — not included offline">UAVs</a>), based upon the duration of the run, the speed of the robot, the length of the run, and several other factors.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Pedestrian_dead_reckoning"><span class="anchor" id="PDR"></span><span class="anchor" id="UDR"></span>Pedestrian dead reckoning</h2></div>
+<p>With the increased sensor offering in <a class="online" href="https://en.wikipedia.org/wiki/Smartphone" title="Smartphone — not included offline">smartphones</a>, built-in accelerometers can be used as a <a class="online" href="https://en.wikipedia.org/wiki/Pedometer" title="Pedometer — not included offline">pedometer</a> and built-in <a class="online" href="https://en.wikipedia.org/wiki/Magnetometer" title="Magnetometer — not included offline">magnetometer</a> as a compass heading provider. <b>Pedestrian dead reckoning</b> (<b>PDR</b>) can be used to supplement other navigation methods in a similar way to automotive navigation, or to extend navigation into areas where other navigation systems are unavailable.<sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup>
+</p><p>In a simple implementation, the user holds their phone in front of them, and each step causes their position to move forward a fixed distance in the direction measured by the compass. Accuracy is limited by the sensor precision, magnetic disturbances inside structures, and unknown variables such as carrying position and stride length. Another challenge is differentiating walking from running, and recognizing movements like bicycling, climbing stairs, or riding an elevator.
+</p><p>Before phone-based systems existed, many custom PDR systems existed. While a <a class="online" href="https://en.wikipedia.org/wiki/Pedometer" title="Pedometer — not included offline">pedometer</a> can only be used to measure linear distance traveled, PDR systems have an embedded magnetometer for heading measurement. Custom PDR systems can take many forms including special boots, belts, and watches, where the variability of carrying position has been minimized to better utilize magnetometer heading. True dead reckoning is fairly complicated, as it is not only important to minimize basic drift, but also to handle different carrying scenarios and movements, as well as hardware differences across phone models.<sup class="reference" id="cite_ref-14"><a href="#cite_note-14"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Directional_dead_reckoning">Directional dead reckoning</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/South-pointing_chariot" title="South-pointing chariot — not included offline">South-pointing chariot</a></div>
+<p>The south-pointing chariot was an ancient Chinese device consisting of a two-wheeled <a class="online" href="https://en.wikipedia.org/wiki/Horse-drawn_vehicle" title="Horse-drawn vehicle — not included offline">horse-drawn vehicle</a> which carried a pointer that was intended always to aim to the south, no matter how the chariot turned. The chariot pre-dated the navigational use of the <a href="Compass.html#Magnetic_compass" title="Compass">magnetic compass</a>, and could not <i>detect</i> the direction that was south. Instead it used a kind of <b>directional dead reckoning</b>: at the start of a journey, the pointer was aimed southward by hand, using local knowledge or astronomical observations e.g. of the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pole_Star" title="Pole Star — not included offline">Pole Star</a>. Then, as it traveled, a mechanism possibly containing <a class="online" href="https://en.wikipedia.org/wiki/Differential_(mechanical_device)" title="Differential (mechanical device) — not included offline">differential</a> gears used the different rotational speeds of the two wheels to turn the pointer relative to the body of the chariot by the angle of turns made (subject to available mechanical accuracy), keeping the pointer aiming in its original direction, to the south. Errors, as always with dead reckoning, would accumulate as distance traveled increased.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="For_networked_games">For networked games</h2></div>
+<p>Networked games and simulation tools routinely use dead reckoning to predict where an actor should be right now, using its last known kinematic state (position, velocity, acceleration, orientation, and angular velocity).<sup class="reference" id="cite_ref-Murphy2011_15-0"><a href="#cite_note-Murphy2011-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup> This is primarily needed because it is impractical to send network updates at the rate that most games run, 60 Hz. The basic solution starts by projecting into the future using linear physics:<sup class="reference" id="cite_ref-16"><a href="#cite_note-16"><span class="cite-bracket">[</span>16<span class="cite-bracket">]</span></a></sup>
+</p><p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle P_{t}=P_{0}+V_{0}T+{\frac {1}{2}}A_{0}T^{2}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>T</mi>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mrow>
+<msub>
+<mi>A</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<msup>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle P_{t}=P_{0}+V_{0}T+{\frac {1}{2}}A_{0}T^{2}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>This formula is used to move the object until a new update is received over the network. At that point, the problem is that there are now two kinematic states: the currently estimated position and the just received, actual position. Resolving these two states in a believable way can be quite complex. One approach is to create a curve (e.g. cubic <a class="online" href="https://en.wikipedia.org/wiki/B%C3%A9zier_curve" title="Bézier curve — not included offline">Bézier splines</a>, <a class="online" href="https://en.wikipedia.org/wiki/Centripetal_Catmull%E2%80%93Rom_spline" title="Centripetal Catmull–Rom spline — not included offline">centripetal Catmull–Rom splines</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Cubic_Hermite_spline" title="Cubic Hermite spline — not included offline">Hermite curves</a>)<sup class="reference" id="cite_ref-17"><a href="#cite_note-17"><span class="cite-bracket">[</span>17<span class="cite-bracket">]</span></a></sup> between the two states while still projecting into the future. Another technique is to use projective velocity blending, which is the blending of two projections (last known and current) where the current projection uses a blending between the last known and current velocity over a set time.<sup class="reference" id="cite_ref-Murphy2011_15-1"><a href="#cite_note-Murphy2011-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup>
+</p>
+<ul><li><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V_{b}=V_{0}+\left({\acute {V}}_{0}-V_{0}\right){\hat {T}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>V</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>T</mi>
+<mo stretchy="false">^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V_{b}=V_{0}+\left({\acute {V}}_{0}-V_{0}\right){\hat {T}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle V_{b}=V_{0}+\left({\acute {V}}_{0}-V_{0}\right){\hat {T}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/06f091e1bd889361b7921636.svg" style="vertical-align: -1.838ex; width:23.669ex; height:4.843ex;"/></span></li>
+<li><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle P_{t}=P_{0}+V_{b}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+<msub>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mrow>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>A</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<msubsup>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msubsup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle P_{t}=P_{0}+V_{b}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle P_{t}=P_{0}+V_{b}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ee15b73d7ff67c96188ab0c5.svg" style="vertical-align: -1.838ex; width:25.723ex; height:5.176ex;"/></span></li>
+<li><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {P}}_{t}={\acute {P}}_{0}+{\acute {V}}_{0}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>V</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<msub>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mrow>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>A</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<msubsup>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msubsup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {P}}_{t}={\acute {P}}_{0}+{\acute {V}}_{0}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {P}}_{t}={\acute {P}}_{0}+{\acute {V}}_{0}T_{t}+{\frac {1}{2}}{\acute {A}}_{0}T_{t}^{2}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/34174f6fcf26c266c5fd7c9f.svg" style="vertical-align: -1.838ex; width:26.911ex; height:5.176ex;"/></span></li>
+<li><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Pos=P_{t}+\left({\acute {P}}_{t}-P_{t}\right){\hat {T}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>P</mi>
+<mi>o</mi>
+<mi>s</mi>
+<mo>=</mo>
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>+</mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>T</mi>
+<mo stretchy="false">^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Pos=P_{t}+\left({\acute {P}}_{t}-P_{t}\right){\hat {T}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Pos=P_{t}+\left({\acute {P}}_{t}-P_{t}\right){\hat {T}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6d877f990e78527dfe2ebb88.svg" style="vertical-align: -1.838ex; width:24.954ex; height:4.843ex;"/></span></li></ul>
+<p>The first equation calculates a blended velocity <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V_{b}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V_{b}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle V_{b}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/97cbb3085abd96feee12c027.svg" style="vertical-align: -0.671ex; width:2.293ex; height:2.509ex;"/></span> given the client-side velocity at the time of the last server update <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle V_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/8b5453d3e96567bbaf7a8924.svg" style="vertical-align: -0.671ex; width:2.409ex; height:2.509ex;"/></span> and the last known server-side velocity <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {V}}_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>V</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {V}}_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {V}}_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/49fc8eeb8924ea8271feb0ee.svg" style="vertical-align: -0.671ex; width:2.841ex; height:3.176ex;"/></span>. This essentially blends from the client-side velocity towards the server-side velocity for a smooth transition. Note that <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\hat {T}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>T</mi>
+<mo stretchy="false">^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\hat {T}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\hat {T}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/9b29cdf58cd141addb6b76c2.svg" style="vertical-align: -0.338ex; width:1.774ex; height:2.843ex;"/></span> should go from zero (at the time of the server update) to one (at the time at which the next update should be arriving). A late server update is unproblematic as long as <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\hat {T}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>T</mi>
+<mo stretchy="false">^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\hat {T}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\hat {T}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/9b29cdf58cd141addb6b76c2.svg" style="vertical-align: -0.338ex; width:1.774ex; height:2.843ex;"/></span> remains at one.
+</p><p>Next, two positions are calculated: firstly, the blended velocity <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V_{b}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V_{b}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle V_{b}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/97cbb3085abd96feee12c027.svg" style="vertical-align: -0.671ex; width:2.293ex; height:2.509ex;"/></span> and the last known server-side acceleration <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {A}}_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>A</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {A}}_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {A}}_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/f089f46234cdb4aa9ab8ca9a.svg" style="vertical-align: -0.671ex; width:2.83ex; height:3.343ex;"/></span> are used to calculate <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle P_{t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle P_{t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle P_{t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/5a608d7a1a8cc3afce24a19b.svg" style="vertical-align: -0.671ex; width:2.318ex; height:2.509ex;"/></span>. This is a position which is projected from the client-side start position <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle P_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle P_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle P_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4419ea708d517112a127bef4.svg" style="vertical-align: -0.671ex; width:2.547ex; height:2.509ex;"/></span> based on <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle T_{t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>T</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle T_{t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle T_{t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/c2f37376fffcf0ec085e3179.svg" style="vertical-align: -0.671ex; width:2.184ex; height:2.509ex;"/></span>, the time which has passed since the last server update. Secondly, the same equation is used with the last known server-side parameters to calculate the position projected from the last known server-side position <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {P}}_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {P}}_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {P}}_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/2cb24167bf5d829bd1479911.svg" style="vertical-align: -0.671ex; width:2.866ex; height:3.176ex;"/></span> and velocity <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {V}}_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>V</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {V}}_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {V}}_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/49fc8eeb8924ea8271feb0ee.svg" style="vertical-align: -0.671ex; width:2.841ex; height:3.176ex;"/></span>, resulting in <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {P}}_{t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {P}}_{t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {P}}_{t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/854d0325b623a760d883647c.svg" style="vertical-align: -0.671ex; width:2.638ex; height:3.176ex;"/></span>.
+</p><p>Finally, the new position to display on the client <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Pos}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>P</mi>
+<mi>o</mi>
+<mi>s</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Pos}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Pos}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/1595d713289810ae0586324a.svg" style="vertical-align: -0.338ex; width:3.963ex; height:2.176ex;"/></span> is the result of interpolating from the projected position based on client information <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle P_{t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>P</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle P_{t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle P_{t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/5a608d7a1a8cc3afce24a19b.svg" style="vertical-align: -0.671ex; width:2.318ex; height:2.509ex;"/></span> towards the projected position based on the last known server information <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\acute {P}}_{t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>P</mi>
+<mo>´<!-- ´ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>t</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\acute {P}}_{t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\acute {P}}_{t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/854d0325b623a760d883647c.svg" style="vertical-align: -0.671ex; width:2.638ex; height:3.176ex;"/></span>. The resulting movement smoothly resolves the discrepancy between client-side and server-side information, even if this server-side information arrives infrequently or inconsistently. It is also free of oscillations which spline-based interpolation may suffer from.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1184024115">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .div-col{margin-top:0.3em;column-width:30em}.mw-parser-output .div-col-small{font-size:90%}.mw-parser-output .div-col-rules{column-rule:1px solid #aaa}.mw-parser-output .div-col dl,.mw-parser-output .div-col ol,.mw-parser-output .div-col ul{margin-top:0}.mw-parser-output .div-col li,.mw-parser-output .div-col dd{page-break-inside:avoid;break-inside:avoid-column}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="div-col div-col-small">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Abbe_error" title="Abbe error — not included offline">Abbe error</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Arniston_(East_Indiaman)" title="Arniston (East Indiaman) — not included offline">Arniston (East Indiaman)</a>, shipwreck 1815</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Attitude_and_Heading_Reference_Systems" title="Attitude and Heading Reference Systems — not included offline">Attitude and Heading Reference Systems</a></li>
+<li><a href="Celestial_navigation.html" title="Celestial navigation">Celestial navigation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Client-side_prediction" title="Client-side prediction — not included offline">Client-side prediction</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drift_meter" title="Drift meter — not included offline">Drift meter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Extrapolation" title="Extrapolation — not included offline">Extrapolation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Honda_Point_disaster" title="Honda Point disaster — not included offline">Honda Point disaster</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Indoor_positioning_system" title="Indoor positioning system — not included offline">Indoor positioning system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Robotic_mapping" title="Robotic mapping — not included offline">Robotic mapping</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping" title="Simultaneous localization and mapping — not included offline">Simultaneous localization and mapping</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spherical_trigonometry" title="Spherical trigonometry — not included offline">Spherical trigonometry</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird" title="Voyage of the James Caird — not included offline">Voyage of the James Caird</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Waypoint" title="Waypoint — not included offline">Waypoint</a></li></ul>
+</div>
+<p><span class="nowrap"><span class="noviewer" typeof="mw:File"></span> </span><a class="online" href="https://en.wikipedia.org/wiki/Portal:Transport" title="Portal:Transport — not included offline">Transport portal</a>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-1">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation web cs1" id="CITEREFAdams2002">Adams, Cecil (21 November 2002). <a class="external text online" href="http://www.straightdope.com/columns/read/2053/is-dead-reckoning-short-for-deduced-reckoning/" rel="nofollow">"Is 'dead reckoning' short for 'deduced reckoning'?"</a>. <i>straightdope.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2 February</span> 2018</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=straightdope.com&amp;rft.atitle=Is+%27dead+reckoning%27+short+for+%27deduced+reckoning%27%3F&amp;rft.date=2002-11-21&amp;rft.aulast=Adams&amp;rft.aufirst=Cecil&amp;rft_id=http%3A%2F%2Fwww.straightdope.com%2Fcolumns%2Fread%2F2053%2Fis-dead-reckoning-short-for-deduced-reckoning%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFHuEvans2004">Hu, Lingxuan; Evans, David (1 January 2004). "Localization for mobile sensor networks". <i>Proceedings of the 10th annual international conference on Mobile computing and networking</i>. MobiCom '04. New York, NY, USA: ACM. pp. <span class="nowrap">45–</span>57. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/CiteSeerX_(identifier)" title="CiteSeerX (identifier) — not included offline">CiteSeerX</a> <span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.645.3886" rel="nofollow">10.1.1.645.3886</a></span>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1145%2F1023720.1023726" rel="nofollow">10.1145/1023720.1023726</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-1-58113-868-9</bdi>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:705968" rel="nofollow">705968</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Localization+for+mobile+sensor+networks&amp;rft.btitle=Proceedings+of+the+10th+annual+international+conference+on+Mobile+computing+and+networking&amp;rft.place=New+York%2C+NY%2C+USA&amp;rft.series=MobiCom+%2704&amp;rft.pages=45-57&amp;rft.pub=ACM&amp;rft.date=2004-01-01&amp;rft_id=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fviewdoc%2Fsummary%3Fdoi%3D10.1.1.645.3886%23id-name%3DCiteSeerX&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A705968%23id-name%3DS2CID&amp;rft_id=info%3Adoi%2F10.1145%2F1023720.1023726&amp;rft.isbn=978-1-58113-868-9&amp;rft.aulast=Hu&amp;rft.aufirst=Lingxuan&amp;rft.au=Evans%2C+David&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFMirebrahimDehghan2009">Mirebrahim, Hamid; Dehghan, Mehdi (22 September 2009). Ruiz, Pedro M.; Garcia-Luna-Aceves, Jose Joaquin (eds.). <i>Monte Carlo Localization of Mobile Sensor Networks Using the Position Information of Neighbor Nodes</i>. Lecture Notes in Computer Science. Springer Berlin Heidelberg. pp. <span class="nowrap">270–</span>283. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1007%2F978-3-642-04383-3_20" rel="nofollow">10.1007/978-3-642-04383-3_20</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-3-642-04382-6</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Monte+Carlo+Localization+of+Mobile+Sensor+Networks+Using+the+Position+Information+of+Neighbor+Nodes&amp;rft.series=Lecture+Notes+in+Computer+Science&amp;rft.pages=270-283&amp;rft.pub=Springer+Berlin+Heidelberg&amp;rft.date=2009-09-22&amp;rft_id=info%3Adoi%2F10.1007%2F978-3-642-04383-3_20&amp;rft.isbn=978-3-642-04382-6&amp;rft.aulast=Mirebrahim&amp;rft.aufirst=Hamid&amp;rft.au=Dehghan%2C+Mehdi&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text">Haroon Rashid, Ashok Kumar Turuk, 'Dead reckoning localisation technique for mobile wireless sensor networks', IET Wireless Sensor Systems, 2015, 5, (2), p. 87-96, DOI: 10.1049/iet-wss.2014.0043
+IET Digital Library, <a class="external free online" href="http://digital-library.theiet.org/content/journals/10.1049/iet-wss.2014.0043" rel="nofollow">http://digital-library.theiet.org/content/journals/10.1049/iet-wss.2014.0043</a></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFTuruk2015">Turuk, Haroon (2015). "IET Digital Library: Dead reckoning localisation technique for mobile wireless sensor networks". <i>IET Wireless Sensor Systems</i>. <b>5</b> (2): <span class="nowrap">87–</span>96. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ArXiv_(identifier)" title="ArXiv (identifier) — not included offline">arXiv</a>:<span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://arxiv.org/abs/1504.06797" rel="nofollow">1504.06797</a></span>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1049%2Fiet-wss.2014.0043" rel="nofollow">10.1049/iet-wss.2014.0043</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:14909590" rel="nofollow">14909590</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IET+Wireless+Sensor+Systems&amp;rft.atitle=IET+Digital+Library%3A+Dead+reckoning+localisation+technique+for+mobile+wireless+sensor+networks&amp;rft.volume=5&amp;rft.issue=2&amp;rft.pages=87-96&amp;rft.date=2015&amp;rft_id=info%3Aarxiv%2F1504.06797&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A14909590%23id-name%3DS2CID&amp;rft_id=info%3Adoi%2F10.1049%2Fiet-wss.2014.0043&amp;rft.aulast=Turuk&amp;rft.aufirst=Haroon&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text">Gallistel. The Organization of Learning. 1990.</span>
+</li>
+<li id="cite_note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://hsinnamon.web.wesleyan.edu/wescourses/NSB-Psyc255/Readings/17.%20Spatial%20Limbic%20System/Whishaw.pdf" rel="nofollow">Dead reckoning (path integration) requires the hippocampal formation: evidence from spontaneous exploration and spatial learning tasks in light (allothetic) and dark (idiothetic) tests, IQ Whishaw, DJ Hines, DG Wallace, Behavioural Brain Research 127 (2001) 49 – 69</a></span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20060313165051/http://www.irbs.com/bowditch/pdf/chapt07.pdf" rel="nofollow">"Archived copy"</a> <span class="cs1-format">(PDF)</span>. Archived from <a class="external text online" href="http://www.irbs.com/bowditch/pdf/chapt07.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 13 March 2006<span class="reference-accessdate">. Retrieved <span class="nowrap">17 February</span> 2010</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Archived+copy&amp;rft_id=http%3A%2F%2Fwww.irbs.com%2Fbowditch%2Fpdf%2Fchapt07.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span><span class="cs1-maint citation-comment"><code class="cs1-code">{{cite web}}</code>:  CS1 maint: archived copy as title (link)</span></span>
+</li>
+<li id="cite_note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.tc.gc.ca/eng/civilaviation/publications/tp13014-menu-5527.htm" rel="nofollow">"Transport Canada TP13014E Sample Private Pilot Examination"</a>. Transport Canada<span class="reference-accessdate">. Retrieved <span class="nowrap">8 October</span> 2013</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Transport+Canada+TP13014E+Sample+Private+Pilot+Examination&amp;rft.pub=Transport+Canada&amp;rft_id=http%3A%2F%2Fwww.tc.gc.ca%2Feng%2Fcivilaviation%2Fpublications%2Ftp13014-menu-5527.htm&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20170114213819/https://www.bazl.admin.ch/dam/bazl/de/dokumente/Fachleute/Regulationen_und_Grundlagen/111/icao_annex_1_personnellicensing.pdf.download.pdf/icao_annex_1_personnellicensing.pdf" rel="nofollow">"ICAO Annex 1 Paragraph 2.3.4.2.1 h"</a> <span class="cs1-format">(PDF)</span>. ICAO. Archived from <a class="external text online" href="https://www.bazl.admin.ch/dam/bazl/de/dokumente/Fachleute/Regulationen_und_Grundlagen/111/icao_annex_1_personnellicensing.pdf.download.pdf/icao_annex_1_personnellicensing.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 14 January 2017<span class="reference-accessdate">. Retrieved <span class="nowrap">18 October</span> 2016</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=ICAO+Annex+1+Paragraph+2.3.4.2.1+h&amp;rft.pub=ICAO&amp;rft_id=https%3A%2F%2Fwww.bazl.admin.ch%2Fdam%2Fbazl%2Fde%2Fdokumente%2FFachleute%2FRegulationen_und_Grundlagen%2F111%2Ficao_annex_1_personnellicensing.pdf.download.pdf%2Ficao_annex_1_personnellicensing.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-akerman279-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-akerman279_11-0">^</a></b></span> <span class="reference-text"><i>Cartographies of Travel and Navigation</i>, James R. Akerman, <a class="external text online" href="https://books.google.com/books?id=4S-UaFxGVL8C&amp;pg=PA279" rel="nofollow">p.279</a></span>
+</li>
+<li id="cite_note-ChosetHutchinson2005-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-ChosetHutchinson2005_12-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFHowie_M._ChosetSeth_HutchinsonKevin_M._LynchGeorge_Kantor2005">Howie M. Choset; Seth Hutchinson; Kevin M. Lynch; George Kantor; Wolfram Burgard; Lydia E. Kavraki; Sebastian Thrun (2005). <a class="external text online" href="https://books.google.com/books?id=S3biKR21i-QC&amp;q=robot+%22dead+reckoning%22&amp;pg=PA285" rel="nofollow"><i>Principles of Robot Motion: Theory, Algorithms, and Implementation</i></a>. MIT Press. pp. 285–. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-262-03327-5</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Principles+of+Robot+Motion%3A+Theory%2C+Algorithms%2C+and+Implementation&amp;rft.pages=285-&amp;rft.pub=MIT+Press&amp;rft.date=2005&amp;rft.isbn=978-0-262-03327-5&amp;rft.au=Howie+M.+Choset&amp;rft.au=Seth+Hutchinson&amp;rft.au=Kevin+M.+Lynch&amp;rft.au=George+Kantor&amp;rft.au=Wolfram+Burgard&amp;rft.au=Lydia+E.+Kavraki&amp;rft.au=Sebastian+Thrun&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DS3biKR21i-QC%26q%3Drobot%2B%2522dead%2Breckoning%2522%26pg%3DPA285&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><cite class="citation audio-visual cs1"><a class="external text online" href="https://www.youtube.com/watch?v=IQt5-LfqeZw" rel="nofollow"><i>Pedestrian Dead Reckoning (PDR) Simplified</i></a>. GT Silicon. <a class="external text online" href="https://ghostarchive.org/varchive/youtube/20211211/IQt5-LfqeZw" rel="nofollow">Archived</a> from the original on 11 December 2021<span class="reference-accessdate">. Retrieved <span class="nowrap">22 January</span> 2018</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Pedestrian+Dead+Reckoning+%28PDR%29+Simplified&amp;rft.pub=GT+Silicon&amp;rft_id=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DIQt5-LfqeZw&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFYuZhanZhaoWu2018">Yu, N.; Zhan, X.; Zhao, S.; Wu, Y.; Feng, R. (February 2018). "A Precise Dead Reckoning Algorithm Based on Bluetooth and Multiple Sensors". <i>IEEE Internet of Things Journal</i>. <b>5</b> (1): <span class="nowrap">336–</span>351. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/2018IITJ....5..336Y" rel="nofollow">2018IITJ....5..336Y</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FJIOT.2017.2784386" rel="nofollow">10.1109/JIOT.2017.2784386</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISSN_(identifier)" title="ISSN (identifier) — not included offline">ISSN</a> <a class="external text online" href="https://search.worldcat.org/issn/2327-4662" rel="nofollow">2327-4662</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:46857039" rel="nofollow">46857039</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IEEE+Internet+of+Things+Journal&amp;rft.atitle=A+Precise+Dead+Reckoning+Algorithm+Based+on+Bluetooth+and+Multiple+Sensors&amp;rft.volume=5&amp;rft.issue=1&amp;rft.pages=336-351&amp;rft.date=2018-02&amp;rft_id=info%3Adoi%2F10.1109%2FJIOT.2017.2784386&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A46857039%23id-name%3DS2CID&amp;rft.issn=2327-4662&amp;rft_id=info%3Abibcode%2F2018IITJ....5..336Y&amp;rft.aulast=Yu&amp;rft.aufirst=N.&amp;rft.au=Zhan%2C+X.&amp;rft.au=Zhao%2C+S.&amp;rft.au=Wu%2C+Y.&amp;rft.au=Feng%2C+R.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADead+reckoning"></span></span>
+</li>
+<li id="cite_note-Murphy2011-15"><span class="mw-cite-backlink">^ <a href="#cite_ref-Murphy2011_15-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Murphy2011_15-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text">Murphy, Curtiss. <i><a class="external text online" href="https://books.google.com/books?id=ujfOBQAAQBAJ&amp;dq=%22Believable+Dead+Reckoning+for+Networked+Games%22&amp;pg=PA307" rel="nofollow">Believable Dead Reckoning for Networked Games</a></i>. Published in Game Engine Gems 2, Lengyel, Eric. AK Peters, 2011, p 308-326.</span>
+</li>
+<li id="cite_note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text">Van Verth, James. <i>Essential Mathematics for Games And Interactive Applications</i>. Second Edition. Morgan Kaufmann, 1971, p. 580.</span>
+</li>
+<li id="cite_note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text">Lengyel, Eric. <i>Mathematics for 3D Game Programming And Computer Graphics</i>. Second Edition. Charles River Media, 2004.</span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1314755338">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .side-box{margin:4px 0;box-sizing:border-box;border:1px solid #aaa;font-size:88%;line-height:1.25em;background-color:var(--background-color-interactive-subtle,#f8f9fa);color:inherit;display:flow-root}.mw-parser-output .infobox .side-box{font-size:100%}.mw-parser-output .side-box-abovebelow,.mw-parser-output .side-box-text{padding:0.25em 0.9em}.mw-parser-output .side-box-image{padding:2px 0 2px 0.9em;text-align:center}.mw-parser-output .side-box-imageright{padding:2px 0.9em 2px 0;text-align:center}@media(min-width:500px){.mw-parser-output .side-box-flex{display:flex;align-items:center}.mw-parser-output .side-box-text{flex:1;min-width:0}}@media(min-width:640px){.mw-parser-output .side-box{width:238px}.mw-parser-output .side-box-right{clear:right;float:right;margin-left:1em}.mw-parser-output .side-box-left{margin-right:1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1311551236">
+/* start https://en.wikipedia.org/ */
+
+
+@media print{body.ns-0 .mw-parser-output .sistersitebox{display:none!important}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="side-box side-box-right sistersitebox"><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer skin-invert-image" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Look up <i><b><a class="extiw external online" href="https://en.wiktionary.org/wiki/dead_reckoning" title="wiktionary:dead reckoning">dead reckoning</a></b></i> in Wiktionary, the free dictionary.</div></div>
+</div>
+<ul><li><a class="external text online" href="http://fer3.com/arc/imgx/bowditch1995/chapt07.pdf" rel="nofollow">Bowditch Online: "Dead reckoning"</a> <a class="external text online" href="https://web.archive.org/web/20230912222213/http://fer3.com/arc/imgx/bowditch1995/chapt07.pdf" rel="nofollow">Archived</a> 12 September 2023 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a></li>
+<li><a class="external text online" href="https://www.marketinsightsreports.com/reports/01201776399/global-navigation-satellite-system-market-report-2019-competitive-landscape-trends-and-opportunities" rel="nofollow">"Navigation Satellite System"</a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q152255#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1119" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q152255#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1119" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://id.loc.gov/authorities/sh85036039" rel="nofollow">United States</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Estime (navigation)"><a class="external text online" href="https://catalogue.bnf.fr/ark:/12148/cb12040870n" rel="nofollow">France</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Estime (navigation)"><a class="external text online" href="https://data.bnf.fr/ark:/12148/cb12040870n" rel="nofollow">BnF data</a></span></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007543233105171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/f4bd5372-9338-4f52-8dd1-4b031ab7cffc" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Dead_reckoning&amp;oldid=1359595183" title="Last edited on 2026-06-16">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

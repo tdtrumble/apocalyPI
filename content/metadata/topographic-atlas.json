@@ -1,0 +1,3348 @@
+{
+  "source": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+  "source_resolution_arcseconds": 15,
+  "contour_interval_metres": 200,
+  "atlas_bytes": 97859679,
+  "source_tiles": [
+    {
+      "north": 15,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N15W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N15W090_surface.tif",
+      "sha256": "2e0f33efebcbe6cc50f3a6dc7c13c78f46e04f648b5f6f3a5ca180c8a5c2f35c",
+      "bytes": 23311599
+    },
+    {
+      "north": 15,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N15W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N15W075_surface.tif",
+      "sha256": "852cef327a959a812b522b3c92ac1869a2df196009209fe0c699c428f70453b5",
+      "bytes": 31420388
+    },
+    {
+      "north": 15,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N15W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N15W060_surface.tif",
+      "sha256": "ee27758ed885ed62aa5486f7023aed577e6127f129abb149ea1fa000c566766e",
+      "bytes": 20491373
+    },
+    {
+      "north": 30,
+      "west": -120,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N30W120_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30W120_surface.tif",
+      "sha256": "a721d683f987ea7c210138a33523983c38c526a9abbfbe34ad332a5e15222a58",
+      "bytes": 22432479
+    },
+    {
+      "north": 30,
+      "west": -105,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N30W105_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30W105_surface.tif",
+      "sha256": "0f56a422be03cfb55b3629c72f373a6d2da858f1e3a4954afe7d17cfa298fff7",
+      "bytes": 29191981
+    },
+    {
+      "north": 30,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N30W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30W090_surface.tif",
+      "sha256": "7dec8b97564d9cb940c864843f87b7ec364987a6bf9b0315cf575ad8f55c5925",
+      "bytes": 19408859
+    },
+    {
+      "north": 30,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N30W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30W075_surface.tif",
+      "sha256": "c259b483cbb01be468395046784da8f7968320175c53006d9661b2bd4d79e7f5",
+      "bytes": 17415216
+    },
+    {
+      "north": 30,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N30W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30W060_surface.tif",
+      "sha256": "f5b8f88320b6cf447a601819dda26faed70b6936e404f8e960a2098ab960306b",
+      "bytes": 19733120
+    },
+    {
+      "north": 45,
+      "west": -135,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W135_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W135_surface.tif",
+      "sha256": "4ff26df2ad67546a8c6d94e54c31f7080c80f87f1bf16f2f07e64624ec373432",
+      "bytes": 23387920
+    },
+    {
+      "north": 45,
+      "west": -120,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W120_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W120_surface.tif",
+      "sha256": "806d5dbc40838e1b89c6afb7836fd62c92c47485bfc9a3aa453c3efa05b01a43",
+      "bytes": 33963841
+    },
+    {
+      "north": 45,
+      "west": -105,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W105_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W105_surface.tif",
+      "sha256": "dd4f28c910c29c296f6078bd514c630efff2f469a9812e741d439b9552d39364",
+      "bytes": 34499339
+    },
+    {
+      "north": 45,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W090_surface.tif",
+      "sha256": "7132212ec84a2c0382802940622ea383fece86f5808e56a9d641100bac9319fb",
+      "bytes": 34322120
+    },
+    {
+      "north": 45,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W075_surface.tif",
+      "sha256": "34b0423dea21ae03073459c9012378b597093c0ce83ddcf242840e45dba86384",
+      "bytes": 24345421
+    },
+    {
+      "north": 45,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N45W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45W060_surface.tif",
+      "sha256": "9bf7979b3d000b3b58bf447330599b780c7b038b79086967ff269a44c4beb513",
+      "bytes": 15389008
+    },
+    {
+      "north": 60,
+      "west": 165,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60E165_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60E165_surface.tif",
+      "sha256": "cb613d5a74a93ac11754ec3c7650096eac4e504610cd13a719b93d64bda28c6d",
+      "bytes": 11666122
+    },
+    {
+      "north": 60,
+      "west": -180,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W180_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W180_surface.tif",
+      "sha256": "02ad4dfd337dde054d8f3610a9e309c6a9383c1b829d6c3fe30070ed7c1d36cd",
+      "bytes": 10798063
+    },
+    {
+      "north": 60,
+      "west": -165,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W165_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W165_surface.tif",
+      "sha256": "2dd12c7c67a5889889f0b23acc7cc7a7aa9f8b7df1021d664e85a314bbf087c0",
+      "bytes": 16742452
+    },
+    {
+      "north": 60,
+      "west": -150,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W150_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W150_surface.tif",
+      "sha256": "5aab8a985ed43cd4c0cdc626dc095afc25a6595dfd86be719bc997ce99bed220",
+      "bytes": 17818263
+    },
+    {
+      "north": 60,
+      "west": -135,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W135_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W135_surface.tif",
+      "sha256": "e0eec4056fac1c612cd35fb729f91f535b6e8f50f017d7b9337b976086a8ccb9",
+      "bytes": 31358547
+    },
+    {
+      "north": 60,
+      "west": -120,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W120_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W120_surface.tif",
+      "sha256": "69dd0125ca26daa71b4a067cfb65d2042606b940f25fe715309cf02daf71e3ae",
+      "bytes": 33510730
+    },
+    {
+      "north": 60,
+      "west": -105,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W105_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W105_surface.tif",
+      "sha256": "91fef4481560ba09c6f83989aac53e4e50deedcb79066230f80cfb61b1b5bf3b",
+      "bytes": 30578670
+    },
+    {
+      "north": 60,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W090_surface.tif",
+      "sha256": "b2f8916e109f311616725fa00c44cb47eb70111705618382bfb31c03ddbc659a",
+      "bytes": 24204551
+    },
+    {
+      "north": 60,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W075_surface.tif",
+      "sha256": "7d9e06e9d53d4421cad2074a50882d56630bf1c6d568246ea8d37d6e5e31d333",
+      "bytes": 31622208
+    },
+    {
+      "north": 60,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W060_surface.tif",
+      "sha256": "f9a955b9983f26843133c2d901b6bb0d8b0e78c044dffcaac364af789e478964",
+      "bytes": 13733621
+    },
+    {
+      "north": 60,
+      "west": -45,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N60W045_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N60W045_surface.tif",
+      "sha256": "994b1aef4f245e275bbf4707bdf7e160054fb55bdc95164a4b62763a73a3e4a3",
+      "bytes": 14121001
+    },
+    {
+      "north": 75,
+      "west": -180,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W180_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W180_surface.tif",
+      "sha256": "35ac9a94ad05dd037f32958a25dbbdbc3c1410a85c064b2e195d1324c202654c",
+      "bytes": 7317772
+    },
+    {
+      "north": 75,
+      "west": -165,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W165_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W165_surface.tif",
+      "sha256": "29fd0e4909f17bc7eecffc8be823f7d2429988a7cd82149f0d2dc3527cd635c8",
+      "bytes": 28458301
+    },
+    {
+      "north": 75,
+      "west": -150,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W150_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W150_surface.tif",
+      "sha256": "71c138fc20b23b560781ffd6c88a673923b81e24c9a5525353c05bee6650c343",
+      "bytes": 26889839
+    },
+    {
+      "north": 75,
+      "west": -135,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W135_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W135_surface.tif",
+      "sha256": "b0aa15dfc14e094f63aed36eba9e44cf99d358a4df3766932a06ebff82405c33",
+      "bytes": 25969149
+    },
+    {
+      "north": 75,
+      "west": -120,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W120_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W120_surface.tif",
+      "sha256": "eef6d1ac4b86e1c0e6a0c71f280f437bf90ed84e58cafac7edae67277d712197",
+      "bytes": 28091390
+    },
+    {
+      "north": 75,
+      "west": -105,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W105_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W105_surface.tif",
+      "sha256": "4329d478443bbf50285c24a17b665e68f39413c885464cece099ba3150518c79",
+      "bytes": 25436771
+    },
+    {
+      "north": 75,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W090_surface.tif",
+      "sha256": "cf36c467b692c006cd8265c6c9184677ee54daa23899afa8682a93b8e5481b9b",
+      "bytes": 19185088
+    },
+    {
+      "north": 75,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W075_surface.tif",
+      "sha256": "ede73ef9d42e2516f6d340b6a164476594f14cafdcb4a400714cd8544df008d1",
+      "bytes": 17348953
+    },
+    {
+      "north": 75,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W060_surface.tif",
+      "sha256": "5c56936a11acab000b546329b031f5daded2c60e9fbb70cf1f01bc21a903c8bb",
+      "bytes": 19449842
+    },
+    {
+      "north": 75,
+      "west": -45,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W045_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W045_surface.tif",
+      "sha256": "7f05de68bf9643e9ff9e9569ee3f499f03381f9f4058cdab8fd1bc92a02badf8",
+      "bytes": 19724914
+    },
+    {
+      "north": 75,
+      "west": -30,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W030_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W030_surface.tif",
+      "sha256": "67073530d6b27e136e89e5d66ba885cd90a839e1d9c63144ae35699ed3d2e87d",
+      "bytes": 16892750
+    },
+    {
+      "north": 75,
+      "west": -15,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N75W015_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N75W015_surface.tif",
+      "sha256": "0dc9885aaea2bb63a50ec26bbb9f14f8fb7081b5ef8d9a831450f818f667cfce",
+      "bytes": 13453953
+    },
+    {
+      "north": 90,
+      "west": -150,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W150_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W150_surface.tif",
+      "sha256": "5581a5bf88976c373c9ed23fd5e3e2fae24ffb88da700ad4fd7bfa23638cbf3c",
+      "bytes": 2895145
+    },
+    {
+      "north": 90,
+      "west": -135,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W135_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W135_surface.tif",
+      "sha256": "0f8f546fc513c343d1ec12836a3706b55a9fea3003e98624b7fc322e7a9938cb",
+      "bytes": 3211200
+    },
+    {
+      "north": 90,
+      "west": -120,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W120_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W120_surface.tif",
+      "sha256": "142b4bfac6d5bb03dd25fc581fdf636aa714f66abfaf258f62bf9c77f5668221",
+      "bytes": 6023886
+    },
+    {
+      "north": 90,
+      "west": -105,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W105_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W105_surface.tif",
+      "sha256": "a51a3ca5db82b038b081621db0a5dd831263840385da41035cca3500b704f7c5",
+      "bytes": 8828401
+    },
+    {
+      "north": 90,
+      "west": -90,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W090_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W090_surface.tif",
+      "sha256": "f8213803ec5d87adf4535dd0d453e7df6e2b15efa3ee6e110bc104345beab54d",
+      "bytes": 14569170
+    },
+    {
+      "north": 90,
+      "west": -75,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W075_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W075_surface.tif",
+      "sha256": "ca99abca0b0bc3e36c67e1009d8438141e1e39d01e7697b613f466688a3887fc",
+      "bytes": 12575465
+    },
+    {
+      "north": 90,
+      "west": -60,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W060_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W060_surface.tif",
+      "sha256": "f97505f65c021258bc502ac7d76ee4bcaf7632d01baac5f5ef792bde2142e469",
+      "bytes": 13690151
+    },
+    {
+      "north": 90,
+      "west": -45,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W045_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W045_surface.tif",
+      "sha256": "d0999cc6b029eae2eb266c607778ac109052d9beb9588d53117e33d637bf92fe",
+      "bytes": 14851825
+    },
+    {
+      "north": 90,
+      "west": -30,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W030_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W030_surface.tif",
+      "sha256": "6246733a4b16393745be795073ddb1c41c9e9d7433801e0f757b75f0996055d3",
+      "bytes": 13641739
+    },
+    {
+      "north": 90,
+      "west": -15,
+      "path": "build/work/etopo/ETOPO_2022_v1_15s_N90W015_surface.tif",
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N90W015_surface.tif",
+      "sha256": "e20299f98b60f90e063c2b4ed66059de4e24679a4112c46f1cb137abbafba041",
+      "bytes": 4741255
+    }
+  ],
+  "detail_sheets": [
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-1-1.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-1-2.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-1-3.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-2-1.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-2-2.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-2-3.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-3-1.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-3-2.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W090/detail-3-3.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-1-1.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-1-2.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-1-3.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-2-1.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-2-2.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-2-3.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-3-1.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-3-2.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W075/detail-3-3.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-1-1.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-1-2.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-1-3.jpg",
+      "north": 15,
+      "south": 10,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-2-1.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-2-2.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-2-3.jpg",
+      "north": 10,
+      "south": 5,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-3-1.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-3-2.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N15W060/detail-3-3.jpg",
+      "north": 5,
+      "south": 0,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-1-1.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-1-2.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-1-3.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-2-1.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-2-2.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-2-3.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-3-1.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-3-2.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W120/detail-3-3.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-1-1.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-1-2.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-1-3.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-2-1.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-2-2.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-2-3.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-3-1.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-3-2.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W105/detail-3-3.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-1-1.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-1-2.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-1-3.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-2-1.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-2-2.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-2-3.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-3-1.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-3-2.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W090/detail-3-3.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-1-1.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-1-2.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-1-3.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-2-1.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-2-2.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-2-3.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-3-1.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-3-2.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W075/detail-3-3.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-1-1.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-1-2.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-1-3.jpg",
+      "north": 30,
+      "south": 25,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-2-1.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-2-2.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-2-3.jpg",
+      "north": 25,
+      "south": 20,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-3-1.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-3-2.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N30W060/detail-3-3.jpg",
+      "north": 20,
+      "south": 15,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W135/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W120/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W105/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W090/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W075/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-1-1.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-1-2.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-1-3.jpg",
+      "north": 45,
+      "south": 40,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-2-1.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-2-2.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-2-3.jpg",
+      "north": 40,
+      "south": 35,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-3-1.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-3-2.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N45W060/detail-3-3.jpg",
+      "north": 35,
+      "south": 30,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": 165,
+      "east": 170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": 170,
+      "east": 175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": 175,
+      "east": 180
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": 165,
+      "east": 170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": 170,
+      "east": 175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": 175,
+      "east": 180
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": 165,
+      "east": 170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": 170,
+      "east": 175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60E165/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": 175,
+      "east": 180
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W180/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W165/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W150/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W135/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W120/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W105/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W090/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W075/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W060/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-1-1.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-1-2.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-1-3.jpg",
+      "north": 60,
+      "south": 55,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-2-1.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-2-2.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-2-3.jpg",
+      "north": 55,
+      "south": 50,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-3-1.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-3-2.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N60W045/detail-3-3.jpg",
+      "north": 50,
+      "south": 45,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -180,
+      "east": -175
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -175,
+      "east": -170
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W180/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -170,
+      "east": -165
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -165,
+      "east": -160
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -160,
+      "east": -155
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W165/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -155,
+      "east": -150
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W150/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W135/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W120/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W105/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W090/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W075/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W060/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W045/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W030/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-1-1.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-1-2.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-1-3.jpg",
+      "north": 75,
+      "south": 70,
+      "west": -5,
+      "east": 0
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-2-1.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-2-2.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-2-3.jpg",
+      "north": 70,
+      "south": 65,
+      "west": -5,
+      "east": 0
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-3-1.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-3-2.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N75W015/detail-3-3.jpg",
+      "north": 65,
+      "south": 60,
+      "west": -5,
+      "east": 0
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -150,
+      "east": -145
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -145,
+      "east": -140
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W150/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -140,
+      "east": -135
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -135,
+      "east": -130
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -130,
+      "east": -125
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W135/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -125,
+      "east": -120
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -120,
+      "east": -115
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -115,
+      "east": -110
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W120/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -110,
+      "east": -105
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -105,
+      "east": -100
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -100,
+      "east": -95
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W105/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -95,
+      "east": -90
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -90,
+      "east": -85
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -85,
+      "east": -80
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W090/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -80,
+      "east": -75
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -75,
+      "east": -70
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -70,
+      "east": -65
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W075/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -65,
+      "east": -60
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -60,
+      "east": -55
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -55,
+      "east": -50
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W060/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -50,
+      "east": -45
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -45,
+      "east": -40
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -40,
+      "east": -35
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W045/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -35,
+      "east": -30
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -30,
+      "east": -25
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -25,
+      "east": -20
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W030/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -20,
+      "east": -15
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-1-1.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-1-2.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-1-3.jpg",
+      "north": 90,
+      "south": 85,
+      "west": -5,
+      "east": 0
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-2-1.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-2-2.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-2-3.jpg",
+      "north": 85,
+      "south": 80,
+      "west": -5,
+      "east": 0
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-3-1.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -15,
+      "east": -10
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-3-2.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -10,
+      "east": -5
+    },
+    {
+      "path": "content/library/maps/topographic/LIB-004-atlas/N90W015/detail-3-3.jpg",
+      "north": 80,
+      "south": 75,
+      "west": -5,
+      "east": 0
+    }
+  ],
+  "limits": "Regional terrain only; no street/trail layers or local survey detail. Geographic cells listed explicitly."
+}

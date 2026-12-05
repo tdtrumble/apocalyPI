@@ -1,0 +1,704 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Geographic coordinate system</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Geographic coordinate system</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<p class="mw-empty-elt">
+</p>
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">For broader coverage of this topic, see <a class="online" href="https://en.wikipedia.org/wiki/Spatial_reference_system" title="Spatial reference system — not included offline">Spatial reference system</a>.</div>
+<p class="mw-empty-elt">
+</p>
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar sidebar-collapse nomobile nowraplinks" role="navigation"><tbody><tr><th class="sidebar-title" style="padding:0.4em;"><a class="online" href="https://en.wikipedia.org/wiki/Geodesy" title="Geodesy — not included offline">Geodesy</a></th></tr><tr><td class="sidebar-image" style="padding-bottom:1em;"><span typeof="mw:File"></span></td></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)">Fundamentals</div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Geodesy" title="Geodesy — not included offline">Geodesy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geodynamics" title="Geodynamics — not included offline">Geodynamics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geomatics" title="Geomatics — not included offline">Geomatics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_geodesy" title="History of geodesy — not included offline">History</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)">Concepts</div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Geographical_distance" title="Geographical distance — not included offline">Geographical distance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geoid" title="Geoid — not included offline">Geoid</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Figure_of_the_Earth" title="Figure of the Earth — not included offline">Figure of the Earth</a> <small>(<a class="online" href="https://en.wikipedia.org/wiki/Earth_radius" title="Earth radius — not included offline">radius</a> and <a class="online" href="https://en.wikipedia.org/wiki/Earth%27s_circumference" title="Earth's circumference — not included offline">circumference</a>)</small></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geodetic_coordinates" title="Geodetic coordinates — not included offline">Geodetic coordinates</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geodetic_datum" title="Geodetic datum — not included offline">Geodetic datum</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geodesic" title="Geodesic — not included offline">Geodesic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Horizontal_position_representation" title="Horizontal position representation — not included offline">Horizontal position representation</a></li>
+<li><span class="nowrap"><a href="Latitude.html" title="Latitude">Latitude</a> / <a href="Longitude.html" title="Longitude">Longitude</a></span></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Map_projection" title="Map projection — not included offline">Map projection</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Reference_ellipsoid" title="Reference ellipsoid — not included offline">Reference ellipsoid</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Satellite_geodesy" title="Satellite geodesy — not included offline">Satellite geodesy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spatial_reference_system" title="Spatial reference system — not included offline">Spatial reference system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spatial_relation" title="Spatial relation — not included offline">Spatial relations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vertical_position" title="Vertical position — not included offline">Vertical positions</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)">Technologies</div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Satellite_navigation" title="Satellite navigation — not included offline">Global Nav. Sat. Systems (GNSSs)</a></li>
+<li><a href="Global_Positioning_System.html" title="Global Positioning System">Global Pos. System (GPS)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GLONASS" title="GLONASS — not included offline">GLONASS <span style="font-size: 85%;">(Russia)</span></a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/BeiDou" title="BeiDou — not included offline">BeiDou (BDS) <span style="font-size: 85%;">(China)</span></a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)" title="Galileo (satellite navigation) — not included offline">Galileo <span style="font-size: 85%;">(Europe)</span></a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Indian_Regional_Navigation_Satellite_System" title="Indian Regional Navigation Satellite System — not included offline">NAVIC <span style="font-size: 85%;">(India)</span></a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quasi-Zenith_Satellite_System" title="Quasi-Zenith Satellite System — not included offline">Quasi-Zenith Sat. Sys. (QZSS) <span style="font-size: 85%;">(Japan)</span></a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Discrete_Global_Grid" title="Discrete Global Grid — not included offline">Discrete Global Grid and Geocoding</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed plainlist"><div class="sidebar-list-title" style="color: var(--color-base)">Standards (history)</div><div class="sidebar-list-content mw-collapsible-content hlist"><table class="nowrap" style="width:100%;border-collapse:collapse;border-spacing:0px 0px;border:none;line-height:1.2em;"><tbody><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Sea_Level_Datum_of_1929" title="Sea Level Datum of 1929 — not included offline">NGVD 29</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Sea Level Datum 1929</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/OSGB36" title="OSGB36 — not included offline">OSGB36</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Ordnance Survey Great Britain 1936</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/SK-42_reference_system" title="SK-42 reference system — not included offline">SK-42</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Systema Koordinat 1942 goda</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/ED50" title="ED50 — not included offline">ED50</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> European Datum 1950</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/South_American_Datum#SAD69" title="South American Datum — not included offline">SAD69</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> South American Datum 1969</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/GRS_80" title="GRS 80 — not included offline">GRS 80</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Geodetic Reference System 1980</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/ISO_6709" title="ISO 6709 — not included offline">ISO 6709</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Geographic point coord. 1983</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/North_American_Datum#North_American_Datum_of_1983" title="North American Datum — not included offline">NAD 83</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> North American Datum 1983</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/World_Geodetic_System" title="World Geodetic System — not included offline">WGS 84</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> World Geodetic System 1984</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/North_American_Vertical_Datum_of_1988" title="North American Vertical Datum of 1988 — not included offline">NAVD 88</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> N. American Vertical Datum 1988</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/European_Terrestrial_Reference_System_1989" title="European Terrestrial Reference System 1989 — not included offline">ETRS89</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> European Terrestrial Ref. Sys. 1989</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/Restrictions_on_geographic_data_in_China" title="Restrictions on geographic data in China — not included offline">GCJ-02</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Chinese obfuscated datum 2002</td></tr><tr style="vertical-align:top"><td style="text-align:left;padding-left:0.5em;"> <a class="online" href="https://en.wikipedia.org/wiki/Geo_URI_scheme" title="Geo URI scheme — not included offline">Geo URI</a></td><td style="text-align:right;font-size:90%;padding-right:0.55em;"> Internet link to a point  2010</td></tr></tbody></table>
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/International_Terrestrial_Reference_System" title="International Terrestrial Reference System — not included offline">International Terrestrial Reference System</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SRID" title="SRID — not included offline">Spatial Reference System Identifier (SRID)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system" title="Universal Transverse Mercator coordinate system — not included offline">Universal Transverse Mercator (UTM)</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p>A <b>geographic coordinate system</b> (<b>GCS</b>) is a <a class="online" href="https://en.wikipedia.org/wiki/Spherical_coordinate_system" title="Spherical coordinate system — not included offline">spherical</a> or <a class="online" href="https://en.wikipedia.org/wiki/Geodetic_coordinates" title="Geodetic coordinates — not included offline">geodetic coordinate</a> system for measuring and communicating <a class="online" href="https://en.wikipedia.org/wiki/Position_(geometry)" title="Position (geometry) — not included offline">positions</a> directly on <a href="Earth.html" title="Earth">Earth</a> as <a href="Latitude.html" title="Latitude">latitude</a> and <a href="Longitude.html" title="Longitude">longitude</a>.<sup class="reference" id="cite_ref-chang2016_1-0"><a href="#cite_note-chang2016-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> It is the simplest, oldest, and most widely used type of the various <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Spatial_reference_systems" title="Spatial reference systems — not included offline">spatial reference systems</a> that are in use, and forms the basis for most others. Although latitude and longitude form a coordinate <a class="online" href="https://en.wikipedia.org/wiki/Tuple" title="Tuple — not included offline">tuple</a> like a <a class="online" href="https://en.wikipedia.org/wiki/Cartesian_coordinate_system" title="Cartesian coordinate system — not included offline">Cartesian coordinate system</a>, geographic coordinate systems are not Cartesian because the measurements are angles and are not on a planar surface.<sup class="reference" id="cite_ref-DiBiase_2-0"><a href="#cite_note-DiBiase-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>
+</p><p>A full GCS specification, such as those listed in the <a class="online" href="https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset" title="EPSG Geodetic Parameter Dataset — not included offline">EPSG</a> and ISO 19111 standards, also includes a choice of <a class="online" href="https://en.wikipedia.org/wiki/Geodetic_datum" title="Geodetic datum — not included offline">geodetic datum</a> (including an <a class="online" href="https://en.wikipedia.org/wiki/Earth_ellipsoid" title="Earth ellipsoid — not included offline">Earth ellipsoid</a>), as different datums will yield different latitude and longitude values for the same location.<sup class="reference" id="cite_ref-epsg_3-0"><a href="#cite_note-epsg-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="History">History</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">See also: <a class="online" href="https://en.wikipedia.org/wiki/History_of_geodesy" title="History of geodesy — not included offline">History of geodesy</a></div>
+<p>The <a class="online" href="https://en.wikipedia.org/wiki/Invention" title="Invention — not included offline">invention</a> of a geographic coordinate system is generally credited to <a class="online" href="https://en.wikipedia.org/wiki/Eratosthenes" title="Eratosthenes — not included offline">Eratosthenes</a> of <a class="online" href="https://en.wikipedia.org/wiki/Cyrene,_Libya" title="Cyrene, Libya — not included offline">Cyrene</a>, who composed his now-lost <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Geography_(Eratosthenes)" title="Geography (Eratosthenes) — not included offline">Geography</a></i> at the <a class="online" href="https://en.wikipedia.org/wiki/Library_of_Alexandria" title="Library of Alexandria — not included offline">Library of Alexandria</a> in the 3rd century BC.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup> A century later, <a class="online" href="https://en.wikipedia.org/wiki/Hipparchus#Geography" title="Hipparchus — not included offline">Hipparchus</a> of <a class="online" href="https://en.wikipedia.org/wiki/Nicaea" title="Nicaea — not included offline">Nicaea</a> improved on this system by determining latitude from stellar measurements rather than solar altitude and determining longitude by timings of <a class="online" href="https://en.wikipedia.org/wiki/Lunar_eclipse" title="Lunar eclipse — not included offline">lunar eclipses</a>, rather than <a href="Dead_reckoning.html" title="Dead reckoning">dead reckoning</a>. In the 1st or 2nd century, <a class="online" href="https://en.wikipedia.org/wiki/Marinus_of_Tyre" title="Marinus of Tyre — not included offline">Marinus of Tyre</a> compiled an extensive gazetteer and <a class="online" href="https://en.wikipedia.org/wiki/Equirectangular_projection" title="Equirectangular projection — not included offline">mathematically plotted world map</a> using coordinates measured east from a <a class="online" href="https://en.wikipedia.org/wiki/Prime_meridian" title="Prime meridian — not included offline">prime meridian</a> at the westernmost known land, designated the <a class="online" href="https://en.wikipedia.org/wiki/Fortunate_Isles" title="Fortunate Isles — not included offline">Fortunate Isles</a>, off the coast of western Africa around the <a class="online" href="https://en.wikipedia.org/wiki/Canary_Islands" title="Canary Islands — not included offline">Canary</a> or <a class="online" href="https://en.wikipedia.org/wiki/Cape_Verde" title="Cape Verde — not included offline">Cape Verde Islands</a>, and measured north or south of the island of <a class="online" href="https://en.wikipedia.org/wiki/Rhodes" title="Rhodes — not included offline">Rhodes</a> off <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Asia_Minor" title="Asia Minor — not included offline">Asia Minor</a>. <a class="online" href="https://en.wikipedia.org/wiki/Ptolemy" title="Ptolemy — not included offline">Ptolemy</a> credited him with the full adoption of longitude and latitude, rather than measuring latitude in terms of the length of the <a class="online" href="https://en.wikipedia.org/wiki/Midsummer" title="Midsummer — not included offline">midsummer</a> day.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup>
+</p><p>Ptolemy's 2nd-century <i><a class="online" href="https://en.wikipedia.org/wiki/Geography_(Ptolemy)" title="Geography (Ptolemy) — not included offline">Geography</a></i> used the same prime meridian but measured latitude from the <a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline">Equator</a> instead. After their work was translated into <a class="online" href="https://en.wikipedia.org/wiki/Arabic" title="Arabic — not included offline">Arabic</a> in the 9th century, <a class="online" href="https://en.wikipedia.org/wiki/Al-Khwarizmi" title="Al-Khwarizmi — not included offline">Al-Khwārizmī</a>'s <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Book_of_the_Description_of_the_Earth" title="Book of the Description of the Earth — not included offline">Book of the Description of the Earth</a></i> corrected Marinus' and Ptolemy's errors regarding the length of the <a class="online" href="https://en.wikipedia.org/wiki/Mediterranean_Sea" title="Mediterranean Sea — not included offline">Mediterranean Sea</a>,<sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>note 1<span class="cite-bracket">]</span></a></sup> causing <a class="online" href="https://en.wikipedia.org/wiki/Geography_and_cartography_in_the_medieval_Islamic_world" title="Geography and cartography in the medieval Islamic world — not included offline">medieval Arabic cartography</a> to use a prime meridian around 10° east of Ptolemy's line. Mathematical cartography resumed in Europe following <a class="online" href="https://en.wikipedia.org/wiki/Maximus_Planudes" title="Maximus Planudes — not included offline">Maximus Planudes</a>' recovery of Ptolemy's text a little before 1300; the text was translated into <a class="online" href="https://en.wikipedia.org/wiki/Latin" title="Latin — not included offline">Latin</a> at <a class="online" href="https://en.wikipedia.org/wiki/Republic_of_Florence" title="Republic of Florence — not included offline">Florence</a> by <a class="online" href="https://en.wikipedia.org/wiki/Jacopo_d%27Angelo" title="Jacopo d'Angelo — not included offline">Jacopo d'Angelo</a> around 1407.
+</p><p>In 1884, the <a href="United_States.html" title="United States">United States</a> hosted the <a class="online" href="https://en.wikipedia.org/wiki/International_Meridian_Conference" title="International Meridian Conference — not included offline">International Meridian Conference</a>, attended by representatives from twenty-five nations. Twenty-two of them agreed to adopt the longitude of the <a class="online" href="https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich" title="Royal Observatory, Greenwich — not included offline">Royal Observatory</a> in <a class="online" href="https://en.wikipedia.org/wiki/Greenwich" title="Greenwich — not included offline">Greenwich</a>, England as the zero-reference line. The <a class="online" href="https://en.wikipedia.org/wiki/Dominican_Republic" title="Dominican Republic — not included offline">Dominican Republic</a> voted against the motion, while France and <a class="online" href="https://en.wikipedia.org/wiki/Brazil" title="Brazil — not included offline">Brazil</a> abstained.<sup class="reference" id="cite_ref-7"><a href="#cite_note-7"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup> France adopted <a class="online" href="https://en.wikipedia.org/wiki/Greenwich_Mean_Time" title="Greenwich Mean Time — not included offline">Greenwich Mean Time</a> in place of local determinations by the <a class="online" href="https://en.wikipedia.org/wiki/Paris_Observatory" title="Paris Observatory — not included offline">Paris Observatory</a> in 1911.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Latitude_and_longitude">Latitude and longitude</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">Main articles: <a href="Latitude.html" title="Latitude">Latitude</a> and <a href="Longitude.html" title="Longitude">Longitude</a></div>
+<p>The <i>latitude</i> <a class="online" href="https://en.wikipedia.org/wiki/Phi" title="Phi — not included offline"><span class="texhtml mvar" style="font-style:italic;">φ</span></a> of a point on Earth's surface is defined in one of three ways, depending on the type of coordinate system. In each case, the latitude is the angle formed by the plane of the equator and a line formed by the point on the surface and a second point on equatorial plane. What varies between the types of coordinate systems is how the point on the equatorial plane is determined:
+</p>
+<ul><li>In an <a class="mw-redirect" href="Astronomy.html" title="Astronomical">astronomical</a> coordinate system, the second point is found where the extension of the <a class="online" href="https://en.wikipedia.org/wiki/Plumb_bob" title="Plumb bob — not included offline">plumb bob</a> vertical from the surface point intersects the equatorial plane.</li>
+<li>In a geodetic coordinate system, the second point is found where the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Normal_vector" title="Normal vector — not included offline">normal vector</a> from the surface of the ellipsoid at the surface point intersects the equatorial plane.</li>
+<li>In a geocentric coordinate system, the second point is the center of Earth.</li></ul>
+<p>The path that joins all points of the same latitude traces a circle on the surface of Earth, as viewed from above the north or south pole, called <a class="online" href="https://en.wikipedia.org/wiki/Circle_of_latitude" title="Circle of latitude — not included offline">parallels</a>, as they are parallel to the equator and to each other. The <a class="online" href="https://en.wikipedia.org/wiki/North_Pole" title="North Pole — not included offline">north pole</a> is 90° N; the <a class="online" href="https://en.wikipedia.org/wiki/South_Pole" title="South Pole — not included offline">south pole</a> is 90° S. The 0° parallel of latitude is defined to be the <a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline">equator</a>, the <a class="online" href="https://en.wikipedia.org/wiki/Fundamental_plane_(spherical_coordinates)" title="Fundamental plane (spherical coordinates) — not included offline">fundamental plane</a> of a geographic coordinate system. The equator divides the globe into <a class="online" href="https://en.wikipedia.org/wiki/Northern_Hemisphere" title="Northern Hemisphere — not included offline">Northern</a> and <a class="online" href="https://en.wikipedia.org/wiki/Southern_Hemisphere" title="Southern Hemisphere — not included offline">Southern Hemispheres</a>.
+</p><p>The <i>longitude</i> <a class="online" href="https://en.wikipedia.org/wiki/Lambda" title="Lambda — not included offline"><span class="texhtml mvar" style="font-style:italic;">λ</span></a> of a point on Earth's surface is the angle east or west of a reference <a class="online" href="https://en.wikipedia.org/wiki/Meridian_(geography)" title="Meridian (geography) — not included offline">meridian</a> to another meridian that passes through that point. All meridians are halves of great <a class="online" href="https://en.wikipedia.org/wiki/Ellipse" title="Ellipse — not included offline">ellipses</a>, which converge at the North and South Poles. The meridian of the British <a class="online" href="https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich" title="Royal Observatory, Greenwich — not included offline">Royal Observatory</a> in <a class="online" href="https://en.wikipedia.org/wiki/Greenwich" title="Greenwich — not included offline">Greenwich</a>, in southeast London, England, is the international <a class="online" href="https://en.wikipedia.org/wiki/Prime_meridian" title="Prime meridian — not included offline">prime meridian</a>, although some organizations—such as the French <span title="French-language text"><span lang="fr" style="font-style: normal;"><a class="online" href="https://en.wikipedia.org/wiki/Institut_national_de_l%27information_g%C3%A9ographique_et_foresti%C3%A8re" title="Institut national de l'information géographique et forestière — not included offline">Institut national de l'information géographique et forestière</a></span></span>—continue to use other meridians for internal purposes. The <a class="online" href="https://en.wikipedia.org/wiki/Antipodes" title="Antipodes — not included offline">antipodal</a> meridian of Greenwich is both 180°W and 180°E. This is not to be conflated with the <a class="online" href="https://en.wikipedia.org/wiki/International_Date_Line" title="International Date Line — not included offline">International Date Line</a>, which partly overlaps with the 180° meridian but diverges from it in several places for political and convenience reasons, including between far eastern Russia and the far western <a class="online" href="https://en.wikipedia.org/wiki/Aleutian_Islands" title="Aleutian Islands — not included offline">Aleutian Islands</a>.
+</p><p>The combination of these two components specifies the position of any location on the surface of Earth, without consideration of <a class="online" href="https://en.wikipedia.org/wiki/Altitude" title="Altitude — not included offline">altitude</a> or depth. The visual grid on a map formed by lines of latitude and longitude is known as a <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Graticule_(cartography)" title="Graticule (cartography) — not included offline">graticule</a></i>.<sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> The origin/zero point of this system is located in the <a class="online" href="https://en.wikipedia.org/wiki/Gulf_of_Guinea" title="Gulf of Guinea — not included offline">Gulf of Guinea</a> about 625 km (390 mi) south of <a class="online" href="https://en.wikipedia.org/wiki/Tema" title="Tema — not included offline">Tema</a>, Ghana, a location often facetiously called <a class="online" href="https://en.wikipedia.org/wiki/Null_Island" title="Null Island — not included offline">Null Island</a>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Geodetic_datum">Geodetic datum</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Geodetic_datum" title="Geodetic datum — not included offline">Geodetic datum</a></div>
+<div class="hatnote navigation-not-searchable" role="note">Further information: <a class="online" href="https://en.wikipedia.org/wiki/Figure_of_the_Earth" title="Figure of the Earth — not included offline">Figure of the Earth</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Reference_ellipsoid" title="Reference ellipsoid — not included offline">Reference ellipsoid</a>, <a class="online" href="https://en.wikipedia.org/wiki/Geographic_coordinate_conversion" title="Geographic coordinate conversion — not included offline">Geographic coordinate conversion</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Spatial_reference_system" title="Spatial reference system — not included offline">Spatial reference system</a></div>
+<p>In order to use the theoretical definitions of latitude, longitude, and height to precisely measure actual locations on the physical earth, a <i><a class="online" href="https://en.wikipedia.org/wiki/Geodetic_datum" title="Geodetic datum — not included offline">geodetic datum</a></i> must be used. A <i>horizonal datum</i> is used to precisely measure latitude and longitude, while a <i><a class="online" href="https://en.wikipedia.org/wiki/Vertical_datum" title="Vertical datum — not included offline">vertical datum</a></i> is used to measure elevation or altitude. Both types of datum bind a mathematical model of the shape of the earth (usually a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Reference_ellipsoid" title="Reference ellipsoid — not included offline">reference ellipsoid</a> for a horizontal datum, and a more precise <a class="online" href="https://en.wikipedia.org/wiki/Geoid" title="Geoid — not included offline">geoid</a> for a vertical datum) to the earth. Traditionally, this binding was created by a network of <a class="online" href="https://en.wikipedia.org/wiki/Geodetic_control_network" title="Geodetic control network — not included offline">control points</a>, surveyed locations at which monuments are installed, and were only accurate for a region of the surface of the Earth. Newer datums are based on a global network for satellite measurements (<a class="online" href="https://en.wikipedia.org/wiki/Satellite_navigation" title="Satellite navigation — not included offline">GNSS</a>, <a class="online" href="https://en.wikipedia.org/wiki/Very-long-baseline_interferometry" title="Very-long-baseline interferometry — not included offline">VLBI</a>, <a class="online" href="https://en.wikipedia.org/wiki/Satellite_laser_ranging" title="Satellite laser ranging — not included offline">SLR</a> and <a class="online" href="https://en.wikipedia.org/wiki/DORIS_(satellite_system)" title="DORIS (satellite system) — not included offline">DORIS</a>).
+</p><p>This combination of a mathematical model and physical binding ensures that users of the same datum obtain identical coordinates for a given physical point. However, different datums typically produce different coordinates for the same location (sometimes deviating several hundred meters) not due to actual movement, but because the reference system itself is shifted. Because any <a class="online" href="https://en.wikipedia.org/wiki/Spatial_reference_system" title="Spatial reference system — not included offline">spatial reference system</a> or <a class="online" href="https://en.wikipedia.org/wiki/Map_projection" title="Map projection — not included offline">map projection</a> is ultimately calculated from latitude and longitude, it is crucial that they clearly state the datum on which they are based. For example, a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Universal_transverse_mercator" title="Universal transverse mercator — not included offline">UTM</a> coordinate based on a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/WGS84" title="WGS84 — not included offline">WGS84</a> realisation will be different than a UTM coordinate based on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/NAD27" title="NAD27 — not included offline">NAD27</a> for the same location. Transforming coordinates from one datum to another requires a <a class="online" href="https://en.wikipedia.org/wiki/Geographic_coordinate_conversion#Datum_transformations" title="Geographic coordinate conversion — not included offline">datum transformation</a> method such as a <a class="online" href="https://en.wikipedia.org/wiki/Helmert_transformation" title="Helmert transformation — not included offline">Helmert transformation</a>, although in certain situations a simple <a class="online" href="https://en.wikipedia.org/wiki/Translation_(geometry)" title="Translation (geometry) — not included offline">translation</a> may be sufficient.<sup class="reference" id="cite_ref-Irish_9-0"><a href="#cite_note-Irish-9"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>
+</p><p>Datums may be global, meaning that they represent the whole Earth, or they may be regional,<sup class="reference" id="cite_ref-10"><a href="#cite_note-10"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup> meaning that they represent an ellipsoid best-fit to only a portion of the Earth. Examples of global datums include the several realizations of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/WGS_84" title="WGS 84 — not included offline">WGS 84</a> (with the 2D datum ensemble EPSG:4326 with 2 meter accuracy as identifier)<sup class="reference" id="cite_ref-11"><a href="#cite_note-11"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-12"><a href="#cite_note-12"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup> used for the <a href="Global_Positioning_System.html" title="Global Positioning System">Global Positioning System</a>,<sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>note 2<span class="cite-bracket">]</span></a></sup> and the several realizations of the <a class="online" href="https://en.wikipedia.org/wiki/International_Terrestrial_Reference_System_and_Frame" title="International Terrestrial Reference System and Frame — not included offline">International Terrestrial Reference System and Frame</a> (such as ITRF2020 with subcentimeter accuracy), which takes into account <a class="online" href="https://en.wikipedia.org/wiki/Continental_drift" title="Continental drift — not included offline">continental drift</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Crustal_deformation" title="Crustal deformation — not included offline">crustal deformation</a>.<sup class="reference" id="cite_ref-Bolstad_14-0"><a href="#cite_note-Bolstad-14"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup>
+</p><p>Datums with a regional fit of the ellipsoid that are chosen by a national cartographical organization include the <a class="online" href="https://en.wikipedia.org/wiki/North_American_Datum" title="North American Datum — not included offline">North American Datums</a>, the European <a class="online" href="https://en.wikipedia.org/wiki/ED50" title="ED50 — not included offline">ED50</a>, and the British <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/OSGB36" title="OSGB36 — not included offline">OSGB36</a>. Given a location, the datum provides the latitude <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \phi }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>ϕ<!-- ϕ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \phi }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \phi }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e12d2bb2ef90586948eb52f4.svg" style="vertical-align: -0.671ex; width:1.385ex; height:2.509ex;"/></span> and longitude <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \lambda }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>λ<!-- λ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \lambda }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \lambda }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4f346a01db1e1da835df930b.svg" style="vertical-align: -0.338ex; width:1.355ex; height:2.176ex;"/></span>. In the United Kingdom there are three common latitude, longitude, and height systems in use. WGS<span class="nowrap"> </span>84 differs at Greenwich from the one used on published maps OSGB36 by approximately 112<span class="nowrap"> </span>m. ED50 differs from about 120<span class="nowrap"> </span>m to 180<span class="nowrap"> </span>m.<sup class="reference" id="cite_ref-OSGB_15-0"><a href="#cite_note-OSGB-15"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup>
+</p><p>Points on the Earth's surface move relative to each other due to continental plate motion, subsidence, and diurnal <a class="online" href="https://en.wikipedia.org/wiki/Earth_tide" title="Earth tide — not included offline">Earth tidal</a> movement caused by the <a class="online" href="https://en.wikipedia.org/wiki/Moon" title="Moon — not included offline">Moon</a> and the Sun. This daily movement can be as much as a meter. Continental movement can be up to <span class="nowrap">10 cm</span> a year, or <span class="nowrap">10 m</span> in a century. A <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Weather_system" title="Weather system — not included offline">weather system</a> high-pressure area can cause a sinking of <span class="nowrap">5 mm</span>. <a class="online" href="https://en.wikipedia.org/wiki/Scandinavia" title="Scandinavia — not included offline">Scandinavia</a> is rising by <span class="nowrap">1 cm</span> a year as a result of the melting of the ice sheets of the <a class="online" href="https://en.wikipedia.org/wiki/Quaternary_glaciation" title="Quaternary glaciation — not included offline">last ice age</a>, but neighboring <a class="online" href="https://en.wikipedia.org/wiki/Scotland" title="Scotland — not included offline">Scotland</a> is rising by only <span class="nowrap">0.2 cm</span>. These changes are insignificant if a regional datum is used, but are statistically significant if a global datum is used.<sup class="reference" id="cite_ref-OSGB_15-1"><a href="#cite_note-OSGB-15"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Length_of_a_degree">Length of a degree</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">Main articles: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Length_of_a_degree_of_latitude" title="Length of a degree of latitude — not included offline">Length of a degree of latitude</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Length_of_a_degree_of_longitude" title="Length of a degree of longitude — not included offline">Length of a degree of longitude</a></div>
+<div class="hatnote navigation-not-searchable" role="note">See also: <a class="online" href="https://en.wikipedia.org/wiki/Arc_length#Great_circles_on_Earth" title="Arc length — not included offline">Arc length § Great circles on Earth</a></div>
+<p>On the <a class="online" href="https://en.wikipedia.org/wiki/Geodetic_Reference_System_1980" title="Geodetic Reference System 1980 — not included offline">GRS<span class="nowrap"> </span>80</a> or <a class="online" href="https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84" title="World Geodetic System — not included offline">WGS<span class="nowrap"> </span>84</a> spheroid at <a class="online" href="https://en.wikipedia.org/wiki/Sea_level" title="Sea level — not included offline">sea level</a> at the Equator, one latitudinal second measures 30.715 <a class="online" href="https://en.wikipedia.org/wiki/Metre" title="Metre — not included offline">m</a>, one latitudinal minute is 1843 m and one latitudinal degree is 110.6 km. The circles of longitude, meridians, meet at the geographical poles, with the west–east width of a second naturally decreasing as latitude increases. On the <a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline">Equator</a> at sea level, one longitudinal second measures 30.92 m, a longitudinal minute is 1855 m and a longitudinal degree is 111.3 km. At 30° a longitudinal second is 26.76 m, at Greenwich (51°28′38″N) 19.22 m, and at 60° it is 15.42 m.
+</p><p>On the WGS<span class="nowrap"> </span>84 spheroid, the length in meters of a degree of latitude at latitude <span class="texhtml mvar" style="font-style:italic;">ϕ</span> (that is, the number of meters you would have to travel along a north–south line to move 1 degree in latitude, when at latitude <span class="texhtml mvar" style="font-style:italic;">ϕ</span>), is about
+</p>
+<style data-mw-deduplicate="TemplateStyles:r996643573">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .block-indent{padding-left:3em;padding-right:0;overflow:hidden}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="block-indent"><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle 111132.95255-559.84957\,\cos 2\phi +1.17514\,\cos 4\phi -0.00230\,\cos 6\phi }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mn>111132.95255</mn>
+<mo>−<!-- − --></mo>
+<mn>559.84957</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mn>2</mn>
+<mi>ϕ<!-- ϕ --></mi>
+<mo>+</mo>
+<mn>1.17514</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mn>4</mn>
+<mi>ϕ<!-- ϕ --></mi>
+<mo>−<!-- − --></mo>
+<mn>0.00230</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mn>6</mn>
+<mi>ϕ<!-- ϕ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle 111132.95255-559.84957\,\cos 2\phi +1.17514\,\cos 4\phi -0.00230\,\cos 6\phi }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle 111132.95255-559.84957\,\cos 2\phi +1.17514\,\cos 4\phi -0.00230\,\cos 6\phi }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4fd10672d3d4228e27248a80.svg" style="vertical-align: -0.671ex; width:67.606ex; height:2.509ex;"/></span><sup class="reference" id="cite_ref-GISS_16-0"><a href="#cite_note-GISS-16"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup></div>
+<p>The returned measure of meters per degree latitude varies continuously with latitude.
+</p><p>Similarly, the length in meters of a degree of longitude can be calculated as
+</p>
+<div class="block-indent"><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle 111412.877331\,\cos \phi -93.504117\,\cos 3\phi +0.117744\,\cos 5\phi }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mn>111412.877331</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>ϕ<!-- ϕ --></mi>
+<mo>−<!-- − --></mo>
+<mn>93.504117</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mn>3</mn>
+<mi>ϕ<!-- ϕ --></mi>
+<mo>+</mo>
+<mn>0.117744</mn>
+<mspace width="thinmathspace"></mspace>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mn>5</mn>
+<mi>ϕ<!-- ϕ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle 111412.877331\,\cos \phi -93.504117\,\cos 3\phi +0.117744\,\cos 5\phi }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle 111412.877331\,\cos \phi -93.504117\,\cos 3\phi +0.117744\,\cos 5\phi }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/dc4c8b3c0dc0c2e38fde8000.svg" style="vertical-align: -0.671ex; width:58.306ex; height:2.509ex;"/></span><sup class="reference" id="cite_ref-GISS_16-1"><a href="#cite_note-GISS-16"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup></div>
+<p>(Those coefficients can be improved, but as they stand the distance they give is correct within a centimeter.)
+</p><p>The formulae both return units of meters per degree.
+</p><p>An alternative method to estimate the length of a longitudinal degree at latitude <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \phi }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>ϕ<!-- ϕ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \phi }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \phi }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e12d2bb2ef90586948eb52f4.svg" style="vertical-align: -0.671ex; width:1.385ex; height:2.509ex;"/></span> is to assume a spherical Earth (to get the width per minute and second, divide by 60 and 3600, respectively):
+</p>
+<div class="block-indent"><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {\pi }{180}}M_{r}\cos \phi \!}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>π<!-- π --></mi>
+<mn>180</mn>
+</mfrac>
+</mrow>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>r</mi>
+</mrow>
+</msub>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>ϕ<!-- ϕ --></mi>
+<mspace width="negativethinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {\pi }{180}}M_{r}\cos \phi \!}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {\pi }{180}}M_{r}\cos \phi \!}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d68415e61ee2ac8b95080ed2.svg" style="vertical-align: -1.838ex; margin-right: -0.348ex; width:12.783ex; height:4.676ex;"/></span></div>
+<p>where <a class="online" href="https://en.wikipedia.org/wiki/Earth_radius#Meridional_Earth_radius" title="Earth radius — not included offline">Earth's average meridional radius</a> <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \textstyle {M_{r}}\,\!}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mstyle displaystyle="false" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>r</mi>
+</mrow>
+</msub>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+<mspace width="negativethinmathspace"></mspace>
+</mstyle>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \textstyle {M_{r}}\,\!}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \textstyle {M_{r}}\,\!}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/f7565e5b6eea163f5e12c940.svg" style="vertical-align: -0.671ex; margin-right: -0.387ex; width:3.615ex; height:2.509ex;"/></span> is <span class="nowrap">6,367,449 m</span>. Since the Earth is an <a class="online" href="https://en.wikipedia.org/wiki/Spheroid#Oblate_spheroids" title="Spheroid — not included offline">oblate spheroid</a>, not spherical, that result can be off by several tenths of a percent; a better approximation of a longitudinal degree at latitude <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \phi }" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>ϕ<!-- ϕ --></mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \phi }</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \phi }" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e12d2bb2ef90586948eb52f4.svg" style="vertical-align: -0.671ex; width:1.385ex; height:2.509ex;"/></span> is
+</p>
+<div class="block-indent"><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {\pi }{180}}a\cos \beta \,\!}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>π<!-- π --></mi>
+<mn>180</mn>
+</mfrac>
+</mrow>
+<mi>a</mi>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>β<!-- β --></mi>
+<mspace width="thinmathspace"></mspace>
+<mspace width="negativethinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {\pi }{180}}a\cos \beta \,\!}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {\pi }{180}}a\cos \beta \,\!}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/444619d1e857aa621967e780.svg" style="vertical-align: -1.838ex; margin-right: -0.387ex; width:11.158ex; height:4.676ex;"/></span></div>
+<p>where Earth's equatorial radius <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle a}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>a</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle a}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle a}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/77e0d92d7d9b36ba2b7dea43.svg" style="vertical-align: -0.338ex; width:1.23ex; height:1.676ex;"/></span> equals 6,378,137 m and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \textstyle {\tan \beta ={\frac {b}{a}}\tan \phi }\,\!}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mstyle displaystyle="false" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mi>tan</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>β<!-- β --></mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>b</mi>
+<mi>a</mi>
+</mfrac>
+</mrow>
+<mi>tan</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>ϕ<!-- ϕ --></mi>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+<mspace width="negativethinmathspace"></mspace>
+</mstyle>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \textstyle {\tan \beta ={\frac {b}{a}}\tan \phi }\,\!}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \textstyle {\tan \beta ={\frac {b}{a}}\tan \phi }\,\!}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/2b81be2dcf3a11ab274234fe.svg" style="vertical-align: -1.005ex; margin-right: -0.387ex; width:15.789ex; height:3.509ex;"/></span>; for the GRS<span class="nowrap"> </span>80 and WGS<span class="nowrap"> </span>84 spheroids, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\textstyle {\tfrac {b}{a}}=0.99664719}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="false" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="false" scriptlevel="0">
+<mfrac>
+<mi>b</mi>
+<mi>a</mi>
+</mfrac>
+</mstyle>
+</mrow>
+<mo>=</mo>
+<mn>0.99664719</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\textstyle {\tfrac {b}{a}}=0.99664719}</annotation>
+</semantics>
+</math></span><img alt="{\textstyle {\tfrac {b}{a}}=0.99664719}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/b9d2fe223085b78a9eb84828.svg" style="vertical-align: -1.005ex; width:15.913ex; height:3.509ex;"/></span>. (<span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \textstyle {\beta }\,\!}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mstyle displaystyle="false" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mi>β<!-- β --></mi>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+<mspace width="negativethinmathspace"></mspace>
+</mstyle>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \textstyle {\beta }\,\!}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \textstyle {\beta }\,\!}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/7f941037ac87fb0f07e4c207.svg" style="vertical-align: -0.671ex; margin-right: -0.387ex; width:1.719ex; height:2.509ex;"/></span> is known as the <a href="Latitude.html#Parametric_(or_reduced)_latitude" title="Latitude">reduced (or parametric) latitude</a>). Aside from rounding, this is the exact distance along a parallel of latitude; getting the distance along the shortest route will be more work, but those two distances are always within 0.6 m of each other if the two points are one degree of longitude apart.
+</p>
+<table class="wikitable">
+<caption>Longitudinal length equivalents at selected latitudes
+</caption>
+<tbody><tr>
+<th style="width:100px;">Latitude
+</th>
+<th style="width:150px;">City
+</th>
+<th style="width:100px;">Degree
+</th>
+<th style="width:100px;">Minute
+</th>
+<th style="width:100px;">Second
+</th>
+<th style="width:100px;">0.0001°
+</th></tr>
+<tr>
+<td>60°
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Saint_Petersburg" title="Saint Petersburg — not included offline">Saint Petersburg</a>
+</td>
+<td style="text-align:center;">55.80 km
+</td>
+<td style="text-align:center;">0.930 km
+</td>
+<td style="text-align:center;">15.50 m
+</td>
+<td style="text-align:center;">5.58 m
+</td></tr>
+<tr>
+<td>51° 28′ 38″ N
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Greenwich" title="Greenwich — not included offline">Greenwich</a>
+</td>
+<td style="text-align:center;">69.47 km
+</td>
+<td style="text-align:center;">1.158 km
+</td>
+<td style="text-align:center;">19.30 m
+</td>
+<td style="text-align:center;">6.95 m
+</td></tr>
+<tr>
+<td>45°
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Bordeaux" title="Bordeaux — not included offline">Bordeaux</a>
+</td>
+<td style="text-align:center;">78.85 km
+</td>
+<td style="text-align:center;">1.31 km
+</td>
+<td style="text-align:center;">21.90 m
+</td>
+<td style="text-align:center;">7.89 m
+</td></tr>
+<tr>
+<td>30°
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/New_Orleans" title="New Orleans — not included offline">New Orleans</a>
+</td>
+<td style="text-align:center;">96.49 km
+</td>
+<td style="text-align:center;">1.61 km
+</td>
+<td style="text-align:center;">26.80 m
+</td>
+<td style="text-align:center;">9.65 m
+</td></tr>
+<tr>
+<td>0°
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Quito" title="Quito — not included offline">Quito</a>
+</td>
+<td style="text-align:center;">111.3 km
+</td>
+<td style="text-align:center;">1.855 km
+</td>
+<td style="text-align:center;">30.92 m
+</td>
+<td style="text-align:center;">11.13 m
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading2"><h2 id="Alternative_encodings">Alternative encodings</h2></div>
+<p>Like any series of multiple-digit numbers, latitude-longitude pairs can be challenging to communicate and remember. Therefore, alternative schemes have been developed for encoding GCS coordinates into alphanumeric strings or words:
+</p>
+<ul><li>the <a class="online" href="https://en.wikipedia.org/wiki/Maidenhead_Locator_System" title="Maidenhead Locator System — not included offline">Maidenhead Locator System</a>, popular with radio operators.</li>
+<li>the <a class="online" href="https://en.wikipedia.org/wiki/World_Geographic_Reference_System" title="World Geographic Reference System — not included offline">World Geographic Reference System</a> (GEOREF), developed for global military operations, replaced by the current <a class="online" href="https://en.wikipedia.org/wiki/Global_Area_Reference_System" title="Global Area Reference System — not included offline">Global Area Reference System</a> (GARS).</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Open_Location_Code" title="Open Location Code — not included offline">Open Location Code</a> or "Plus Codes", developed by Google and released into the public domain.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geohash" title="Geohash — not included offline">Geohash</a>, a public domain system based on the Morton <a class="online" href="https://en.wikipedia.org/wiki/Z-order_curve" title="Z-order curve — not included offline">Z-order curve</a>.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mapcode" title="Mapcode — not included offline">Mapcode</a>, an open-source system originally developed at TomTom.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/What3words" title="What3words — not included offline">What3words</a>, a proprietary system that encodes GCS coordinates as pseudorandom sets of words by dividing the coordinates into three numbers and looking up words in an indexed dictionary.</li></ul>
+<p>These are not distinct coordinate systems, only alternative methods for expressing latitude and longitude measurements.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Decimal_degrees" title="Decimal degrees — not included offline">Decimal degrees</a> – Angular measurements, typically for latitude and longitude</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geographical_distance" title="Geographical distance — not included offline">Geographical distance</a> – Distance measured along the surface of the Earth</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geographic_information_system" title="Geographic information system — not included offline">Geographic information system</a> – System to capture, manage, and present geographic data</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geo_URI_scheme" title="Geo URI scheme — not included offline">Geo URI scheme</a> – System of geographic location identifiers</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ISO_6709" title="ISO 6709 — not included offline">ISO 6709</a>, standard representation of geographic point location by coordinates</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_referencing" title="Linear referencing — not included offline">Linear referencing</a> – Method of spatial referencing</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Primary_direction" title="Primary direction — not included offline">Primary direction</a> – Celestial coordinate system used to specify the positions of celestial objects<span class="category-annotation-with-redirected-description" style="display:none">Pages displaying short descriptions of redirect targets</span></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Planetary_coordinate_system" title="Planetary coordinate system — not included offline">Planetary coordinate system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Selenographic_coordinate_system" title="Selenographic coordinate system — not included offline">Selenographic coordinate system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spatial_reference_system" title="Spatial reference system — not included offline">Spatial reference system</a> – System to specify locations on Earth</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Notes">Notes</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap"><ol class="references" data-mw-group="note">
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text">The pair had accurate absolute distances within the Mediterranean but underestimated the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Circumference_of_the_Earth" title="Circumference of the Earth — not included offline">circumference of the Earth</a>, causing their degree measurements to overstate its length west from Rhodes or Alexandria, respectively.</span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text">WGS 84 is the default datum used in most GPS equipment, but other datums and map projections can be selected.</span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-chang2016-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-chang2016_1-0">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation book cs1" id="CITEREFChang2016">Chang, Kang-tsung (2016). <i>Introduction to Geographic Information Systems</i> (9th ed.). McGraw-Hill. p. 24. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-1-259-92964-9</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Introduction+to+Geographic+Information+Systems&amp;rft.pages=24&amp;rft.edition=9th&amp;rft.pub=McGraw-Hill&amp;rft.date=2016&amp;rft.isbn=978-1-259-92964-9&amp;rft.aulast=Chang&amp;rft.aufirst=Kang-tsung&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-DiBiase-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-DiBiase_2-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFDiBiase">DiBiase, David. <a class="external text online" href="https://www.e-education.psu.edu/natureofgeoinfo/c2_p10.html" rel="nofollow">"The Nature of Geographic Information"</a>. <a class="external text online" href="https://web.archive.org/web/20240219075125/https://www.e-education.psu.edu/natureofgeoinfo/c2_p10.html" rel="nofollow">Archived</a> from the original on 19 February 2024<span class="reference-accessdate">. Retrieved <span class="nowrap">18 February</span> 2024</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=The+Nature+of+Geographic+Information&amp;rft.aulast=DiBiase&amp;rft.aufirst=David&amp;rft_id=https%3A%2F%2Fwww.e-education.psu.edu%2Fnatureofgeoinfo%2Fc2_p10.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-epsg-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-epsg_3-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://epsg.org/guidance-notes.html" rel="nofollow">"Using the EPSG geodetic parameter dataset, Guidance Note 7-1"</a>. <i>EPSG Geodetic Parameter Dataset</i>. Geomatic Solutions. <a class="external text online" href="https://web.archive.org/web/20211215215824/https://epsg.org/guidance-notes.html" rel="nofollow">Archived</a> from the original on 15 December 2021<span class="reference-accessdate">. Retrieved <span class="nowrap">15 December</span> 2021</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=EPSG+Geodetic+Parameter+Dataset&amp;rft.atitle=Using+the+EPSG+geodetic+parameter+dataset%2C+Guidance+Note+7-1&amp;rft_id=https%3A%2F%2Fepsg.org%2Fguidance-notes.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFMcPhail2011">McPhail, Cameron (2011), <a class="external text online" href="https://ourarchive.otago.ac.nz/bitstream/handle/10523/1713/McPhailCameron2011MA.pdf" rel="nofollow"><i>Reconstructing Eratosthenes' Map of the World</i></a> <span class="cs1-format">(PDF)</span>, <a class="online" href="https://en.wikipedia.org/wiki/Dunedin" title="Dunedin — not included offline">Dunedin</a>: University of Otago, pp. <span class="nowrap">20–</span>24, <a class="external text online" href="https://web.archive.org/web/20150402095830/https://ourarchive.otago.ac.nz/bitstream/handle/10523/1713/McPhailCameron2011MA.pdf" rel="nofollow">archived</a> <span class="cs1-format">(PDF)</span> from the original on 2 April 2015<span class="reference-accessdate">, retrieved <span class="nowrap">14 March</span> 2015</span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Reconstructing+Eratosthenes%27+Map+of+the+World&amp;rft.place=Dunedin&amp;rft.pages=20-24&amp;rft.pub=University+of+Otago&amp;rft.date=2011&amp;rft.aulast=McPhail&amp;rft.aufirst=Cameron&amp;rft_id=https%3A%2F%2Fourarchive.otago.ac.nz%2Fbitstream%2Fhandle%2F10523%2F1713%2FMcPhailCameron2011MA.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span>.</span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFEvans1998">Evans, James (1998), <a class="external text online" href="https://books.google.com/books?id=LVp_gkwyvC8C&amp;pg=PA102" rel="nofollow"><i>The History and Practice of Ancient Astronomy</i></a>, Oxford, England: Oxford University Press, pp. <span class="nowrap">102–</span>103, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9780199874453</bdi>, <a class="external text online" href="https://web.archive.org/web/20230317171201/https://books.google.com/books?id=LVp_gkwyvC8C&amp;pg=PA102" rel="nofollow">archived</a> from the original on 17 March 2023<span class="reference-accessdate">, retrieved <span class="nowrap">5 May</span> 2020</span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+History+and+Practice+of+Ancient+Astronomy&amp;rft.place=Oxford%2C+England&amp;rft.pages=102-103&amp;rft.pub=Oxford+University+Press&amp;rft.date=1998&amp;rft.isbn=9780199874453&amp;rft.aulast=Evans&amp;rft.aufirst=James&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DLVp_gkwyvC8C%26pg%3DPA102&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span>.</span>
+</li>
+<li id="cite_note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20120806065207/http://wwp.millennium-dome.com/info/conference.htm" rel="nofollow">"The International Meridian Conference"</a>. <i>Millennium Dome: The O2 in Greenwich</i>. Greenwich 2000 Limited. 9 June 2011. Archived from <a class="external text online" href="http://wwp.millennium-dome.com/info/conference.htm" rel="nofollow">the original</a> on 6 August 2012<span class="reference-accessdate">. Retrieved <span class="nowrap">31 October</span> 2012</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Millennium+Dome%3A+The+O2+in+Greenwich&amp;rft.atitle=The+International+Meridian+Conference&amp;rft.date=2011-06-09&amp;rft_id=http%3A%2F%2Fwwp.millennium-dome.com%2Finfo%2Fconference.htm&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFAmerican_Society_of_Civil_Engineers1994">American Society of Civil Engineers (1 January 1994). <a class="external text online" href="https://books.google.com/books?id=jPVxSDzVRP0C&amp;q=graticule&amp;pg=PA224" rel="nofollow"><i>Glossary of the Mapping Sciences</i></a>. ASCE Publications. p. 224. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9780784475706</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Glossary+of+the+Mapping+Sciences&amp;rft.pages=224&amp;rft.pub=ASCE+Publications&amp;rft.date=1994-01-01&amp;rft.isbn=9780784475706&amp;rft.au=American+Society+of+Civil+Engineers&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DjPVxSDzVRP0C%26q%3Dgraticule%26pg%3DPA224&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-Irish-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-Irish_9-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20110721130505/http://www.osi.ie/GetAttachment.aspx?id=25113681-c086-485a-b113-bab7c75de6fa" rel="nofollow">"Making maps compatible with GPS"</a>. Government of Ireland 1999. Archived from <a class="external text online" href="http://www.osi.ie/GetAttachment.aspx?id=25113681-c086-485a-b113-bab7c75de6fa" rel="nofollow">the original</a> on 21 July 2011<span class="reference-accessdate">. Retrieved <span class="nowrap">15 April</span> 2008</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Making+maps+compatible+with+GPS&amp;rft.pub=Government+of+Ireland+1999&amp;rft_id=http%3A%2F%2Fwww.osi.ie%2FGetAttachment.aspx%3Fid%3D25113681-c086-485a-b113-bab7c75de6fa&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://docs.os.uk/os-downloads/resources/a-guide-to-coordinate-systems-in-great-britain/the-shape-of-the-earth" rel="nofollow">"A guide to the coordinate systems in Great Britain"</a>. Ordnance Survey. <a class="external text online" href="https://web.archive.org/web/20241220074047/https://docs.os.uk/os-downloads/resources/a-guide-to-coordinate-systems-in-great-britain/the-shape-of-the-earth" rel="nofollow">Archived</a> from the original on 20 December 2024<span class="reference-accessdate">. Retrieved <span class="nowrap">19 December</span> 2024</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=A+guide+to+the+coordinate+systems+in+Great+Britain&amp;rft.pub=Ordnance+Survey&amp;rft_id=https%3A%2F%2Fdocs.os.uk%2Fos-downloads%2Fresources%2Fa-guide-to-coordinate-systems-in-great-britain%2Fthe-shape-of-the-earth&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://spatialreference.org/ref/epsg/4326/" rel="nofollow">"WGS 84: EPSG Projection -- Spatial Reference"</a>. <i>spatialreference.org</i>. <a class="external text online" href="https://web.archive.org/web/20200513113544/https://spatialreference.org/ref/epsg/4326/" rel="nofollow">Archived</a> from the original on 13 May 2020<span class="reference-accessdate">. Retrieved <span class="nowrap">5 May</span> 2020</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=spatialreference.org&amp;rft.atitle=WGS+84%3A+EPSG+Projection+--+Spatial+Reference&amp;rft_id=https%3A%2F%2Fspatialreference.org%2Fref%2Fepsg%2F4326%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-12">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://epsg.org/crs_4326/WGS-84.html" rel="nofollow">EPSG:4326</a></span>
+</li>
+<li id="cite_note-Bolstad-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-Bolstad_14-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFBolstad2012">Bolstad, Paul (2012). <a class="external text online" href="https://web.archive.org/web/20201015162738/http://www.paulbolstad.net/5thedition/samplechaps/Chapter3_5th_small.pdf" rel="nofollow"><i>GIS Fundamentals</i></a> <span class="cs1-format">(PDF)</span> (5th ed.). Atlas books. p. 102. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-9717647-3-6</bdi>. Archived from <a class="external text online" href="http://www.paulbolstad.net/5thedition/samplechaps/Chapter3_5th_small.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 15 October 2020<span class="reference-accessdate">. Retrieved <span class="nowrap">27 January</span> 2018</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=GIS+Fundamentals&amp;rft.pages=102&amp;rft.edition=5th&amp;rft.pub=Atlas+books&amp;rft.date=2012&amp;rft.isbn=978-0-9717647-3-6&amp;rft.aulast=Bolstad&amp;rft.aufirst=Paul&amp;rft_id=http%3A%2F%2Fwww.paulbolstad.net%2F5thedition%2Fsamplechaps%2FChapter3_5th_small.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-OSGB-15"><span class="mw-cite-backlink">^ <a href="#cite_ref-OSGB_15-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-OSGB_15-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation cs2"><a class="external text online" href="https://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf" rel="nofollow"><i>A guide to coordinate systems in Great Britain</i></a> <span class="cs1-format">(PDF)</span>, D00659 v3.6, Ordnance Survey, 2020, <a class="external text online" href="https://web.archive.org/web/20200402024515/http://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf" rel="nofollow">archived</a> <span class="cs1-format">(PDF)</span> from the original on 2 April 2020<span class="reference-accessdate">, retrieved <span class="nowrap">17 December</span> 2021</span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=A+guide+to+coordinate+systems+in+Great+Britain&amp;rft.series=D00659+v3.6&amp;rft.pub=Ordnance+Survey&amp;rft.date=2020&amp;rft_id=https%3A%2F%2Fwww.ordnancesurvey.co.uk%2Fdocuments%2Fresources%2Fguide-coordinate-systems-great-britain.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AGeographic+coordinate+system"></span></span>
+</li>
+<li id="cite_note-GISS-16"><span class="mw-cite-backlink">^ <a href="#cite_ref-GISS_16-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-GISS_16-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><a class="external autonumber online" href="http://gis.stackexchange.com/questions/75528/length-of-a-degree-where-do-the-terms-in-this-formula-come-from" rel="nofollow">[1]</a> <a class="external text online" href="https://web.archive.org/web/20251001062051/https://gis.stackexchange.com/questions/75528/understanding-terms-in-length-of-degree-formula" rel="nofollow">Archived</a> 1 October 2025 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> Geographic Information Systems – Stackexchange</span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading3"><h3 id="Sources">Sources</h3></div>
+<style data-mw-deduplicate="TemplateStyles:r1239549316">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .refbegin{margin-bottom:0.5em}.mw-parser-output .refbegin-hanging-indents>ul{margin-left:0}.mw-parser-output .refbegin-hanging-indents>ul>li{margin-left:0;padding-left:3.2em;text-indent:-3.2em}.mw-parser-output .refbegin-hanging-indents ul,.mw-parser-output .refbegin-hanging-indents ul li{list-style:none}@media(max-width:720px){.mw-parser-output .refbegin-hanging-indents>ul>li{padding-left:1.6em;text-indent:-1.6em}}.mw-parser-output .refbegin-columns{margin-top:0.3em}.mw-parser-output .refbegin-columns ul{margin-top:0}.mw-parser-output .refbegin-columns li{page-break-inside:avoid;break-inside:avoid-column}@media screen{.mw-parser-output .refbegin{font-size:90%}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="refbegin" style="">
+<ul><li><i>Portions of this article are from Jason Harris' "Astroinfo" which is distributed with <a class="online" href="https://en.wikipedia.org/wiki/KStars" title="KStars — not included offline">KStars</a>, a desktop planetarium for <a href="Linux.html" title="Linux">Linux</a>/<a class="online" href="https://en.wikipedia.org/wiki/KDE" title="KDE — not included offline">KDE</a>. See <a class="external text online" href="http://edu.kde.org/kstars/index.phtml" rel="nofollow">The KDE Education Project – KStars</a> <a class="external text online" href="https://web.archive.org/web/20080517043629/http://edu.kde.org/kstars/index.phtml" rel="nofollow">Archived</a> 17 May 2008 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a></i></li></ul>
+</div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li>Jan Smits (2015). <a class="external text online" href="http://ica-proj.kartografija.hr/for-librarians.html?language=en#co" rel="nofollow">Mathematical data for bibliographic descriptions of cartographic materials and spatial data</a>. <i>Geographical co-ordinates</i>. <a class="online" href="https://en.wikipedia.org/wiki/International_Cartographic_Association" title="International Cartographic Association — not included offline">ICA</a> Commission on Map Projections.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2></div>
+<ul><li><style data-mw-deduplicate="TemplateStyles:r1316373843">
+/* start https://en.wikipedia.org/ */
+
+
+@media screen{html.skin-theme-clientpref-night .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="noviewer sister-inline-image" typeof="mw:File"></span> Media related to <a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Geographic_coordinate_system" title="commons:Category:Geographic coordinate system">Geographic coordinate system</a> at Wikimedia Commons</li></ul>
+<div class="" style="clear:both;"></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Circles_of_latitude_/_meridians35290" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Circles_of_latitude_/_meridians35290" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Circle_of_latitude" title="Circle of latitude — not included offline">Circles of latitude</a> / <a class="online" href="https://en.wikipedia.org/wiki/Meridian_(geography)" title="Meridian (geography) — not included offline">meridians</a></div></th></tr><tr><td class="navbox-list navbox-odd" colspan="2" style="width:100%;padding:0"><div style="padding:0 0.25em"><div style="padding: 2.5em 9em 0em 3em; margin:0 auto; text-align:left; width:720px;">
+<div class="noresize" role="img" style="width: 720px; line-height: 1; text-align: center; background-color: #ffffff; color:inherit; position: relative;"><span typeof="mw:File"></span>
+<div style="position:absolute; left:66px; top:172px"><b><a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Equator</span></a></b></div>
+<div style="position:absolute; left:66px; top:125.128px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Cancer" title="Tropic of Cancer — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Tropic of Cancer</span></a></div>
+<div style="position:absolute; left:66px; top:218.872px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Capricorn" title="Tropic of Capricorn — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Tropic of Capricorn</span></a></div>
+<div style="position:absolute; left:66px; top:38.872px"><a class="online" href="https://en.wikipedia.org/wiki/Arctic_Circle" title="Arctic Circle — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Arctic Circle</span></a></div>
+<div style="position:absolute; left:66px; top:305.128px"><a class="online" href="https://en.wikipedia.org/wiki/Antarctic_Circle" title="Antarctic Circle — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Antarctic Circle</span></a></div>
+<div style="position:absolute; left:462px; top:172px"><b><a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Equator</span></a></b></div>
+<div style="position:absolute; left:462px; top:125.128px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Cancer" title="Tropic of Cancer — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Tropic of Cancer</span></a></div>
+<div style="position:absolute; left:462px; top:218.872px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Capricorn" title="Tropic of Capricorn — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Tropic of Capricorn</span></a></div>
+<div style="position:absolute; left:462px; top:38.872px"><a class="online" href="https://en.wikipedia.org/wiki/Arctic_Circle" title="Arctic Circle — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Arctic Circle</span></a></div>
+<div style="position:absolute; left:462px; top:305.128px"><a class="online" href="https://en.wikipedia.org/wiki/Antarctic_Circle" title="Antarctic Circle — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">Antarctic Circle</span></a></div>
+<div style="position:absolute; left:721.2px; top:172px"><b><a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline">Equator</a></b></div>
+<div style="position:absolute; left:721.2px; top:125.128px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Cancer" title="Tropic of Cancer — not included offline">Tropic of Cancer</a></div>
+<div style="position:absolute; left:721.2px; top:218.872px"><a class="online" href="https://en.wikipedia.org/wiki/Tropic_of_Capricorn" title="Tropic of Capricorn — not included offline">Tropic of Capricorn</a></div>
+<div style="position:absolute; left:721.2px; top:38.872px"><a class="online" href="https://en.wikipedia.org/wiki/Arctic_Circle" title="Arctic Circle — not included offline">Arctic Circle</a></div>
+<div style="position:absolute; left:721.2px; top:305.128px"><a class="online" href="https://en.wikipedia.org/wiki/Antarctic_Circle" title="Antarctic Circle — not included offline">Antarctic Circle</a></div>
+<div style="position:absolute; font-size:85%; left:350.4px; top:-11.6px"><b><a class="online" href="https://en.wikipedia.org/wiki/Western_Hemisphere" title="Western Hemisphere — not included offline">W</a><a class="online" href="https://en.wikipedia.org/wiki/IERS_Reference_Meridian" title="IERS Reference Meridian — not included offline">0°</a><a class="online" href="https://en.wikipedia.org/wiki/Eastern_Hemisphere" title="Eastern Hemisphere — not included offline">E</a></b></div>
+<div style="position:absolute; font-size:85%; left:415.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/30th_meridian_east" title="30th meridian east — not included offline">30°</a></div>
+<div style="position:absolute; font-size:85%; left:476.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/60th_meridian_east" title="60th meridian east — not included offline">60°</a></div>
+<div style="position:absolute; font-size:85%; left:534px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/90th_meridian_east" title="90th meridian east — not included offline"><b>90°</b></a></div>
+<div style="position:absolute; font-size:85%; left:591.6px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/120th_meridian_east" title="120th meridian east — not included offline">120°</a></div>
+<div style="position:absolute; font-size:85%; left:652.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/150th_meridian_east" title="150th meridian east — not included offline">150°</a></div>
+<div style="position:absolute; font-size:85%; left:714px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/180th_meridian" title="180th meridian — not included offline"><b>180°</b></a></div>
+<div style="position:absolute; font-size:85%; left:296.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/30th_meridian_west" title="30th meridian west — not included offline">30°</a></div>
+<div style="position:absolute; font-size:85%; left:235.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/60th_meridian_west" title="60th meridian west — not included offline">60°</a></div>
+<div style="position:absolute; font-size:85%; left:174px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/90th_meridian_west" title="90th meridian west — not included offline"><b>90°</b></a></div>
+<div style="position:absolute; font-size:85%; left:112.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/120th_meridian_west" title="120th meridian west — not included offline">120°</a></div>
+<div style="position:absolute; font-size:85%; left:53.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/150th_meridian_west" title="150th meridian west — not included offline">150°</a></div>
+<div style="position:absolute; font-size:85%; left:-6px; top:-13.04px"><a class="online" href="https://en.wikipedia.org/wiki/180th_meridian" title="180th meridian — not included offline"><b>180°</b></a></div>
+<div style="position:absolute; font-size:85%; left:368.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/5th_meridian_east" title="5th meridian east — not included offline">5°</a></div>
+<div style="position:absolute; font-size:85%; left:386.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/15th_meridian_east" title="15th meridian east — not included offline">15°</a></div>
+<div style="position:absolute; font-size:85%; left:408px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/25th_meridian_east" title="25th meridian east — not included offline">25°</a></div>
+<div style="position:absolute; font-size:85%; left:426px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/35th_meridian_east" title="35th meridian east — not included offline">35°</a></div>
+<div style="position:absolute; font-size:85%; left:444px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/45th_meridian_east" title="45th meridian east — not included offline">45°</a></div>
+<div style="position:absolute; font-size:85%; left:465.6px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/55th_meridian_east" title="55th meridian east — not included offline">55°</a></div>
+<div style="position:absolute; font-size:85%; left:487.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/65th_meridian_east" title="65th meridian east — not included offline">65°</a></div>
+<div style="position:absolute; font-size:85%; left:505.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/75th_meridian_east" title="75th meridian east — not included offline">75°</a></div>
+<div style="position:absolute; font-size:85%; left:526.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/85th_meridian_east" title="85th meridian east — not included offline">85°</a></div>
+<div style="position:absolute; font-size:85%; left:544.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/95th_meridian_east" title="95th meridian east — not included offline">95°</a></div>
+<div style="position:absolute; font-size:85%; left:562.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/105th_meridian_east" title="105th meridian east — not included offline">105°</a></div>
+<div style="position:absolute; font-size:85%; left:584.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/115th_meridian_east" title="115th meridian east — not included offline">115°</a></div>
+<div style="position:absolute; font-size:85%; left:602.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/125th_meridian_east" title="125th meridian east — not included offline">125°</a></div>
+<div style="position:absolute; font-size:85%; left:624px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/135th_meridian_east" title="135th meridian east — not included offline">135°</a></div>
+<div style="position:absolute; font-size:85%; left:642px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/145th_meridian_east" title="145th meridian east — not included offline">145°</a></div>
+<div style="position:absolute; font-size:85%; left:663.6px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/155th_meridian_east" title="155th meridian east — not included offline">155°</a></div>
+<div style="position:absolute; font-size:85%; left:681.6px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/165th_meridian_east" title="165th meridian east — not included offline">165°</a></div>
+<div style="position:absolute; font-size:85%; left:703.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/175th_meridian_east" title="175th meridian east — not included offline">175°</a></div>
+<div style="position:absolute; font-size:85%; left:346.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/5th_meridian_west" title="5th meridian west — not included offline">5°</a></div>
+<div style="position:absolute; font-size:85%; left:325.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/15th_meridian_west" title="15th meridian west — not included offline">15°</a></div>
+<div style="position:absolute; font-size:85%; left:307.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/25th_meridian_west" title="25th meridian west — not included offline">25°</a></div>
+<div style="position:absolute; font-size:85%; left:285.6px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/35th_meridian_west" title="35th meridian west — not included offline">35°</a></div>
+<div style="position:absolute; font-size:85%; left:264px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/45th_meridian_west" title="45th meridian west — not included offline">45°</a></div>
+<div style="position:absolute; font-size:85%; left:246px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/55th_meridian_west" title="55th meridian west — not included offline">55°</a></div>
+<div style="position:absolute; font-size:85%; left:224.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/65th_meridian_west" title="65th meridian west — not included offline">65°</a></div>
+<div style="position:absolute; font-size:85%; left:206.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/75th_meridian_west" title="75th meridian west — not included offline">75°</a></div>
+<div style="position:absolute; font-size:85%; left:184.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/85th_meridian_west" title="85th meridian west — not included offline">85°</a></div>
+<div style="position:absolute; font-size:85%; left:166.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/95th_meridian_west" title="95th meridian west — not included offline">95°</a></div>
+<div style="position:absolute; font-size:85%; left:145.2px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/105th_meridian_west" title="105th meridian west — not included offline">105°</a></div>
+<div style="position:absolute; font-size:85%; left:123.6px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/115th_meridian_west" title="115th meridian west — not included offline">115°</a></div>
+<div style="position:absolute; font-size:85%; left:102px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/125th_meridian_west" title="125th meridian west — not included offline">125°</a></div>
+<div style="position:absolute; font-size:85%; left:84px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/135th_meridian_west" title="135th meridian west — not included offline">135°</a></div>
+<div style="position:absolute; font-size:85%; left:62.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/145th_meridian_west" title="145th meridian west — not included offline">145°</a></div>
+<div style="position:absolute; font-size:85%; left:44.4px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/155th_meridian_west" title="155th meridian west — not included offline">155°</a></div>
+<div style="position:absolute; font-size:85%; left:22.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/165th_meridian_west" title="165th meridian west — not included offline">165°</a></div>
+<div style="position:absolute; font-size:85%; left:4.8px; top:-22.4px"><a class="online" href="https://en.wikipedia.org/wiki/175th_meridian_west" title="175th meridian west — not included offline">175°</a></div>
+<div style="position:absolute; font-size:85%; left:375.6px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/10th_meridian_east" title="10th meridian east — not included offline">10°</a></div>
+<div style="position:absolute; font-size:85%; left:397.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/20th_meridian_east" title="20th meridian east — not included offline">20°</a></div>
+<div style="position:absolute; font-size:85%; left:433.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/40th_meridian_east" title="40th meridian east — not included offline">40°</a></div>
+<div style="position:absolute; font-size:85%; left:454.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/50th_meridian_east" title="50th meridian east — not included offline">50°</a></div>
+<div style="position:absolute; font-size:85%; left:494.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/70th_meridian_east" title="70th meridian east — not included offline">70°</a></div>
+<div style="position:absolute; font-size:85%; left:516px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/80th_meridian_east" title="80th meridian east — not included offline">80°</a></div>
+<div style="position:absolute; font-size:85%; left:552px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/100th_meridian_east" title="100th meridian east — not included offline">100°</a></div>
+<div style="position:absolute; font-size:85%; left:573.6px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/110th_meridian_east" title="110th meridian east — not included offline">110°</a></div>
+<div style="position:absolute; font-size:85%; left:613.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/130th_meridian_east" title="130th meridian east — not included offline">130°</a></div>
+<div style="position:absolute; font-size:85%; left:634.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/140th_meridian_east" title="140th meridian east — not included offline">140°</a></div>
+<div style="position:absolute; font-size:85%; left:674.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/160th_meridian_east" title="160th meridian east — not included offline">160°</a></div>
+<div style="position:absolute; font-size:85%; left:692.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/170th_meridian_east" title="170th meridian east — not included offline">170°</a></div>
+<div style="position:absolute; font-size:85%; left:336px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/10th_meridian_west" title="10th meridian west — not included offline">10°</a></div>
+<div style="position:absolute; font-size:85%; left:318px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/20th_meridian_west" title="20th meridian west — not included offline">20°</a></div>
+<div style="position:absolute; font-size:85%; left:274.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/40th_meridian_west" title="40th meridian west — not included offline">40°</a></div>
+<div style="position:absolute; font-size:85%; left:253.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/50th_meridian_west" title="50th meridian west — not included offline">50°</a></div>
+<div style="position:absolute; font-size:85%; left:217.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/70th_meridian_west" title="70th meridian west — not included offline">70°</a></div>
+<div style="position:absolute; font-size:85%; left:195.6px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/80th_meridian_west" title="80th meridian west — not included offline">80°</a></div>
+<div style="position:absolute; font-size:85%; left:152.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/100th_meridian_west" title="100th meridian west — not included offline">100°</a></div>
+<div style="position:absolute; font-size:85%; left:134.4px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/110th_meridian_west" title="110th meridian west — not included offline">110°</a></div>
+<div style="position:absolute; font-size:85%; left:94.8px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/130th_meridian_west" title="130th meridian west — not included offline">130°</a></div>
+<div style="position:absolute; font-size:85%; left:73.2px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/140th_meridian_west" title="140th meridian west — not included offline">140°</a></div>
+<div style="position:absolute; font-size:85%; left:33.6px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/160th_meridian_west" title="160th meridian west — not included offline">160°</a></div>
+<div style="position:absolute; font-size:85%; left:12px; top:-11.6px"><a class="online" href="https://en.wikipedia.org/wiki/170th_meridian_west" title="170th meridian west — not included offline">170°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:175.6px"><b><a class="online" href="https://en.wikipedia.org/wiki/Equator" title="Equator — not included offline">0°</a></b></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:154px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/10th_parallel_north" title="10th parallel north — not included offline">10°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:136px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/20th_parallel_north" title="20th parallel north — not included offline">20°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:114.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/30th_parallel_north" title="30th parallel north — not included offline">30°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:96.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/40th_parallel_north" title="40th parallel north — not included offline">40°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:74.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/50th_parallel_north" title="50th parallel north — not included offline">50°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:56.8px"><a class="online" href="https://en.wikipedia.org/wiki/60th_parallel_north" title="60th parallel north — not included offline">60°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:35.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/70th_parallel_north" title="70th parallel north — not included offline">70°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:13.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/80th_parallel_north" title="80th parallel north — not included offline">80°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:-4.4px"><a class="online" href="https://en.wikipedia.org/wiki/North_Pole" title="North Pole — not included offline">90°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:197.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/10th_parallel_south" title="10th parallel south — not included offline">10°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:215.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/20th_parallel_south" title="20th parallel south — not included offline">20°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:236.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/30th_parallel_south" title="30th parallel south — not included offline">30°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:254.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/40th_parallel_south" title="40th parallel south — not included offline">40°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:276.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/50th_parallel_south" title="50th parallel south — not included offline">50°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:294.4px"><a class="online" href="https://en.wikipedia.org/wiki/60th_parallel_south" title="60th parallel south — not included offline">60°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:316px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/70th_parallel_south" title="70th parallel south — not included offline">70°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:337.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/80th_parallel_south" title="80th parallel south — not included offline">80°</a></div>
+<div style="position:absolute; font-size:85%; left:-13.2px; top:355.6px"><a class="online" href="https://en.wikipedia.org/wiki/South_Pole" title="South Pole — not included offline">90°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:164.08px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/5th_parallel_north" title="5th parallel north — not included offline">5°</a> <b><a class="online" href="https://en.wikipedia.org/wiki/Northern_Hemisphere" title="Northern Hemisphere — not included offline">N</a></b></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:146.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/15th_parallel_north" title="15th parallel north — not included offline">15°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:125.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/25th_parallel_north" title="25th parallel north — not included offline">25°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:103.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/35th_parallel_north" title="35th parallel north — not included offline">35°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:85.6px"><a class="online" href="https://en.wikipedia.org/wiki/45th_parallel_north" title="45th parallel north — not included offline"><b>45°</b></a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:65.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/55th_parallel_north" title="55th parallel north — not included offline">55°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:44.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/65th_parallel_north" title="65th parallel north — not included offline">65°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:24.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/75th_parallel_north" title="75th parallel north — not included offline">75°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:4.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/85th_parallel_north" title="85th parallel north — not included offline">85°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:186.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/5th_parallel_south" title="5th parallel south — not included offline">5°</a> <b><a class="online" href="https://en.wikipedia.org/wiki/Southern_Hemisphere" title="Southern Hemisphere — not included offline">S</a></b></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:204.4px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/15th_parallel_south" title="15th parallel south — not included offline">15°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:226px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/25th_parallel_south" title="25th parallel south — not included offline">25°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:244px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/35th_parallel_south" title="35th parallel south — not included offline">35°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:265.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/45th_parallel_south" title="45th parallel south — not included offline"><b>45°</b></a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:283.6px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/55th_parallel_south" title="55th parallel south — not included offline">55°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:305.2px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/65th_parallel_south" title="65th parallel south — not included offline">65°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:326.8px"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/75th_parallel_south" title="75th parallel south — not included offline">75°</a></div>
+<div style="position:absolute; font-size:85%; left:-27.6px; top:344.8px"><a class="online" href="https://en.wikipedia.org/wiki/Antarctica" title="Antarctica — not included offline">85°</a></div>
+<div style="position:absolute; font-size:85%; left:170.4px; top:85.6px"><a class="online" href="https://en.wikipedia.org/wiki/45%C3%9790_points" title="45×90 points — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">45x90</span></a></div>
+<div style="position:absolute; font-size:85%; left:530.4px; top:85.6px"><a class="online" href="https://en.wikipedia.org/wiki/45%C3%9790_points" title="45×90 points — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">45x90</span></a></div>
+<div style="position:absolute; font-size:85%; left:170.4px; top:265.6px"><a class="online" href="https://en.wikipedia.org/wiki/45%C3%9790_points" title="45×90 points — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">45x90</span></a></div>
+<div style="position:absolute; font-size:85%; left:530.4px; top:265.6px"><a class="online" href="https://en.wikipedia.org/wiki/45%C3%9790_points" title="45×90 points — not included offline"><span class="tmpl-colored-link" style="color: white; text-decoration: inherit;">45x90</span></a></div>
+</div>
+</div></div></td></tr></tbody></table></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q22664#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1644" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q22664#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1644" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://d-nb.info/gnd/4270106-5" rel="nofollow">GND</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Geographical positions"><a class="external text online" href="https://id.loc.gov/authorities/sh85053984" rel="nofollow">United States</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Positions géographiques"><a class="external text online" href="https://catalogue.bnf.fr/ark:/12148/cb11979864x" rel="nofollow">France</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Positions géographiques"><a class="external text online" href="https://data.bnf.fr/ark:/12148/cb11979864x" rel="nofollow">BnF data</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="zeměpisné souřadnice"><a class="external text online" href="https://aleph.nkp.cz/F/?func=find-c&amp;local_base=aut&amp;ccl_term=ica=ph534686&amp;CON_LNG=ENG" rel="nofollow">Czech Republic</a></span></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007562984105171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/820b0908-a59d-4d10-8add-ce4af670a72e" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Geographic_coordinate_system&amp;oldid=1356947603" title="Last edited on 2026-05-30">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

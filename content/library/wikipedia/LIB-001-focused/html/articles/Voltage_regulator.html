@@ -1,0 +1,587 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Voltage regulator</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Voltage regulator</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<p>A <b>voltage regulator</b> is a system designed to automatically maintain a constant <a href="Voltage.html" title="Voltage">voltage</a>. It may use a simple <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Feed-forward" title="Feed-forward — not included offline">feed-forward</a> design or may include <a class="online" href="https://en.wikipedia.org/wiki/Negative_feedback" title="Negative feedback — not included offline">negative feedback</a>. It may use an <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Electromechanical" title="Electromechanical — not included offline">electromechanical</a> mechanism or <a class="online" href="https://en.wikipedia.org/wiki/Electronic_component" title="Electronic component — not included offline">electronic components</a>. Depending on the design, it may be used to regulate one or more <a href="Alternating_current.html" title="Alternating current">AC</a> or <a href="Direct_current.html" title="Direct current">DC</a> voltages.
+</p><p>Electronic voltage regulators are found in devices such as <a class="online" href="https://en.wikipedia.org/wiki/Power_supply_unit_(computer)" title="Power supply unit (computer) — not included offline">computer power supplies</a>, where they stabilize the DC voltages used by the processor and other elements. In <a class="mw-redirect" href="Alternator_%2528automotive%2529.html" title="Automobile alternator">automobile alternators</a> and central <a class="online" href="https://en.wikipedia.org/wiki/Power_station" title="Power station — not included offline">power station</a> generator plants, voltage regulators control the output of the plant. In an electric power distribution system, voltage regulators may be installed at a <a href="Substation.html" title="Substation">substation</a> or along <a class="mw-redirect" href="Electric_power_distribution.html" title="Distribution line">distribution lines</a> so that all customers receive steady voltage independent of how much power is drawn from the line.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Electronic_voltage_regulators">Electronic voltage regulators</h2></div>
+<p>A simple voltage regulator can be made from a <a href="Resistor.html" title="Resistor">resistor</a> in series with a forward-biased <a href="Diode.html" title="Diode">diode</a> (or series of diodes), forming a <a class="online" href="https://en.wikipedia.org/wiki/Voltage_divider" title="Voltage divider — not included offline">voltage divider</a> of sorts. Due to the logarithmic shape of diode <a class="online" href="https://en.wikipedia.org/wiki/Current%E2%80%93voltage_characteristic" title="Current–voltage characteristic — not included offline">V-I curves</a>, the voltage across the diode changes only slightly due to changes in current drawn or changes in the input. When precise voltage control and efficiency are not important, this design may be adequate. Since the forward voltage of a diode is small, this kind of voltage regulator is only suitable for low-voltage regulated output. When higher-voltage output is needed, a reverse-biased <a class="online" href="https://en.wikipedia.org/wiki/Zener_diode" title="Zener diode — not included offline">zener diode</a> or a series of zener diodes may be employed. Zener diode regulators make use of the zener diode's fixed reverse voltage, which can be quite large.
+</p><p>Feedback voltage regulators operate by comparing the actual output voltage to some fixed reference voltage. Any difference is amplified and used to control the regulation element in such a way as to reduce the voltage error. This forms a negative feedback control loop; increasing the open-loop gain tends to increase regulation accuracy but reduce stability. (Stability is the avoidance of oscillation, or ringing, during step changes.) There will also be a trade-off between stability and the speed of the response to changes. If the output voltage is too low (perhaps due to input voltage reducing or load current increasing), the regulation element is commanded, <i>up to a point</i>, to produce a higher output voltage–by dropping less of the input voltage (for linear series regulators and buck switching regulators), or to draw input current for longer periods (boost-type switching regulators); if the output voltage is too high, the regulation element will normally be commanded to produce a lower voltage. However, many regulators have over-current protection, so that they will entirely stop sourcing current (or limit the current in some way) if the output current is too high, and some regulators may also shut down if the input voltage is outside a given range (see also: <a class="online" href="https://en.wikipedia.org/wiki/Crowbar_(circuit)" title="Crowbar (circuit) — not included offline">crowbar circuits</a>).
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Electromechanical_regulators">Electromechanical regulators</h2></div>
+<p>In electromechanical regulators, voltage regulation is easily accomplished by coiling the sensing wire to make an electromagnet. The magnetic field produced by the current attracts a moving ferrous core held back under spring tension or gravitational pull. As voltage increases, so does the current, strengthening the magnetic field produced by the coil and pulling the core towards the field. The magnet is physically connected to a mechanical power switch, which opens as the magnet moves into the field. As voltage decreases, so does the current, releasing spring tension or the weight of the core and causing it to retract. This closes the switch and allows the power to flow once more.
+</p><p>If the mechanical regulator design is sensitive to small voltage fluctuations, the motion of the solenoid core can be used to move a selector switch across a range of resistances or transformer windings to gradually step the output voltage up or down, or to rotate the position of a moving-coil AC regulator.
+</p><p>Early automobile generators and alternators had a mechanical voltage regulator using one, two, or three relays and various resistors to stabilize the generator's output at slightly more than 6.7 or 13.4 V to maintain the battery as independently of the engine's rpm or the varying load on the vehicle's electrical system as possible. The relay(s) modulated the width of a current pulse to regulate the voltage output of the generator by controlling the average <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Field_current" title="Field current — not included offline">field current</a> in the rotating machine which determines strength of the magnetic field produced which determines the unloaded output voltage per rpm. Capacitors are not used to smooth the pulsed voltage as described earlier. The large inductance of the field coil stores the energy delivered to the magnetic field in an iron core so the pulsed field current does not result in as strongly pulsed a field. Both types of rotating machine produce a rotating magnetic field that induces an alternating current in the coils in the stator. A generator uses a mechanical commutator, graphite brushes running on copper segments, to convert the AC produced into DC by switching the external connections at the shaft angle when the voltage would reverse. An alternator accomplishes the same goal using rectifiers that do not wear down and require replacement.
+</p><p>Modern designs now use <i>solid state</i> technology (transistors) to perform the same function that the relays perform in electromechanical regulators.
+</p><p>Electromechanical regulators are used for mains voltage stabilisation—see AC voltage stabilizers below.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Automatic_voltage_regulator">Automatic voltage regulator</h2></div>
+<p>Generators, as used in power stations, ship electrical power production, or standby power systems, will have automatic voltage regulators (AVR) to stabilize their voltages as the load on the generators changes. The first AVRs for generators were electromechanical systems, but a modern AVR uses solid-state devices. An AVR is a feedback control system that measures the output voltage of the generator, compares that output to a set point, and generates an error signal that is used to adjust the excitation of the generator. As the excitation current in the field winding of the generator increases, its terminal voltage will increase. The AVR will control current by using power electronic devices; generally a small part of the generator's output is used to provide current for the field winding.  Where a generator is connected in parallel with other sources such as an electrical transmission grid, changing the excitation has more of an effect on the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Reactive_power" title="Reactive power — not included offline">reactive power</a> produced by the generator than on its terminal voltage, which is mostly set by the connected power system. Where multiple generators are connected in parallel, the AVR system will have circuits to ensure all generators operate at the same power factor.<sup class="reference" id="cite_ref-1"><a href="#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> AVRs on grid-connected power station generators may have additional control features to help stabilize the electrical grid against upsets due to sudden load loss or faults.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="AC_voltage_stabilizers">AC voltage stabilizers</h2></div>
+<div class="mw-heading mw-heading3"><h3 id="Coil-rotation_AC_voltage_regulator">Coil-rotation AC voltage regulator</h3></div>
+<p>This is an older type of regulator used in the 1920s that uses the principle of a fixed-position field coil and a second field coil that can be rotated on an axis in parallel with the fixed coil, similar to a variocoupler.
+</p><p>When the movable coil is positioned perpendicular to the fixed coil, the magnetic forces acting on the movable coil balance each other out and voltage output is unchanged. Rotating the coil in one direction or the other away from the center position will increase or decrease voltage in the secondary movable coil.
+</p><p>This type of regulator can be automated via a servo control mechanism to advance the movable coil position in order to provide voltage increase or decrease. A braking mechanism or high-ratio gearing is used to hold the rotating coil in place against the powerful magnetic forces acting on the moving coil.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Electromechanical">Electromechanical</h3></div>
+<p>Electromechanical regulators called <i>voltage stabilizers</i> or <i>tap-changers</i>, have also been used to regulate the voltage on AC power distribution lines. These regulators operate by using a servomechanism to select the appropriate tap on an autotransformer with multiple taps, or by moving the wiper on a continuously variable auto transfomer. If the output voltage is not in the acceptable range, the servomechanism switches the tap, changing the turns ratio of the transformer, to move the secondary voltage into the acceptable region. The controls provide a dead band wherein the controller will not act, preventing the controller from constantly adjusting the voltage ("hunting") as it varies by an acceptably small amount.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Constant-voltage_transformer">Constant-voltage transformer</h3></div>
+<style data-mw-deduplicate="TemplateStyles:r1305433154">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}@media print{body.ns-0 .mw-parser-output .ambox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<p>The <b>ferroresonant transformer</b>, <b>ferroresonant regulator</b> or <b>constant-voltage transformer</b> is a type of saturating transformer used as a voltage regulator. These transformers use a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Tank_circuit" title="Tank circuit — not included offline">tank circuit</a> composed of a high-voltage resonant winding and a <a href="Capacitor.html" title="Capacitor">capacitor</a> to produce a nearly constant average output voltage with a varying input current or varying load. The circuit has a primary on one side of a magnet shunt and the tuned circuit coil and secondary on the other side. Voltage regulation results from magnetic saturation in the portion of the core associated with the resonant winding and secondary.<sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>
+</p><p>The ferroresonant approach is attractive due to its lack of active components, relying on the square-loop magnetic characteristics of the core operating in saturation to absorb variations in average input voltage. Saturating transformers provide a simple rugged method to stabilize an AC power supply.
+</p><p>Older designs produced outputs with significant harmonic content. Modern designs improve waveform quality, but the output is not an ideal sine wave. The ferroresonant action is a flux limiter rather than a voltage regulator, but with a fixed supply frequency it can maintain an almost constant average output voltage even as the input voltage varies widely.
+</p><p>The ferroresonant transformers, which are also known as <i>constant-voltage transformers</i> (CVTs) or "ferros", are also good surge suppressors, as they provide high isolation and inherent short-circuit protection.
+</p><p>A ferroresonant transformer can operate with an input voltage range ±40% or more of the nominal voltage.
+</p><p>Output power factor remains in the range of 0.96 or higher from half to full load.
+</p><p>Because it regenerates an output voltage waveform, output distortion, which is typically less than 4%, is independent of any input voltage distortion, including notching.
+</p><p>Efficiency at full load is typically in the range of 89% to 93%. However, at low loads, efficiency can drop below 60%. The current-limiting capability also becomes a handicap when a CVT is used in an application with moderate to high inrush current, like motors, transformers or magnets. In this case, the CVT has to be sized to accommodate the peak current, thus forcing it to run at low loads and poor efficiency.
+</p><p>Minimum maintenance is required, as transformers and capacitors can be very reliable. Some units have included redundant capacitors to allow several capacitors to fail between inspections without any noticeable effect on the device's performance.
+</p><p>Output voltage varies about 1.2% for every 1% change in supply frequency. For example, a 2 Hz change in generator frequency, which is very large, results in an output voltage change of only 4%, which has little effect for most loads.
+</p><p>It accepts 100% single-phase switch-mode power-supply loading without any requirement for derating, including all neutral components.
+</p><p>Input current distortion remains less than 8% <a class="online" href="https://en.wikipedia.org/wiki/Total_harmonic_distortion" title="Total harmonic distortion — not included offline">THD</a> even when supplying nonlinear loads with more than 100% current THD.
+</p><p>Drawbacks of CVTs are their larger size, audible humming sound, and the high heat generation caused by saturation.
+</p><p>Some ferroresonant transformer have active control.<sup class="reference" id="cite_ref-3"><a href="#cite_note-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Power_distribution">Power distribution</h3></div>
+<p>Voltage regulators or stabilizers are used to compensate for voltage fluctuations in mains power. Large regulators may be permanently installed on distribution lines. Small portable regulators may be plugged in between sensitive equipment and a wall outlet. Automatic voltage regulators on generator sets to maintain a constant voltage for changes in load. The voltage regulator compensates for the change in load. Power distribution voltage regulators normally operate on a range of voltages, for example 150–240 V or 90–280 V.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="DC_voltage_stabilizers">DC voltage stabilizers</h2></div>
+<p>Many simple DC power supplies regulate the voltage using either series or shunt regulators, but most apply a voltage reference using a <i>shunt regulator</i> such as a <a class="online" href="https://en.wikipedia.org/wiki/Zener_diode" title="Zener diode — not included offline">Zener diode</a>, <a class="online" href="https://en.wikipedia.org/wiki/Avalanche_diode" title="Avalanche diode — not included offline">avalanche breakdown diode</a>, or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Voltage_regulator_tube" title="Voltage regulator tube — not included offline">voltage regulator tube</a>. Each of these devices begins conducting at a specified voltage and will conduct as much current as required to hold its terminal voltage to that specified voltage by diverting excess current from a non-ideal power source to ground, often through a relatively low-value <a href="Resistor.html" title="Resistor">resistor</a> to dissipate the excess energy. The power supply is designed to only supply a maximum amount of current that is within the safe operating capability of the shunt regulating device.
+</p><p>If the stabilizer must provide more power, the shunt  output is only used to provide the standard voltage reference for the electronic device, known as the voltage stabilizer. The voltage stabilizer is the electronic device, able to deliver much larger currents on demand.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Active_regulators">Active regulators</h2></div>
+<p>Active regulators employ at least one active (amplifying) component such as a transistor or <a class="online" href="https://en.wikipedia.org/wiki/Operational_amplifier" title="Operational amplifier — not included offline">operational amplifier</a>. Shunt regulators are often (but not always) passive and simple, but always inefficient because they (essentially) dump the excess current which is not available to the load. When more power must be supplied, more sophisticated circuits are used. In general, these active regulators can be divided into several classes:
+</p>
+<ul><li>Linear series regulators</li>
+<li>Switching regulators</li>
+<li>SCR regulators</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Linear_regulators">Linear regulators</h3></div>
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Linear_regulator" title="Linear regulator — not included offline">Linear regulator</a></div>
+<p><i>Linear regulators</i> are based on devices that operate in their linear region (in contrast, a switching regulator is based on a device forced to act as an on/off switch). Linear regulators are also classified in two types:
+</p>
+<ol><li>series regulators</li>
+<li>shunt regulators</li></ol>
+<p>In the past, one or more <a class="online" href="https://en.wikipedia.org/wiki/Vacuum_tube" title="Vacuum tube — not included offline">vacuum tubes</a> were commonly used as the variable resistance. Modern designs like Shakti Servo use one or more <a href="Transistor.html" title="Transistor">transistors</a> instead, perhaps within an <a class="online" href="https://en.wikipedia.org/wiki/Integrated_circuit" title="Integrated circuit — not included offline">integrated circuit</a>. Linear designs have the advantage of very "clean" output with little noise introduced into their DC output, but are most often much less efficient and unable to step-up or invert the input voltage like switched supplies. All linear regulators require a higher input than the output. If the input voltage approaches the desired output voltage, the regulator will "drop out". The input to output voltage differential at which this occurs is known as the regulator's drop-out voltage. <a class="online" href="https://en.wikipedia.org/wiki/Low-dropout_regulator" title="Low-dropout regulator — not included offline">Low-dropout regulators</a> (LDOs) allow an input voltage that can be much lower (i.e., they waste less energy than conventional linear regulators).
+</p><p>Entire linear regulators are available as integrated circuits. These chips come in either fixed or adjustable voltage types. Examples of some integrated circuits are the 723 general purpose regulator and <a class="online" href="https://en.wikipedia.org/wiki/78xx" title="78xx — not included offline">78xx</a> /79xx series
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Switching_regulators">Switching regulators</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">See also: <a class="online" href="https://en.wikipedia.org/wiki/Switched-mode_power_supply" title="Switched-mode power supply — not included offline">Switched-mode power supply</a></div>
+<p><b>Switching regulators</b> rapidly switch a series device on and off. The <a class="online" href="https://en.wikipedia.org/wiki/Duty_cycle" title="Duty cycle — not included offline">duty cycle</a> of the switch determines the average current.  Adjusting duty cycle (percentage of time on) adjusts
+average current, when load current drops voltage.
+</p><p>A switching regulator works similar to an appliance charger.  When battery charge is low, a charger is plugged in and energy is transferred to the battery.  When charge is high, the charger disables itself, or is unplugged.  A switching regulator nominally cycles hundreds to tens of thousands times per second automatically.
+</p><p>The duty cycle is controlled by a similar feedback mechanism as in a linear regulator.
+Because the series element is either fully conducting, or switched off, it dissipates almost no power; this is what gives the switching design its efficiency. Switching regulators are also able to generate output voltages which are higher than the input, or of opposite polarity—something not possible with a linear design. In switched regulators, the pass transistor is used as a "controlled switch" and is operated at either cutoff or saturated state. Hence the power transmitted across the pass device is in discrete pulses rather than a steady current flow. Greater efficiency is achieved since the pass device is operated as a low-impedance switch. When the pass device is at cutoff, there is no current and it dissipates no power. Again when the pass device is in <a class="extiw external online" href="https://www.merriam-webster.com/dictionary/saturation" title="mwod:saturation">saturation</a>, a negligible voltage drop appears across it and thus dissipates only a small amount of average power, providing maximum current to the load. In either case, the power wasted in the pass device is very little and almost all the power is transmitted to the load. Thus the efficiency of a switched-mode power supply is remarkably high – in the range of 70–90%.
+</p><p>Switched mode regulators rely on <a class="online" href="https://en.wikipedia.org/wiki/Pulse-width_modulation" title="Pulse-width modulation — not included offline">pulse-width modulation</a> to control the average value of the output voltage. The average value of a repetitive-pulse waveform depends on the area under the waveform. When the duty cycle is varied, the average voltage changes proportionally.
+</p><p>Like linear regulators, nearly complete switching regulators are also available as integrated circuits (e.g. <a class="external text online" href="https://www.ti.com/lit/ds/symlink/lm2676.pdf" rel="nofollow">LM2676</a>, <a class="external text online" href="https://www.datasheetarchive.com/datasheet/TEA1566/Philips-Semiconductors?term=TEA1566" rel="nofollow">TEA1566 Greenchip</a>, <a class="online" href="https://en.wikipedia.org/wiki/555_timer_IC#Voltage-controlled_pulse-width_modulation" title="555 timer IC — not included offline">555</a>). Unlike linear regulators, these usually require an <a href="Inductor.html" title="Inductor">inductor</a> for step-up or <a href="Capacitor.html" title="Capacitor">capacitor</a> for step-down, that acts as the energy storage element.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup> The IC regulators combine the reference voltage source, error op-amp, and pass transistor with short-circuit current limiting and thermal-overload protection.
+</p><p>Switching regulators are more prone to input noise, output noise, and instability than linear regulators. However, they provide much better power efficiency than linear regulators.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="SCR_regulators">SCR regulators</h3></div>
+<p>Regulators powered from AC power circuits can use <a class="online" href="https://en.wikipedia.org/wiki/Silicon_controlled_rectifier" title="Silicon controlled rectifier — not included offline">silicon controlled rectifiers</a> (SCRs) as the series device. Whenever the output voltage is below the desired value, the SCR is triggered, allowing electricity to flow into the load until the AC mains voltage passes through zero (ending the half cycle). SCR regulators have the advantages of being both very efficient and very simple, but because they can not terminate an ongoing half cycle of conduction, they are not capable of very accurate voltage regulation in response to rapidly changing loads. An alternative is the SCR shunt regulator which uses the regulator output as a trigger. Both series and shunt designs are noisy, but powerful, as the device has a low on resistance.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Combination_or_hybrid_regulators">Combination or hybrid regulators</h3></div>
+<p>Many power supplies use more than one regulating method in series. For example, the output from a switching regulator can be further regulated by a linear regulator. The switching regulator accepts a wide range of input voltages and efficiently generates a (somewhat noisy) voltage slightly above the ultimately desired output. That is followed by a linear regulator that generates exactly the desired voltage and eliminates nearly all the <a class="online" href="https://en.wikipedia.org/wiki/Noise" title="Noise — not included offline">noise</a> generated by the switching regulator. Other designs may use an SCR regulator as the "pre-regulator", followed by another type of regulator. An efficient way of creating a variable-voltage, accurate output power supply is to combine a multi-tapped transformer with an adjustable linear post-regulator.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Example_of_linear_regulators">Example of linear regulators</h2></div>
+<div class="mw-heading mw-heading3"><h3 id="Transistor_regulator">Transistor regulator</h3></div>
+<p>In the simplest case a <a class="online" href="https://en.wikipedia.org/wiki/Common_base" title="Common base — not included offline">common base</a> amplifier is used with the base of the regulating transistor connected directly to the voltage reference:
+</p>
+<p>A simple transistor regulator will provide a relatively constant output voltage <i>U</i><sub>out</sub> for changes in the voltage <i>U</i><sub>in</sub> of the power source and for changes in load <i>R</i><sub>L</sub>, provided that <i>U</i><sub>in</sub> exceeds <i>U</i><sub>out</sub> by a sufficient margin and that the power handling capacity of the transistor is not exceeded.
+</p><p>The output voltage of the stabilizer is equal to the <a class="online" href="https://en.wikipedia.org/wiki/Zener_diode" title="Zener diode — not included offline">Zener diode</a> voltage minus the base–emitter voltage of the transistor, <i>U</i><sub>Z</sub> − <i>U</i><sub>BE</sub>, where <i>U</i><sub>BE</sub> is usually about 0.7 V for a silicon transistor, depending on the load current. If the output voltage drops for any external reason, such as an increase in the current drawn by the load (causing an increase in the collector–emitter voltage to observe KVL), the transistor's base–emitter voltage (<i>U</i><sub>BE</sub>) increases, turning the transistor on further and delivering more current to increase the load voltage again.
+</p><p><i>R</i><sub>v</sub> provides a <a class="online" href="https://en.wikipedia.org/wiki/Biasing" title="Biasing — not included offline">bias</a> current for both the Zener diode and the transistor. The current in the diode is minimal when the load current is maximal. The circuit designer must choose a minimum voltage that can be tolerated across <i>R</i><sub>v</sub>, bearing in mind that the higher this voltage requirement is, the higher the required input voltage <i>U</i><sub>in</sub>, and hence the lower the efficiency of the regulator. On the other hand, lower values of <i>R</i><sub>v</sub> lead to higher power dissipation in the diode and to inferior regulator characteristics.<sup class="reference" id="cite_ref-Alley-Atwood_7-0"><a href="#cite_note-Alley-Atwood-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p><p><i>R</i><sub>v</sub> is given by
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R_{\text{v}}={\frac {\min V_{R}}{\min I_{\text{D}}+\max I_{\text{L}}/(h_{\text{FE}}+1)}},}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>v</mtext>
+</mrow>
+</msub>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mo form="prefix" movablelimits="true">min</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>R</mi>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<mo form="prefix" movablelimits="true">min</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>D</mtext>
+</mrow>
+</msub>
+<mo>+</mo>
+<mo form="prefix" movablelimits="true">max</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>L</mtext>
+</mrow>
+</msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>/</mo>
+</mrow>
+<mo stretchy="false">(</mo>
+<msub>
+<mi>h</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>FE</mtext>
+</mrow>
+</msub>
+<mo>+</mo>
+<mn>1</mn>
+<mo stretchy="false">)</mo>
+</mrow>
+</mfrac>
+</mrow>
+<mo>,</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R_{\text{v}}={\frac {\min V_{R}}{\min I_{\text{D}}+\max I_{\text{L}}/(h_{\text{FE}}+1)}},}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle R_{\text{v}}={\frac {\min V_{R}}{\min I_{\text{D}}+\max I_{\text{L}}/(h_{\text{FE}}+1)}},}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/cf0054530946c8b35b542221.svg" style="vertical-align: -2.671ex; width:34.793ex; height:6.176ex;"/></span></dd></dl>
+<p>where
+</p>
+<dl><dd>min <i>V</i><sub><i>R</i></sub> is the minimum voltage to be maintained across <i>R</i><sub>v</sub>,</dd>
+<dd>min <i>I</i><sub>D</sub> is the minimum current to be maintained through the Zener diode,</dd>
+<dd>max <i>I</i><sub>L</sub> is the maximum design load current,</dd>
+<dd><i>h</i><sub>FE</sub> is the forward current gain of the transistor (<i>I</i><sub>C</sub>/<i>I</i><sub>B</sub>).<sup class="reference" id="cite_ref-Alley-Atwood_7-1"><a href="#cite_note-Alley-Atwood-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup></dd></dl>
+<div class="mw-heading mw-heading3"><h3 id="Regulator_with_a_differential_amplifier">Regulator with a differential amplifier</h3></div>
+<p>The stability of the output voltage can be significantly increased by using a <a class="online" href="https://en.wikipedia.org/wiki/Differential_amplifier" title="Differential amplifier — not included offline">differential amplifier</a>, possibly implemented as an <a class="online" href="https://en.wikipedia.org/wiki/Operational_amplifier" title="Operational amplifier — not included offline">operational amplifier</a>:
+</p>
+<p>In this case, the operational amplifier drives the transistor with more current if the voltage at its inverting input drops below the output of the voltage reference at the non-inverting input. Using the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Voltage_divider_rule" title="Voltage divider rule — not included offline">voltage divider</a> (R1, R2 and R3) allows choice of the arbitrary output voltage between U<sub>z</sub> and U<sub>in</sub>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Regulator_specification">Regulator specification</h2></div>
+<p>The output voltage can only be held constant within specified limits. The regulation is specified by two measurements:
+</p>
+<ul><li><b>Load regulation</b> is the change in output voltage for a given change in load current (for example, "typically 15 mV, maximum 100 mV for load currents between 5 mA and 1.4 A, at some specified temperature and input voltage").</li>
+<li><b>Line regulation</b> or <b>input regulation</b> is the degree to which output voltage changes with input (supply) voltage changes—as a ratio of output to input change (for example, "typically 13 mV/V"), or the output voltage change over the entire specified input voltage range (for example, "plus or minus 2% for input voltages between 90 V and 260 V, 50–60 Hz").</li></ul>
+<p>Other important parameters are:
+</p>
+<ul><li><b>Temperature coefficient</b> of the output voltage is the change with temperature (perhaps averaged over a given temperature range).</li>
+<li><b>Initial accuracy</b> of a voltage regulator (or simply "the voltage accuracy") reflects the error in output voltage for a fixed regulator without taking into account temperature) or aging effects on output accuracy.</li>
+<li><b>Measures Temperature-Induced Drift</b> it quantifies how much the output voltage drifts due to variations in temperature.</li>
+<li><b>Averaged Value</b> the tempco is generally an average over the specified operating temperature range, not an incremental <a class="online" href="https://en.wikipedia.org/wiki/Slope" title="Slope — not included offline">slope</a> measured at a single point.</li>
+<li><b><style data-mw-deduplicate="TemplateStyles:r1349394836">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .vanchor>:target~.vanchor-text{background-color:#ebf4ff}@media screen{html.skin-theme-clientpref-night .mw-parser-output .vanchor>:target~.vanchor-text{background-color:#0f4dc9}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .vanchor>:target~.vanchor-text{background-color:#0f4dc9}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="vanchor"><span id="Dropout_voltage"></span><span class="vanchor-text">Dropout voltage</span></span></b> is the minimum difference between input voltage and output voltage for which the regulator can still supply the specified current. The input-output differential at which the voltage regulator will no longer maintain regulation is the dropout voltage. Further reduction in input voltage will result in reduced output voltage. This value is dependent on load current and junction temperature.</li>
+<li><b>Inrush current</b> or input surge current or switch-on surge is the maximum, instantaneous input current drawn by an electrical device when first turned on. <a class="online" href="https://en.wikipedia.org/wiki/Inrush_current" title="Inrush current — not included offline">Inrush current</a> usually lasts for half a second, or a few milliseconds, but it is often very high, which makes it dangerous because it can degrade and burn components gradually (over months or years), especially if there is no inrush current protection. Alternating current transformers or electric motors in automatic voltage regulators may draw and output several times their normal full-load current for a few cycles of the input waveform when first energized or switched on. Power converters also often have inrush currents much higher than their steady state currents, due to the charging current of the input capacitance.</li>
+<li><b>Absolute maximum ratings</b> are defined for regulator components, specifying the continuous and peak output currents that may be used (sometimes internally limited), the maximum input voltage, maximum power dissipation at a given temperature, etc.</li>
+<li><b>Output noise</b> (thermal <a class="online" href="https://en.wikipedia.org/wiki/White_noise" title="White noise — not included offline">white noise</a>) and <b>output dynamic impedance</b> may be specified as graphs versus frequency, while output <b>ripple</b> noise (mains "hum" or switch-mode "hash" noise) may be given as peak-to-peak or <a class="online" href="https://en.wikipedia.org/wiki/Root_mean_square" title="Root mean square — not included offline">RMS</a> voltages, or in terms of their spectra.</li>
+<li><b>Quiescent current</b> in a regulator circuit is the current drawn internally, not available to the load, normally measured as the input current while no load is connected and hence a source of inefficiency (some <a class="online" href="https://en.wikipedia.org/wiki/Linear_regulator" title="Linear regulator — not included offline">linear regulators</a> are, surprisingly, more efficient at very low current loads than switch-mode designs because of this).</li>
+<li><b>Transient response</b> is the reaction of a regulator when a (sudden) change of the load current (called the <i>load transient</i>) or input voltage (called the <i>line transient</i>) occurs. Some regulators will tend to oscillate or have a slow response time which in some cases might lead to undesired results. This value is different from the regulation parameters, as that is the stable situation definition. The transient response shows the behaviour of the regulator on a change. This data is usually provided in the technical documentation of a regulator and is also dependent on output capacitance.</li>
+<li><b>Mirror-image insertion protection</b> means that a regulator is designed for use when a voltage, usually not higher than the maximum input voltage of the regulator, is applied to its output pin while its input terminal is at a low voltage, volt-free or grounded. Some regulators can continuously withstand this situation. Others might only manage it for a limited time such as 60 seconds (usually specified in the data sheet). For instance, this situation can occur when a three terminal regulator is incorrectly mounted on a PCB, with the output terminal connected to the unregulated DC input and the input connected to the load. Mirror-image insertion protection is also important when a regulator circuit is used in battery charging circuits, when external power fails or is not turned on and the output terminal remains at battery voltage.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1266661725">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .portalbox{padding:0;margin:0.5em 0;display:table;box-sizing:border-box;max-width:175px;list-style:none}.mw-parser-output .portalborder{border:1px solid var(--border-color-base,#a2a9b1);padding:0.1em;background:var(--background-color-neutral-subtle,#f8f9fa)}.mw-parser-output .portalbox-entry{display:table-row;font-size:85%;line-height:110%;height:1.9em;font-style:italic;font-weight:bold}.mw-parser-output .portalbox-image{display:table-cell;padding:0.2em;vertical-align:middle;text-align:center}.mw-parser-output .portalbox-link{display:table-cell;padding:0.2em 0.2em 0.2em 0.3em;vertical-align:middle}@media(min-width:720px){.mw-parser-output .portalleft{margin:0.5em 1em 0.5em 0}.mw-parser-output .portalright{clear:right;float:right;margin:0.5em 0 0.5em 1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<ul><li><a href="Charge_controller.html" title="Charge controller">Charge controller</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Constant_current_regulator" title="Constant current regulator — not included offline">Constant current regulator</a></li>
+<li><a href="DC-to-DC_converter.html" title="DC-to-DC converter">DC-to-DC converter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_LM-series_integrated_circuits" title="List of LM-series integrated circuits — not included offline">List of LM-series integrated circuits</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Third-brush_dynamo" title="Third-brush dynamo — not included offline">Third-brush dynamo</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Voltage_comparator" title="Voltage comparator — not included offline">Voltage comparator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Voltage_regulator_module" title="Voltage regulator module — not included offline">Voltage regulator module</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="mw-references-wrap mw-references-columns reflist-columns-2"><ol class="references">
+<li id="cite_note-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-1">^</a></b></span> <span class="reference-text">Donald G. Fink, H. Wayne Beatty, <i>Standard Handbook for Electrical Engineers  Eleventh Edition</i>, Mc Graw Hill, 1978, <style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0-07-020974-X</bdi>, page 7-30</span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><cite class="citation cs2"><span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://ieeexplore.ieee.org/document/789958/" rel="nofollow"><i>IEEE Standard for Ferroresonant Voltage Regulators</i></a></span>, IEEE, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FIEEESTD.1999.90070" rel="nofollow">10.1109/IEEESTD.1999.90070</a><span class="reference-accessdate">, retrieved <span class="nowrap">2026-02-17</span></span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=IEEE+Standard+for+Ferroresonant+Voltage+Regulators&amp;rft.pub=IEEE&amp;rft_id=info%3Adoi%2F10.1109%2FIEEESTD.1999.90070&amp;rft_id=https%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F789958%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFFinziLavi1963">Finzi, L. A.; Lavi, Abrahim (January 1963). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://ieeexplore.ieee.org/document/6591370/" rel="nofollow">"The controlled ferroresonant transformer"</a></span>. <i>Transactions of the American Institute of Electrical Engineers, Part I: Communication and Electronics</i>. <b>81</b> (6): <span class="nowrap">414–</span>419. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FTCE.1963.6591370" rel="nofollow">10.1109/TCE.1963.6591370</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISSN_(identifier)" title="ISSN (identifier) — not included offline">ISSN</a> <a class="external text online" href="https://search.worldcat.org/issn/0097-2452" rel="nofollow">0097-2452</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Transactions+of+the+American+Institute+of+Electrical+Engineers%2C+Part+I%3A+Communication+and+Electronics&amp;rft.atitle=The+controlled+ferroresonant+transformer&amp;rft.volume=81&amp;rft.issue=6&amp;rft.pages=414-419&amp;rft.date=1963-01&amp;rft_id=info%3Adoi%2F10.1109%2FTCE.1963.6591370&amp;rft.issn=0097-2452&amp;rft.aulast=Finzi&amp;rft.aufirst=L.+A.&amp;rft.au=Lavi%2C+Abrahim&amp;rft_id=https%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F6591370%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFGuoJinYaoChen2020">Guo, Min; Jin, Qingren; Yao, Zhiyang; Chen, Weidong (2020). <a class="external text online" href="https://doi.org/10.1088%2F1755-1315%2F440%2F3%2F032128" rel="nofollow">"Analysis on the Reason of Low Voltage Problem and the Effectiveness of Voltage Regulation in a Distribution Area"</a>. <i>IOP Conference Series: Earth and Environmental Science</i>. <b>440</b> (3) 032128. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/2020E&amp;ES..440c2128G" rel="nofollow">2020E&amp;ES..440c2128G</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://doi.org/10.1088%2F1755-1315%2F440%2F3%2F032128" rel="nofollow">10.1088/1755-1315/440/3/032128</a></span>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/S2CID_(identifier)" title="S2CID (identifier) — not included offline">S2CID</a> <a class="external text online" href="https://api.semanticscholar.org/CorpusID:216305194" rel="nofollow">216305194</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IOP+Conference+Series%3A+Earth+and+Environmental+Science&amp;rft.atitle=Analysis+on+the+Reason+of+Low+Voltage+Problem+and+the+Effectiveness+of+Voltage+Regulation+in+a+Distribution+Area&amp;rft.volume=440&amp;rft.issue=3&amp;rft.artnum=032128&amp;rft.date=2020&amp;rft_id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A216305194%23id-name%3DS2CID&amp;rft_id=info%3Adoi%2F10.1088%2F1755-1315%2F440%2F3%2F032128&amp;rft_id=info%3Abibcode%2F2020E%26ES..440c2128G&amp;rft.aulast=Guo&amp;rft.aufirst=Min&amp;rft.au=Jin%2C+Qingren&amp;rft.au=Yao%2C+Zhiyang&amp;rft.au=Chen%2C+Weidong&amp;rft_id=https%3A%2F%2Fdoi.org%2F10.1088%252F1755-1315%252F440%252F3%252F032128&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation cs2"><a class="external text online" href="http://www.ti.com/product/lm2825" rel="nofollow"><i>Texas Instruments LM2825 Integrated Power Supply 1 A DC-DC Converter</i></a><span class="reference-accessdate">, retrieved <span class="nowrap">2010-09-19</span></span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Texas+Instruments+LM2825+Integrated+Power+Supply+1+A+DC-DC+Converter&amp;rft_id=http%3A%2F%2Fwww.ti.com%2Fproduct%2Flm2825&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><cite class="citation cs2"><a class="external text online" href="http://www.linear.com/docs/25633" rel="nofollow"><i>Linear Technology μModule Regulators</i></a><span class="reference-accessdate">, retrieved <span class="nowrap">2011-03-08</span></span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Linear+Technology+%CE%BCModule+Regulators&amp;rft_id=http%3A%2F%2Fwww.linear.com%2Fdocs%2F25633&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+<li id="cite_note-Alley-Atwood-7"><span class="mw-cite-backlink">^ <a href="#cite_ref-Alley-Atwood_7-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Alley-Atwood_7-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFAlleyAtwood,_Kenneth1973">Alley, Charles; Atwood, Kenneth (1973). <i>Electronic Engineering</i>. New York and London: John Wiley &amp; Sons. p. 534. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0-471-02450-3</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Electronic+Engineering&amp;rft.place=New+York+and+London&amp;rft.pages=534&amp;rft.pub=John+Wiley+%26+Sons&amp;rft.date=1973&amp;rft.isbn=0-471-02450-3&amp;rft.aulast=Alley&amp;rft.aufirst=Charles&amp;rft.au=Atwood%2C+Kenneth&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AVoltage+regulator"></span></span>
+</li>
+</ol></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1314755338">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .side-box{margin:4px 0;box-sizing:border-box;border:1px solid #aaa;font-size:88%;line-height:1.25em;background-color:var(--background-color-interactive-subtle,#f8f9fa);color:inherit;display:flow-root}.mw-parser-output .infobox .side-box{font-size:100%}.mw-parser-output .side-box-abovebelow,.mw-parser-output .side-box-text{padding:0.25em 0.9em}.mw-parser-output .side-box-image{padding:2px 0 2px 0.9em;text-align:center}.mw-parser-output .side-box-imageright{padding:2px 0.9em 2px 0;text-align:center}@media(min-width:500px){.mw-parser-output .side-box-flex{display:flex;align-items:center}.mw-parser-output .side-box-text{flex:1;min-width:0}}@media(min-width:640px){.mw-parser-output .side-box{width:238px}.mw-parser-output .side-box-right{clear:right;float:right;margin-left:1em}.mw-parser-output .side-box-left{margin-right:1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1311551236">
+/* start https://en.wikipedia.org/ */
+
+
+@media print{body.ns-0 .mw-parser-output .sistersitebox{display:none!important}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="side-box side-box-right sistersitebox"><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Wikimedia Commons has media related to <span style="font-weight: bold; font-style: italic;"><a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Voltage_regulators" title="commons:Category:Voltage regulators">Voltage regulators</a></span>.</div></div>
+</div>
+<ul><li><i>Linear &amp; Switching Voltage Regulator Handbook</i>; ON Semiconductor; 118 pages; 2002; HB206/D.<small><a class="external text online" href="http://www.onsemi.com/pub_link/Collateral/HB206-D.PDF" rel="nofollow">(Free PDF download)</a></small></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Electronic_components9080" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible mw-collapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div id="Electronic_components9080" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Electronic_component" title="Electronic component — not included offline">Electronic components</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;"><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor_device" title="Semiconductor device — not included offline">Semiconductor<br/>devices</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/MOSFET" title="MOSFET — not included offline">MOS <br/>transistors</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Transistor.html" title="Transistor">Transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NMOS_logic" title="NMOS logic — not included offline">NMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PMOS_logic" title="PMOS logic — not included offline">PMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/BiCMOS" title="BiCMOS — not included offline">BiCMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bio-FET" title="Bio-FET — not included offline">BioFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chemical_field-effect_transistor" title="Chemical field-effect transistor — not included offline">Chemical field-effect transistor</a> (ChemFET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CMOS" title="CMOS — not included offline">Complementary MOS</a> (CMOS)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Depletion-load_NMOS_logic" title="Depletion-load NMOS logic — not included offline">Depletion-load NMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fin_field-effect_transistor" title="Fin field-effect transistor — not included offline">Fin field-effect transistor</a> (FinFET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floating-gate_MOSFET" title="Floating-gate MOSFET — not included offline">Floating-gate MOSFET</a> (FGMOS)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Insulated-gate_bipolar_transistor" title="Insulated-gate bipolar transistor — not included offline">Insulated-gate bipolar transistor</a> (IGBT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ISFET" title="ISFET — not included offline">ISFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/LDMOS" title="LDMOS — not included offline">LDMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MOSFET" title="MOSFET — not included offline">MOS field-effect transistor</a> (MOSFET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multigate_device" title="Multigate device — not included offline">Multi-gate field-effect transistor</a> (MuGFET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Power_MOSFET" title="Power MOSFET — not included offline">Power MOSFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thin-film_transistor" title="Thin-film transistor — not included offline">Thin-film transistor</a> (TFT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VMOS" title="VMOS — not included offline">VMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Power_MOSFET#UMOS" title="Power MOSFET — not included offline">UMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/QFET" title="QFET — not included offline">QFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tunnel_field-effect_transistor" title="Tunnel field-effect transistor — not included offline">Tunnel field-effect transistor</a> (TFET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/High-electron-mobility_transistor" title="High-electron-mobility transistor — not included offline">High-electron-mobility transistor</a> (HEMT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RF_CMOS" title="RF CMOS — not included offline">RF CMOS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Native_transistor" title="Native transistor — not included offline">Native transistor</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Transistor.html" title="Transistor">Other <br/>transistors</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Bipolar_junction_transistor" title="Bipolar junction transistor — not included offline">Bipolar junction transistor</a> (BJT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Darlington_transistor" title="Darlington transistor — not included offline">Darlington transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Diffused_junction_transistor" title="Diffused junction transistor — not included offline">Diffused junction transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Field-effect_transistor" title="Field-effect transistor — not included offline">Field-effect transistor</a> (FET)
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/JFET" title="JFET — not included offline">Junction Gate FET (JFET)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Organic_field-effect_transistor" title="Organic field-effect transistor — not included offline">Organic FET (OFET)</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Light-emitting_transistor" title="Light-emitting transistor — not included offline">Light-emitting transistor</a> (LET)
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Organic_light-emitting_transistor" title="Organic light-emitting transistor — not included offline">Organic LET (OLET)</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pentode_transistor" title="Pentode transistor — not included offline">Pentode transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Point-contact_transistor" title="Point-contact transistor — not included offline">Point-contact transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Programmable_unijunction_transistor" title="Programmable unijunction transistor — not included offline">Programmable unijunction transistor</a> (PUT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Static_induction_transistor" title="Static induction transistor — not included offline">Static induction transistor</a> (SIT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tetrode_transistor" title="Tetrode transistor — not included offline">Tetrode transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nanoscale_vacuum-channel_transistor" title="Nanoscale vacuum-channel transistor — not included offline">Nanoscale vacuum-channel transistor</a> (NVCT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-electron_transistor" title="Single-electron transistor — not included offline">Single-electron transistor</a> (SET)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heterojunction_bipolar_transistor" title="Heterojunction bipolar transistor — not included offline">Heterojunction bipolar transistor</a> (HBT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MESFET" title="MESFET — not included offline">MESFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heterostructure-emitter_bipolar_transistor" title="Heterostructure-emitter bipolar transistor — not included offline">Heterostructure-emitter bipolar transistor</a> (HEBT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ITFET" title="ITFET — not included offline">ITFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Avalanche_transistor" title="Avalanche transistor — not included offline">Avalanche transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Junctionless_nanowire_transistor" title="Junctionless nanowire transistor — not included offline">Junctionless nanowire transistor</a> (JLNT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Schottky_transistor" title="Schottky transistor — not included offline">Schottky transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spin_transistor" title="Spin transistor — not included offline">Spin transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ballistic_collection_transistor" title="Ballistic collection transistor — not included offline">Ballistic collection transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ballistic_deflection_transistor" title="Ballistic deflection transistor — not included offline">Ballistic deflection transistor</a> (BDT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Drift-field_transistor" title="Drift-field transistor — not included offline">Drift-field transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Organic_electrochemical_transistor" title="Organic electrochemical transistor — not included offline">Organic electrochemical transistor</a> (OECT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spacistor" title="Spacistor — not included offline">Spacistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Surface-barrier_transistor" title="Surface-barrier transistor — not included offline">Surface-barrier transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Synaptic_transistor" title="Synaptic transistor — not included offline">Synaptic transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oxide_thin-film_transistor" title="Oxide thin-film transistor — not included offline">Oxide thin-film transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NOMFET" title="NOMFET — not included offline">NOMFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Grown-junction_transistor" title="Grown-junction transistor — not included offline">Grown-junction transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EOSFET" title="EOSFET — not included offline">EOSFET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alloy-junction_transistor" title="Alloy-junction transistor — not included offline">Alloy-junction transistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fe_FET" title="Fe FET — not included offline">Fe FET</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DNA_field-effect_transistor" title="DNA field-effect transistor — not included offline">DNA field-effect transistor</a> (DNAFET)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Diode.html" title="Diode">Diodes</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Avalanche_diode" title="Avalanche diode — not included offline">Avalanche diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Shockley_diode" title="Shockley diode — not included offline">Shockley diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Selenium_rectifier" title="Selenium rectifier — not included offline">Selenium rectifier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fast_diode" title="Fast diode — not included offline">Fast diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-photon_avalanche_diode" title="Single-photon avalanche diode — not included offline">Single-photon avalanche diode</a> (SPAD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Constant-current_diode" title="Constant-current diode — not included offline">Constant-current diode</a> (CLD, CRD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gunn_diode" title="Gunn diode — not included offline">Gunn diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Varicap" title="Varicap — not included offline">Varicap</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IMPATT_diode" title="IMPATT diode — not included offline">IMPATT diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Metal%E2%80%93insulator%E2%80%93metal_diode" title="Metal–insulator–metal diode — not included offline">Metal–insulator–metal diode</a> (MIM diode)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Transient-voltage-suppression_diode" title="Transient-voltage-suppression diode — not included offline">Transient-voltage-suppression diode</a> (TVS diode)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Laser_diode" title="Laser diode — not included offline">Laser diode</a> (LD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Light-emitting_diode" title="Light-emitting diode — not included offline">Light-emitting diode</a> (LED)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/OLED" title="OLED — not included offline">Organic light-emitting diode</a> (OLED)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photodiode" title="Photodiode — not included offline">Photodiode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PIN_diode" title="PIN diode — not included offline">PIN diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/P%E2%80%93n_diode" title="P–n diode — not included offline">p–n diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tunnel_diode" title="Tunnel diode — not included offline">Tunnel diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Avalanche_photodiode" title="Avalanche photodiode — not included offline">Avalanche photodiode</a> (APD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Solar_cell" title="Solar cell — not included offline">Solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multi-junction_solar_cell" title="Multi-junction solar cell — not included offline">Multi-junction solar cell</a> (MJ)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hybrid_solar_cell" title="Hybrid solar cell — not included offline">Hybrid solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Schottky_junction_solar_cell" title="Schottky junction solar cell — not included offline">Schottky junction solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plasmonic_solar_cell" title="Plasmonic solar cell — not included offline">Plasmonic solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heterojunction_solar_cell" title="Heterojunction solar cell — not included offline">Heterojunction solar cell</a> (HJT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Schottky_diode" title="Schottky diode — not included offline">Schottky diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Step_recovery_diode" title="Step recovery diode — not included offline">Step recovery diode</a> (SRD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zener_diode" title="Zener diode — not included offline">Zener diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resonant-tunneling_diode" title="Resonant-tunneling diode — not included offline">Resonant-tunneling diode</a> (RTD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photoreflector" title="Photoreflector — not included offline">Photoreflector</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Backward_diode" title="Backward diode — not included offline">Backward diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geometric_diode" title="Geometric diode — not included offline">Geometric diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lr-diode" title="Lr-diode — not included offline">Lr-diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chua%27s_diode" title="Chua's diode — not included offline">Chua's diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/BARITT_diode" title="BARITT diode — not included offline">BARITT diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Stabistor" title="Stabistor — not included offline">Stabistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phosphorescent_organic_light-emitting_diode" title="Phosphorescent organic light-emitting diode — not included offline">Phosphorescent organic light-emitting diode</a> (PHOLED)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thin-film_diode" title="Thin-film diode — not included offline">Thin-film diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Superluminescent_diode" title="Superluminescent diode — not included offline">Superluminescent diode</a> (SLD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Josephson_diode" title="Josephson diode — not included offline">Josephson diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hole_accumulation_diode" title="Hole accumulation diode — not included offline">Hole accumulation diode</a> (HAD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Silicon_photomultiplier" title="Silicon photomultiplier — not included offline">Silicon photomultiplier</a> (SiPM)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Metal_rectifier" title="Metal rectifier — not included offline">Metal rectifier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bifacial_solar_cells" title="Bifacial solar cells — not included offline">Bifacial solar cells</a> (BSC)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Integrated_circuit" title="Integrated circuit — not included offline">Integrated <br/>Circuits</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Hybrid_integrated_circuit" title="Hybrid integrated circuit — not included offline">Hybrid integrated circuit</a> (HIC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mixed-signal_integrated_circuit" title="Mixed-signal integrated circuit — not included offline">Mixed-signal integrated circuit</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MOS_integrated_circuit" title="MOS integrated circuit — not included offline">MOS integrated circuit</a> (MOS IC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Three-dimensional_integrated_circuit" title="Three-dimensional integrated circuit — not included offline">Three-dimensional integrated circuit</a> (3D IC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photonic_integrated_circuit" title="Photonic integrated circuit — not included offline">Photonic integrated circuit</a> (PIC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Application-specific_integrated_circuit" title="Application-specific integrated circuit — not included offline">Application-specific integrated circuit</a> (ASIC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Field-programmable_gate_array" title="Field-programmable gate array — not included offline">Field-programmable gate array</a> (FPGA)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/System_on_a_chip" title="System on a chip — not included offline">System on a chip</a> (SoC)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other <br/>devices</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/DIAC" title="DIAC — not included offline">DIAC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heterostructure_barrier_varactor" title="Heterostructure barrier varactor — not included offline">Heterostructure barrier varactor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electroluminescence#Light-emitting_capacitor" title="Electroluminescence — not included offline">Light emitting capacitor</a> (LEC)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memistor" title="Memistor — not included offline">Memistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memristor" title="Memristor — not included offline">Memristor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memtransistor" title="Memtransistor — not included offline">Memtransistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Memory_cell_(computing)" title="Memory cell (computing) — not included offline">Memory cell</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Metal-oxide_varistor" title="Metal-oxide varistor — not included offline">Metal-oxide varistor</a> (MOV)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Organic_semiconductor" title="Organic semiconductor — not included offline">Organic semiconductor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photodetector" title="Photodetector — not included offline">Photodetector</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Silicon_controlled_rectifier" title="Silicon controlled rectifier — not included offline">Silicon controlled rectifier</a> (SCR)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Solaristor" title="Solaristor — not included offline">Solaristor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Static_induction_thyristor" title="Static induction thyristor — not included offline">Static induction thyristor</a> (SITh)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thyristor" title="Thyristor — not included offline">Thyristor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trancitor" title="Trancitor — not included offline">Trancitor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TRIAC" title="TRIAC — not included offline">TRIAC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Varicap" title="Varicap — not included offline">Varicap</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vertical-cavity_surface-emitting_laser" title="Vertical-cavity surface-emitting laser — not included offline">Vertical-cavity surface-emitting laser</a> (VCSEL)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gate_turn-off_thyristor" title="Gate turn-off thyristor — not included offline">Gate turn-off thyristor</a> (GTO)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integrated_gate-commutated_thyristor" title="Integrated gate-commutated thyristor — not included offline">Integrated gate-commutated thyristor</a> (IGCT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Unijunction_transistor" title="Unijunction transistor — not included offline">Unijunction transistor</a> (UJT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum-cascade_laser" title="Quantum-cascade laser — not included offline">Quantum-cascade laser</a> (QCL)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photoresistor" title="Photoresistor — not included offline">Photoresistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_dot_display" title="Quantum dot display — not included offline">Quantum dot display</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_dot_solar_cell" title="Quantum dot solar cell — not included offline">Quantum dot solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photoelectrochemical_cell" title="Photoelectrochemical cell — not included offline">Photoelectrochemical cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dye-sensitized_solar_cell" title="Dye-sensitized solar cell — not included offline">Dye-sensitized solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plasmonic_solar_cell" title="Plasmonic solar cell — not included offline">Plasmonic solar cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_dot_laser" title="Quantum dot laser — not included offline">Quantum dot laser</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrac" title="Quadrac — not included offline">Quadrac</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Interband_cascade_laser" title="Interband cascade laser — not included offline">Interband cascade laser</a> (ICL)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oscillistor" title="Oscillistor — not included offline">Oscillistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MOS_composite_static_induction_thyristor" title="MOS composite static induction thyristor — not included offline">MOS composite static induction thyristor</a> (CSMT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MOS-controlled_thyristor" title="MOS-controlled thyristor — not included offline">MOS-controlled thyristor</a> (MCT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resistive_opto-isolator" title="Resistive opto-isolator — not included offline">Resistive opto-isolator</a> (RO)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Emitter_turn_off_thyristor" title="Emitter turn off thyristor — not included offline">Emitter turn off thyristor</a> (ETO)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trisil" title="Trisil — not included offline">Trisil</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_well_infrared_photodetector" title="Quantum well infrared photodetector — not included offline">Quantum well infrared photodetector</a> (QWIP)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quantum_cascade_detector" title="Quantum cascade detector — not included offline">Quantum cascade detector</a> (QCD)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resonant-cavity-enhanced_photo_detector" title="Resonant-cavity-enhanced photo detector — not included offline">Resonant-cavity-enhanced photo detector</a> (RCE)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Golay_cell" title="Golay cell — not included offline">Golay cell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hybrid_pixel_detector" title="Hybrid pixel detector — not included offline">Hybrid pixel detector</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Semiconductor_detector" title="Semiconductor detector — not included offline">Semiconductor detector</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;"><a class="mw-selflink selflink">Voltage regulators</a></th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Linear_regulator" title="Linear regulator — not included offline">Linear regulator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Low-dropout_regulator" title="Low-dropout regulator — not included offline">Low-dropout regulator</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Switching_regulator" title="Switching regulator — not included offline">Switching regulator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Buck_converter" title="Buck converter — not included offline">Buck</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Boost_converter" title="Boost converter — not included offline">Boost</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Buck%E2%80%93boost_converter" title="Buck–boost converter — not included offline">Buck–boost</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Split-pi_topology" title="Split-pi topology — not included offline">Split-pi</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/%C4%86uk_converter" title="Ćuk converter — not included offline">Ćuk</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-ended_primary-inductor_converter" title="Single-ended primary-inductor converter — not included offline">SEPIC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charge_pump" title="Charge pump — not included offline">Charge pump</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Switched_capacitor" title="Switched capacitor — not included offline">Switched capacitor</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;"><a class="online" href="https://en.wikipedia.org/wiki/Vacuum_tube" title="Vacuum tube — not included offline">Vacuum tubes</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Standard</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Acorn_tube" title="Acorn tube — not included offline">Acorn tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Audion" title="Audion — not included offline">Audion</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Beam_tetrode" title="Beam tetrode — not included offline">Beam tetrode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hot-wire_barretter" title="Hot-wire barretter — not included offline">Barretter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Compactron" title="Compactron — not included offline">Compactron</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Vacuum_diode" title="Vacuum diode — not included offline">Diode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fleming_valve" title="Fleming valve — not included offline">Fleming valve</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Neutron_generator" title="Neutron generator — not included offline">Neutron tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nonode" title="Nonode — not included offline">Nonode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nuvistor" title="Nuvistor — not included offline">Nuvistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pentagrid_converter" title="Pentagrid converter — not included offline">Pentagrid</a> (Hexode, Heptode, Octode)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pentode" title="Pentode — not included offline">Pentode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Photomultiplier_tube" title="Photomultiplier tube — not included offline">Photomultiplier</a> (PMT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phototube" title="Phototube — not included offline">Phototube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tetrode" title="Tetrode — not included offline">Tetrode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Triode" title="Triode — not included offline">Triode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/X-ray_tube" title="X-ray tube — not included offline">X-ray tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Double_diode_triode" title="Double diode triode — not included offline">Double diode triode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Additron_tube" title="Additron tube — not included offline">Additron tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computron_tube" title="Computron tube — not included offline">Computron tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Micropup" title="Micropup — not included offline">Micropup</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">RF</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Backward-wave_oscillator" title="Backward-wave oscillator — not included offline">Backward-wave oscillator</a> (BWO)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cavity_magnetron" title="Cavity magnetron — not included offline">Cavity magnetron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Crossed-field_amplifier" title="Crossed-field amplifier — not included offline">Crossed-field amplifier</a> (CFA)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gyrotron" title="Gyrotron — not included offline">Gyrotron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Inductive_output_tube" title="Inductive output tube — not included offline">Inductive output tube</a> (IOT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Klystron" title="Klystron — not included offline">Klystron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Maser" title="Maser — not included offline">Maser</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sutton_tube" title="Sutton tube — not included offline">Sutton tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Traveling-wave_tube" title="Traveling-wave tube — not included offline">Traveling-wave tube</a> (TWT)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vircator" title="Vircator — not included offline">Vircator</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Cathode_ray_tube" title="Cathode ray tube — not included offline">Cathode ray <br/>tubes</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Beam_deflection_tube" title="Beam deflection tube — not included offline">Beam deflection tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charactron" title="Charactron — not included offline">Charactron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Iconoscope" title="Iconoscope — not included offline">Iconoscope</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magic_eye_tube" title="Magic eye tube — not included offline">Magic eye tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Monoscope" title="Monoscope — not included offline">Monoscope</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Selectron_tube" title="Selectron tube — not included offline">Selectron tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Storage_tube" title="Storage tube — not included offline">Storage tube</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Trochotron" title="Trochotron — not included offline">Trochotron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Video_camera_tube" title="Video camera tube — not included offline">Video camera tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Williams_tube" title="Williams tube — not included offline">Williams tube</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;"><a class="online" href="https://en.wikipedia.org/wiki/Gas-filled_tube" title="Gas-filled tube — not included offline">Gas-filled tubes</a></th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Crossatron" title="Crossatron — not included offline">Crossatron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dekatron" title="Dekatron — not included offline">Dekatron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ignitron" title="Ignitron — not included offline">Ignitron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Krytron" title="Krytron — not included offline">Krytron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mercury-arc_valve" title="Mercury-arc valve — not included offline">Mercury-arc valve</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nixie_tube" title="Nixie tube — not included offline">Nixie tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thyratron" title="Thyratron — not included offline">Thyratron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trigatron" title="Trigatron — not included offline">Trigatron</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Voltage-regulator_tube" title="Voltage-regulator tube — not included offline">Voltage-regulator tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geiger%E2%80%93M%C3%BCller_tube" title="Geiger–Müller tube — not included offline">Geiger–Müller tube</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wire_chamber" title="Wire chamber — not included offline">Wire chamber</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Neon_lamp" title="Neon lamp — not included offline">Neon lamp</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;">Adjustable</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Potentiometer" title="Potentiometer — not included offline">Potentiometer</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Digital_potentiometer" title="Digital potentiometer — not included offline">digital</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Variable_capacitor" title="Variable capacitor — not included offline">Variable capacitor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Varicap" title="Varicap — not included offline">Varicap</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;">Passive</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li>Connector
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Audio_and_video_interfaces_and_connectors" title="Audio and video interfaces and connectors — not included offline">audio and video</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets" title="AC power plugs and sockets — not included offline">electrical power</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RF_connector" title="RF connector — not included offline">RF</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ferrite_core" title="Ferrite core — not included offline">Ferrite</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Antifuse" title="Antifuse — not included offline">Antifuse</a></li>
+<li><a href="Fuse_%2528electrical%2529.html" title="Fuse (electrical)">Fuse</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Resettable_fuse" title="Resettable fuse — not included offline">resettable</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/EFuse" title="EFuse — not included offline">eFuse</a></li></ul></li>
+<li><a href="Resistor.html" title="Resistor">Resistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Switch" title="Switch — not included offline">Switch</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thermistor" title="Thermistor — not included offline">Thermistor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Varistor" title="Varistor — not included offline">Varistor</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;"><a class="online" href="https://en.wikipedia.org/wiki/Electrical_reactance" title="Electrical reactance — not included offline">Reactive</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Capacitor.html" title="Capacitor">Capacitor</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Capacitor_types" title="Capacitor types — not included offline">types</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ceramic_resonator" title="Ceramic resonator — not included offline">Ceramic resonator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Crystal_oscillator" title="Crystal oscillator — not included offline">Crystal oscillator</a></li>
+<li><a href="Inductor.html" title="Inductor">Inductor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Relay" title="Relay — not included offline">Relay</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Reed_relay" title="Reed relay — not included offline">reed relay</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mercury_relay" title="Mercury relay — not included offline">mercury relay</a></li></ul></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%;text-align:center;">Other devices</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Hall_effect_sensor" title="Hall effect sensor — not included offline">Hall effect sensor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SQUID" title="SQUID — not included offline">SQUID</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Spin_valve" title="Spin valve — not included offline">Spin valve</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Magnetic_tunnel_junction" title="Magnetic tunnel junction — not included offline">Magnetic tunnel junction</a> (MTJ)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Planar_Hall_sensor" title="Planar Hall sensor — not included offline">Planar Hall sensor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GgNMOS" title="GgNMOS — not included offline">ggNMOS</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q851210#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1170" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q851210#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1170" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://d-nb.info/gnd/4182086-1" rel="nofollow">GND</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Voltage regulators"><a class="external text online" href="https://id.loc.gov/authorities/sh85144319" rel="nofollow">United States</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="stabilizátory napětí"><a class="external text online" href="https://aleph.nkp.cz/F/?func=find-c&amp;local_base=aut&amp;ccl_term=ica=ph136800&amp;CON_LNG=ENG" rel="nofollow">Czech Republic</a></span></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007546192405171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/d17ea039-00e8-493c-b1d8-311c3b891310" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Voltage_regulator&amp;oldid=1359424731" title="Last edited on 2026-06-15">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

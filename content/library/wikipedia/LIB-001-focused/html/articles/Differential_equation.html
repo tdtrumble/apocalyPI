@@ -1,0 +1,1617 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Differential equation</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Differential equation</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">Not to be confused with <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Difference_equation" title="Difference equation — not included offline">Difference equation</a>.</div>
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar sidebar-collapse nomobile nowraplinks plainlist" role="navigation"><tbody><tr><th class="sidebar-title" style="background:#ccccff;display:block;margin-bottom:0.2em;"><a class="mw-selflink selflink">Differential equations</a></th></tr><tr><th class="sidebar-heading" style="background:#ddddff;font-size:105%;display:block;margin-bottom:0.4em;">
+Scope</th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">Fields</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;"><table class="sidebar nomobile nowraplinks" role="navigation" style="background-color: transparent; color: var( --color-base, #202122 ); border-collapse:collapse; border-spacing:0px; border:none; width:100%; margin:0px; font-size:100%; clear:none; float:none"><tbody><tr><th class="sidebar-heading" style="padding-bottom:0;">
+<div class="hlist"><ul><li><a class="online" href="https://en.wikipedia.org/wiki/Natural_science" title="Natural science — not included offline">Natural sciences</a></li><li><a class="online" href="https://en.wikipedia.org/wiki/Engineering" title="Engineering — not included offline">Engineering</a></li></ul></div></th></tr><tr><td class="sidebar-content hlist" style="padding-bottom:0.6em;">
+<ul><li><a href="Astronomy.html" title="Astronomy">Astronomy</a></li>
+<li><a href="Physics.html" title="Physics">Physics</a></li>
+<li><a href="Chemistry.html" title="Chemistry">Chemistry</a></li>
+<li><br/><a href="Biology.html" title="Biology">Biology</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geology" title="Geology — not included offline">Geology</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="padding-bottom:0;">
+<a class="online" href="https://en.wikipedia.org/wiki/Applied_mathematics" title="Applied mathematics — not included offline">Applied mathematics</a></th></tr><tr><td class="sidebar-content hlist" style="padding-bottom:0.6em;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Continuum_mechanics" title="Continuum mechanics — not included offline">Continuum mechanics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chaos_theory" title="Chaos theory — not included offline">Chaos theory</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Dynamical_systems" title="Dynamical systems — not included offline">Dynamical systems</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="padding-bottom:0;">
+<a class="online" href="https://en.wikipedia.org/wiki/Social_science" title="Social science — not included offline">Social sciences</a></th></tr><tr><td class="sidebar-content hlist" style="padding-bottom:0.6em;;padding-bottom:0;">
+<ul><li><a href="Economics.html" title="Economics">Economics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Population_dynamics" title="Population dynamics — not included offline">Population dynamics</a></li></ul></td>
+</tr></tbody></table></div></div></td>
+</tr><tr><th class="sidebar-heading" style="background:#ddddff;font-size:105%;display:block;margin-bottom:0.4em;;display:block;margin-top:0.1em;">
+Classification</th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">Types</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;"><table class="sidebar nomobile nowraplinks" role="navigation" style="background-color: transparent; color: var( --color-base, #202122 ); border-collapse:collapse; border-spacing:0px; border:none; width:100%; margin:0px; font-size:100%; clear:none; float:none"><tbody><tr><td class="sidebar-content">
+<div class="hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">Ordinary</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">Partial</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential-algebraic_system_of_equations" title="Differential-algebraic system of equations — not included offline">Differential-algebraic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integro-differential_equation" title="Integro-differential equation — not included offline">Integro-differential</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Fractional_differential_equations" title="Fractional differential equations — not included offline">Fractional</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_differential_equation" title="Linear differential equation — not included offline">Linear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nonlinear_system#Nonlinear_differential_equations" title="Nonlinear system — not included offline">Non-linear</a></li></ul>
+</div></td>
+</tr><tr><th class="sidebar-heading">
+By variable type</th></tr><tr><td class="sidebar-content">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Dependent_and_independent_variables" title="Dependent and independent variables — not included offline">Dependent and independent variables</a></li></ul>
+<div class="hlist">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Autonomous_differential_equation" title="Autonomous differential equation — not included offline">Autonomous</a></li>
+<li>Coupled / Decoupled</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Exact_differential_equation" title="Exact differential equation — not included offline">Exact</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Homogeneous_differential_equation" title="Homogeneous differential equation — not included offline">Homogeneous</a> / <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Non-homogeneous_differential_equation" title="Non-homogeneous differential equation — not included offline">Nonhomogeneous</a></li></ul>
+</div></td>
+</tr><tr><th class="sidebar-heading">
+Features</th></tr><tr><td class="sidebar-content">
+<div class="hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation#Definitions" title="Ordinary differential equation — not included offline">Order</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential_operator" title="Differential operator — not included offline">Operator</a></li></ul>
+</div>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Notation_for_differentiation" title="Notation for differentiation — not included offline">Notation</a></li></ul></td>
+</tr></tbody></table></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">Relation to processes</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Difference_equation" title="Difference equation — not included offline">Difference <span style="font-size: 85%;">(discrete analogue)</span></a></li></ul>
+<div class="hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Stochastic_differential_equation" title="Stochastic differential equation — not included offline">Stochastic</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation" title="Stochastic partial differential equation — not included offline">Stochastic partial</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delay_differential_equation" title="Delay differential equation — not included offline">Delay</a></li></ul>
+</div></div></div></td>
+</tr><tr><th class="sidebar-heading" style="background:#ddddff;font-size:105%;display:block;margin-bottom:0.4em;">
+Solution</th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">Existence and uniqueness</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Well-posed_problem" title="Well-posed problem — not included offline">Well-posed problem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem" title="Picard–Lindelöf theorem — not included offline">Picard–Lindelöf theorem </a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Peano_existence_theorem" title="Peano existence theorem — not included offline">Peano existence theorem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Carath%C3%A9odory%27s_existence_theorem" title="Carathéodory's existence theorem — not included offline">Carathéodory's existence theorem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kovalevskaya_theorem" title="Cauchy–Kovalevskaya theorem — not included offline">Cauchy–Kovalevskaya theorem</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">General topics</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;"><div class="hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Initial_value_problem" title="Initial value problem — not included offline">Initial values</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Boundary_value_problem" title="Boundary value problem — not included offline">Boundary values</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Dirichlet_boundary_condition" title="Dirichlet boundary condition — not included offline">Dirichlet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Neumann_boundary_condition" title="Neumann boundary condition — not included offline">Neumann</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Robin_boundary_condition" title="Robin boundary condition — not included offline">Robin</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cauchy_problem" title="Cauchy problem — not included offline">Cauchy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Periodic_boundary_conditions" title="Periodic boundary conditions — not included offline">Periodic</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wronskian" title="Wronskian — not included offline">Wronskian</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Abel%27s_identity" title="Abel's identity — not included offline">Abel's identity</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sturm%E2%80%93Liouville_theory" title="Sturm–Liouville theory — not included offline">Sturm–Liouville theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floquet_theory" title="Floquet theory — not included offline">Floquet theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_portrait" title="Phase portrait — not included offline">Phase portrait</a></li>
+<li>Stability
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Lyapunov_stability" title="Lyapunov stability — not included offline">Lyapunov</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Asymptotic_stability" title="Asymptotic stability — not included offline">Asymptotic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Exponential_stability" title="Exponential stability — not included offline">Exponential</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Power_series_solution_of_differential_equations" title="Power series solution of differential equations — not included offline">Series solutions</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Rate_of_convergence" title="Rate of convergence — not included offline">Rate of convergence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Asymptotic_expansion" title="Asymptotic expansion — not included offline">Asymptotic series</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Special_functions" title="Special functions — not included offline">Special functions</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Numerical_integration" title="Numerical integration — not included offline">Numerical integration</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dirac_delta_function" title="Dirac delta function — not included offline">Dirac delta function</a></li></ul>
+</div></div></div></td>
+</tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">Solution methods</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;"><div class="hlist">
+<ul><li>Inspection</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Method_of_characteristics" title="Method of characteristics — not included offline">Method of characteristics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ansatz" title="Ansatz — not included offline">Ansatz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Euler_method" title="Euler method — not included offline">Euler</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Exponential_response_formula" title="Exponential response formula — not included offline">Exponential response formula</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_difference_method" title="Finite difference method — not included offline">Finite difference</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Crank%E2%80%93Nicolson_method" title="Crank–Nicolson method — not included offline">Crank–Nicolson</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_element_method" title="Finite element method — not included offline">Finite element</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Infinite_element_method" title="Infinite element method — not included offline">Infinite element</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_volume_method" title="Finite volume method — not included offline">Finite volume</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Galerkin_method" title="Galerkin method — not included offline">Galerkin</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Petrov%E2%80%93Galerkin_method" title="Petrov–Galerkin method — not included offline">Petrov–Galerkin</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Green%27s_function" title="Green's function — not included offline">Green's function</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integrating_factor" title="Integrating factor — not included offline">Integrating factor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integral_transform" title="Integral transform — not included offline">Integral transforms</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Perturbation_theory" title="Perturbation theory — not included offline">Perturbation theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Reduction_of_order" title="Reduction of order — not included offline">Reduction of order</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods" title="Runge–Kutta methods — not included offline">Runge–Kutta</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Separation_of_variables" title="Separation of variables — not included offline">Separation of variables</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients" title="Method of undetermined coefficients — not included offline">Undetermined coefficients</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Variation_of_parameters" title="Variation of parameters — not included offline">Variation of parameters</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/WKB_approximation" title="WKB approximation — not included offline">WKB approximation</a></li></ul>
+</div></div></div></td>
+</tr><tr><th class="sidebar-heading" style="background:#ddddff;font-size:105%;display:block;margin-bottom:0.4em;">
+People</th></tr><tr><td class="sidebar-content">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="text-align:center;padding-bottom:0;;color: var(--color-base)">List</div><div class="sidebar-list-content mw-collapsible-content" style="padding-top:0;"><div class="hlist" style="padding-top:0.5em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Isaac_Newton" title="Isaac Newton — not included offline">Newton</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Gottfried_Leibniz" title="Gottfried Leibniz — not included offline">Leibniz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jacob_Bernoulli" title="Jacob Bernoulli — not included offline">Jacob Bernoulli</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jean_Le_Rond_d%27Alembert" title="Jean Le Rond d'Alembert — not included offline">d'Alembert</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alexis_Clairaut" title="Alexis Clairaut — not included offline">Clairaut</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Leonhard_Euler" title="Leonhard Euler — not included offline">Euler</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange" title="Joseph-Louis Lagrange — not included offline">Lagrange</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pierre-Simon_Laplace" title="Pierre-Simon Laplace — not included offline">Laplace</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/J%C3%B3zef_Maria_Hoene-Wro%C5%84ski" title="Józef Maria Hoene-Wroński — not included offline">Wroński</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph_Fourier" title="Joseph Fourier — not included offline">Fourier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy" title="Augustin-Louis Cauchy — not included offline">Cauchy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/George_Green_(mathematician)" title="George Green (mathematician) — not included offline">Green</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet" title="Peter Gustav Lejeune Dirichlet — not included offline">Dirichlet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jacques_Charles_Fran%C3%A7ois_Sturm" title="Jacques Charles François Sturm — not included offline">Sturm</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph_Liouville" title="Joseph Liouville — not included offline">Liouville</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Carl_Neumann" title="Carl Neumann — not included offline">Neumann</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Victor_Gustave_Robin" title="Victor Gustave Robin — not included offline">Robin</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/George_Boole" title="George Boole — not included offline">Boole</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sofya_Kovalevskaya" title="Sofya Kovalevskaya — not included offline">Kovalevskaya</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Carl_David_Tolm%C3%A9_Runge" title="Carl David Tolmé Runge — not included offline">Runge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Martin_Kutta" title="Martin Kutta — not included offline">Kutta</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Rudolf_Lipschitz" title="Rudolf Lipschitz — not included offline">Lipschitz</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Ernst_Lindel%C3%B6f" title="Ernst Lindelöf — not included offline">Lindelöf</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/%C3%89mile_Picard" title="Émile Picard — not included offline">Picard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Harold_Jeffreys" title="Harold Jeffreys — not included offline">Jeffreys</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phyllis_Nicolson" title="Phyllis Nicolson — not included offline">Nicolson</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Crank" title="John Crank — not included offline">Crank</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alexander_Hrennikoff" title="Alexander Hrennikoff — not included offline">Hrennikoff</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Richard_Courant" title="Richard Courant — not included offline">Courant</a></li></ul>
+</div></div></div></td>
+</tr><tr><th class="sidebar-heading" style="background:#ddddff;font-size:105%;display:block;margin-bottom:0.4em;">
+<a class="online" href="https://en.wikipedia.org/wiki/List_of_named_differential_equations" title="List of named differential equations — not included offline">Named equations</a></th></tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p>In <a class="online" href="https://en.wikipedia.org/wiki/Mathematics" title="Mathematics — not included offline">mathematics</a>, a <b>differential equation</b> is an <a class="online" href="https://en.wikipedia.org/wiki/Functional_equation" title="Functional equation — not included offline">equation</a> that relates one or more unknown <a class="online" href="https://en.wikipedia.org/wiki/Function_(mathematics)" title="Function (mathematics) — not included offline">functions</a> and their <a href="Derivative.html" title="Derivative">derivatives</a>.<sup class="reference" id="cite_ref-Zill2012_1-0"><a href="#cite_note-Zill2012-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> In applications, the functions generally represent physical quantities, the derivatives represent their rates of change, and the differential equation defines a relationship between the two. Such relations are common in <a class="online" href="https://en.wikipedia.org/wiki/Mathematical_model" title="Mathematical model — not included offline">mathematical models</a> and <a class="online" href="https://en.wikipedia.org/wiki/Scientific_law" title="Scientific law — not included offline">scientific laws</a>; therefore, differential equations play a prominent role in many disciplines including <a class="online" href="https://en.wikipedia.org/wiki/Engineering" title="Engineering — not included offline">engineering</a>, <a href="Physics.html" title="Physics">physics</a>, <a href="Economics.html" title="Economics">economics</a>, and <a href="Biology.html" title="Biology">biology</a>.
+</p><p>The study of differential equations consists mainly of the study of their solutions (the set of functions that satisfy each equation), and of the properties of their solutions. Only the simplest differential equations are solvable by explicit formulas; however, many properties of solutions of a given differential equation may be determined without computing them exactly.
+</p><p>Often when a <a class="online" href="https://en.wikipedia.org/wiki/Closed-form_expression" title="Closed-form expression — not included offline">closed-form expression</a> for the solutions is not available, solutions may be approximated numerically using computers, and many <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Numerical_methods" title="Numerical methods — not included offline">numerical methods</a> have been developed to determine solutions with a given degree of accuracy. The <a class="online" href="https://en.wikipedia.org/wiki/Dynamical_systems_theory" title="Dynamical systems theory — not included offline">theory of dynamical systems</a> analyzes the <a class="extiw external online" href="https://en.wiktionary.org/wiki/qualitative" title="wikt:qualitative">qualitative</a> aspects of solutions, such as their <a class="online" href="https://en.wikipedia.org/wiki/Ergodic_theory" title="Ergodic theory — not included offline">average behavior</a> over a long time interval.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="History">History</h2></div>
+<p>Differential equations came into existence with the <a class="online" href="https://en.wikipedia.org/wiki/History_of_calculus" title="History of calculus — not included offline">invention of calculus</a> by <a class="online" href="https://en.wikipedia.org/wiki/Isaac_Newton" title="Isaac Newton — not included offline">Isaac Newton</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Gottfried_Leibniz" title="Gottfried Leibniz — not included offline">Gottfried Leibniz</a>. In Chapter 2 of his 1671 work <a class="online" href="https://en.wikipedia.org/wiki/Method_of_Fluxions" title="Method of Fluxions — not included offline"><i>Methodus fluxionum et Serierum Infinitarum</i></a>,<sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup> Newton listed three kinds of differential equations:
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\begin{aligned}{\frac {dy}{dx}}&amp;=f(x)\\[4pt]{\frac {dy}{dx}}&amp;=f(x,y)\\[4pt]x_{1}{\frac {\partial y}{\partial x_{1}}}&amp;+x_{2}{\frac {\partial y}{\partial x_{2}}}=y\end{aligned}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mtable columnalign="right left right left right left right left right left right left" columnspacing="0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em" displaystyle="true" rowspacing="0.7em 0.7em 0.3em">
+<mtr>
+<mtd>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>f</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>f</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo>,</mo>
+<mi>y</mi>
+<mo stretchy="false">)</mo>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>+</mo>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mi>y</mi>
+</mtd>
+</mtr>
+</mtable>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\begin{aligned}{\frac {dy}{dx}}&amp;=f(x)\\[4pt]{\frac {dy}{dx}}&amp;=f(x,y)\\[4pt]x_{1}{\frac {\partial y}{\partial x_{1}}}&amp;+x_{2}{\frac {\partial y}{\partial x_{2}}}=y\end{aligned}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\begin{aligned}{\frac {dy}{dx}}&amp;=f(x)\\[4pt]{\frac {dy}{dx}}&amp;=f(x,y)\\[4pt]x_{1}{\frac {\partial y}{\partial x_{1}}}&amp;+x_{2}{\frac {\partial y}{\partial x_{2}}}=y\end{aligned}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e580a8464d41de1ad1cfccd4.svg" style="vertical-align: -9.005ex; width:21.69ex; height:19.176ex;"/></span></dd></dl>
+<p>In all these cases, <span class="texhtml mvar" style="font-style:italic;">y</span> is an unknown function of <span class="texhtml mvar" style="font-style:italic;">x</span> (or of <span class="texhtml"><i>x</i><sub>1</sub></span> and <span class="texhtml"><i>x</i><sub>2</sub></span>), and <span class="texhtml mvar" style="font-style:italic;">f</span> is a given function. He solved these examples and others using infinite series and discussed the non-uniqueness of solutions.
+</p><p><a class="online" href="https://en.wikipedia.org/wiki/Jacob_Bernoulli" title="Jacob Bernoulli — not included offline">Jacob Bernoulli</a> proposed the <a class="online" href="https://en.wikipedia.org/wiki/Bernoulli_differential_equation" title="Bernoulli differential equation — not included offline">Bernoulli differential equation</a> in 1695.<sup class="reference" id="cite_ref-3"><a href="#cite_note-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup> This is an <a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">ordinary differential equation</a> of the form
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle y'+P(x)y=Q(x)y^{n}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msup>
+<mi>y</mi>
+<mo>′</mo>
+</msup>
+<mo>+</mo>
+<mi>P</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+<mi>y</mi>
+<mo>=</mo>
+<mi>Q</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+<msup>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msup>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle y'+P(x)y=Q(x)y^{n}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle y'+P(x)y=Q(x)y^{n}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/18f9b9d79291b3f521af59b5.svg" style="vertical-align: -0.838ex; width:21.567ex; height:3.009ex;"/></span></dd></dl>
+<p>for which the following year Leibniz obtained solutions by simplifying it.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup>
+</p><p>Historically, the problem of a vibrating string such as that of a <a href="Musical_instrument.html" title="Musical instrument">musical instrument</a> was studied by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Jean_le_Rond_d%27Alembert" title="Jean le Rond d'Alembert — not included offline">Jean le Rond d'Alembert</a>, <a class="online" href="https://en.wikipedia.org/wiki/Leonhard_Euler" title="Leonhard Euler — not included offline">Leonhard Euler</a>, <a class="online" href="https://en.wikipedia.org/wiki/Daniel_Bernoulli" title="Daniel Bernoulli — not included offline">Daniel Bernoulli</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange" title="Joseph-Louis Lagrange — not included offline">Joseph-Louis Lagrange</a>.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-7"><a href="#cite_note-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup> In 1746, d’Alembert discovered the one-dimensional <a class="online" href="https://en.wikipedia.org/wiki/Wave_equation" title="Wave equation — not included offline">wave equation</a>, and within ten years Euler discovered the three-dimensional wave equation.<sup class="reference" id="cite_ref-Speiser_9-0"><a href="#cite_note-Speiser-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup>
+</p><p>The <a class="online" href="https://en.wikipedia.org/wiki/Euler%E2%80%93Lagrange_equation" title="Euler–Lagrange equation — not included offline">Euler–Lagrange equation</a> was developed in the 1750s by Euler and Lagrange in connection with their studies of the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Tautochrone" title="Tautochrone — not included offline">tautochrone</a> problem. This is the problem of determining a curve on which a weighted particle will fall to a fixed point in a fixed amount of time, independent of the starting point. Lagrange solved this problem in 1755 and sent the solution to Euler. Both further developed Lagrange's method and applied it to <a class="online" href="https://en.wikipedia.org/wiki/Mechanics" title="Mechanics — not included offline">mechanics</a>, which led to the formulation of <a class="online" href="https://en.wikipedia.org/wiki/Lagrangian_mechanics" title="Lagrangian mechanics — not included offline">Lagrangian mechanics</a>.
+</p><p>In 1822, <a class="online" href="https://en.wikipedia.org/wiki/Joseph_Fourier" title="Joseph Fourier — not included offline">Fourier</a> published his work on <a class="mw-redirect" href="Heat_transfer.html" title="Heat flow">heat flow</a> in <i>Théorie analytique de la chaleur</i> (<i>The Analytic Theory of Heat</i>),<sup class="reference" id="cite_ref-10"><a href="#cite_note-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup> in which he based his reasoning on <a class="online" href="https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling" title="Newton's law of cooling — not included offline">Newton's law of cooling</a>, namely, that the flow of heat between two adjacent molecules is proportional to the extremely small difference of their temperatures. Contained in this book was Fourier's proposal of his <a class="online" href="https://en.wikipedia.org/wiki/Heat_equation" title="Heat equation — not included offline">heat equation</a> for conductive diffusion of heat. This partial differential equation is now a common part of mathematical physics curriculum.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Example">Example</h2></div>
+<p>In <a class="online" href="https://en.wikipedia.org/wiki/Classical_mechanics" title="Classical mechanics — not included offline">classical mechanics</a>, the motion of a body is described by its position and velocity as the time value varies. <a class="online" href="https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion" title="Newton's laws of motion — not included offline">Newton's laws</a> allow these variables to be expressed dynamically (given the position, velocity, and various forces acting on the body) as a differential equation for the unknown position of the body as a function of time.
+</p><p>In some cases, this differential equation (called an <a class="online" href="https://en.wikipedia.org/wiki/Equations_of_motion" title="Equations of motion — not included offline">equation of motion</a>) may be solved explicitly.
+</p><p>An example of modeling a real-world problem using differential equations is the determination of the velocity of a ball falling through the air, considering only gravity and air resistance. The ball's acceleration towards the ground is the acceleration due to gravity minus the deceleration due to air resistance. Gravity is considered constant, and air resistance may be modeled as proportional to the ball's velocity. This means that the ball's acceleration, which is a derivative of its velocity, depends on the velocity (and the velocity depends on time). Finding the velocity as a function of time involves solving a differential equation and verifying its validity.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Types">Types</h2></div>
+<p>Differential equations can be classified several different ways. Besides describing the properties of the equation itself, these classes of differential equations can help inform the choice of approach to a solution. Commonly used distinctions include whether the equation is ordinary or partial, linear or non-linear, and homogeneous or heterogeneous. This list is far from exhaustive; there are many other properties and subclasses of differential equations which can be very useful in specific contexts.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Ordinary_differential_equations">Ordinary differential equations</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">Ordinary differential equation</a></div>
+<p>An <a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">ordinary differential equation</a> (<i>ODE</i>) is an equation containing an unknown <a class="online" href="https://en.wikipedia.org/wiki/Function_of_a_real_variable" title="Function of a real variable — not included offline">function of one real or complex variable</a> <span class="texhtml mvar" style="font-style:italic;">x</span>, its derivatives, and some given functions of <span class="texhtml mvar" style="font-style:italic;">x</span>. The unknown function is generally represented by a <a class="online" href="https://en.wikipedia.org/wiki/Variable_(mathematics)" title="Variable (mathematics) — not included offline">dependent variable</a> (often denoted <span class="texhtml mvar" style="font-style:italic;">y</span>), which, therefore, <i>depends</i> on <span class="texhtml mvar" style="font-style:italic;">x</span>. Thus <span class="texhtml mvar" style="font-style:italic;">x</span> is often called the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Independent_variable" title="Independent variable — not included offline">independent variable</a> of the equation. The term "<i>ordinary</i>" is used in contrast with the term <a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">partial differential equation</a>, which may be with respect to <i>more than</i> one independent variable.
+</p><p>As, in general, the solutions of a differential equation cannot be expressed by a <a class="online" href="https://en.wikipedia.org/wiki/Closed-form_expression" title="Closed-form expression — not included offline">closed-form expression</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Numerical_ordinary_differential_equations" title="Numerical ordinary differential equations — not included offline">numerical methods</a> are commonly used for solving differential equations on a computer.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Partial_differential_equations">Partial differential equations</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">Partial differential equation</a></div>
+<p>A <a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">partial differential equation</a> (<i>PDE</i>) is a differential equation that contains unknown <a class="online" href="https://en.wikipedia.org/wiki/Multivariable_calculus" title="Multivariable calculus — not included offline">multivariable functions</a> and their <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Partial_derivatives" title="Partial derivatives — not included offline">partial derivatives</a>.  PDEs are used to formulate problems involving functions of several variables, and are either solved in closed form, or using a relevant <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Computer_model" title="Computer model — not included offline">computer model</a>.
+</p><p>PDEs can be used to describe a wide variety of phenomena in nature such as <a class="online" href="https://en.wikipedia.org/wiki/Sound" title="Sound — not included offline">sound</a>, <a class="online" href="https://en.wikipedia.org/wiki/Heat" title="Heat — not included offline">heat</a>, <a class="online" href="https://en.wikipedia.org/wiki/Electrostatics" title="Electrostatics — not included offline">electrostatics</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Electrodynamics" title="Electrodynamics — not included offline">electrodynamics</a>, <a class="mw-redirect" href="Fluid_dynamics.html" title="Fluid flow">fluid flow</a>, <a class="online" href="https://en.wikipedia.org/wiki/Elasticity_(physics)" title="Elasticity (physics) — not included offline">elasticity</a>, or <a class="online" href="https://en.wikipedia.org/wiki/Quantum_mechanics" title="Quantum mechanics — not included offline">quantum mechanics</a>. These seemingly distinct physical phenomena can be formalized similarly in terms of PDEs. Just as ordinary differential equations often model one-dimensional <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Dynamical_systems" title="Dynamical systems — not included offline">dynamical systems</a>, partial differential equations often model <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Multidimensional_systems" title="Multidimensional systems — not included offline">multidimensional systems</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Stochastic_partial_differential_equations" title="Stochastic partial differential equations — not included offline">Stochastic partial differential equations</a> generalize partial differential equations for modeling <a class="online" href="https://en.wikipedia.org/wiki/Randomness" title="Randomness — not included offline">randomness</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Linear_differential_equations">Linear differential equations</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Linear_differential_equations" title="Linear differential equations — not included offline">linear differential equations</a></div>
+<p><a class="online" href="https://en.wikipedia.org/wiki/Linear_differential_equation" title="Linear differential equation — not included offline">Linear differential equations</a> are differential equations that are <a class="online" href="https://en.wikipedia.org/wiki/Linear_equation" title="Linear equation — not included offline">linear</a> in the unknown function and its derivatives. Their theory is well developed, and in many cases one may express their solutions in terms of <a class="online" href="https://en.wikipedia.org/wiki/Antiderivative" title="Antiderivative — not included offline">integrals</a>.
+</p><p>Many differential equations that are encountered in <a href="Physics.html" title="Physics">physics</a> are linear, for example ODEs describing <a class="online" href="https://en.wikipedia.org/wiki/Radioactive_decay" title="Radioactive decay — not included offline">radioactive decay</a> and PDEs for <a href="Heat_transfer.html" title="Heat transfer">heat transfer</a> by thermal diffusion. These lead to <a class="online" href="https://en.wikipedia.org/wiki/Special_functions" title="Special functions — not included offline">special functions</a>, which may be defined as solutions of linear differential equations (see <a class="online" href="https://en.wikipedia.org/wiki/Holonomic_function" title="Holonomic function — not included offline">Holonomic function</a>).
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Non-linear_differential_equations">Non-linear differential equations</h3></div>
+<div class="hatnote navigation-not-searchable" role="note">Main article: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Non-linear_differential_equations" title="Non-linear differential equations — not included offline">Non-linear differential equations</a></div>
+<p>A <b>non-linear differential equation</b> is a differential equation that is not a <a class="online" href="https://en.wikipedia.org/wiki/Linear_equation" title="Linear equation — not included offline">linear equation</a> in the unknown function and its derivatives (the linearity or non-linearity in the arguments of the function are not considered here). There are very few methods of solving nonlinear differential equations exactly; those that are known typically depend on the equation having particular <a class="online" href="https://en.wikipedia.org/wiki/Symmetry" title="Symmetry — not included offline">symmetries</a>. Nonlinear differential equations can exhibit very complicated behaviour over extended time intervals, characteristic of <a class="online" href="https://en.wikipedia.org/wiki/Chaos_theory" title="Chaos theory — not included offline">chaos</a>. Even the fundamental questions of existence and uniqueness of solutions for nonlinear differential equations are hard problems and their resolution in special cases is considered to be a significant advance in the mathematical theory (cf. <a class="online" href="https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness" title="Navier–Stokes existence and smoothness — not included offline">Navier–Stokes existence and smoothness</a>). However, if the differential equation is a correctly formulated representation of a meaningful physical process, then one expects it to have a solution.<sup class="reference" id="cite_ref-11"><a href="#cite_note-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup>
+</p><p>In some circumstances, nonlinear differential equations may be approximated by linear ones. 
+These <a class="online" href="https://en.wikipedia.org/wiki/Linearization" title="Linearization — not included offline">approximations</a> are only valid under restricted conditions. For example, the <a class="online" href="https://en.wikipedia.org/wiki/Harmonic_oscillator" title="Harmonic oscillator — not included offline">harmonic oscillator</a> equation is an approximation to the nonlinear pendulum equation that is valid for small amplitude oscillations.
+Similarly, when a fixed point or stationary solution of a nonlinear differential equation has been found, investigation of its stability leads to a linear differential equation.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Equation_order_and_degree">Equation order and degree<span class="anchor" id="Second_order"></span><span class="anchor" id="Order"></span></h3></div>
+<p>The <b>order of the differential equation</b> is the highest <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Order_of_derivative" title="Order of derivative — not included offline">order of derivative</a></i> of the unknown function that appears in the differential equation. 
+For example, an equation containing only <a class="mw-redirect" href="Derivative.html" title="First-order derivative">first-order derivatives</a> is a <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/First-order_differential_equation" title="First-order differential equation — not included offline">first-order differential equation</a></i>, an equation containing the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Second-order_derivative" title="Second-order derivative — not included offline">second-order derivative</a> is a <i>second-order differential equation</i>, and so on.<sup class="reference" id="cite_ref-12"><a href="#cite_note-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup>
+</p><p>When it is written as a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Polynomial_equation" title="Polynomial equation — not included offline">polynomial equation</a> in the unknown function and its derivatives, the <b>degree of the differential equation</b> is, depending on the context, the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Polynomial_degree" title="Polynomial degree — not included offline">polynomial degree</a> in the highest derivative of the unknown function,<sup class="reference" id="cite_ref-14"><a href="#cite_note-14"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup> or its <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Total_degree" title="Total degree — not included offline">total degree</a> in the unknown function and its derivatives. In particular, a <a class="online" href="https://en.wikipedia.org/wiki/Linear_differential_equation" title="Linear differential equation — not included offline">linear differential equation</a> has degree one for both meanings, but the non-linear differential equation <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle y'+y^{2}=0}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msup>
+<mi>y</mi>
+<mo>′</mo>
+</msup>
+<mo>+</mo>
+<msup>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mo>=</mo>
+<mn>0</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle y'+y^{2}=0}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle y'+y^{2}=0}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e69c6850395999430aa8c40c.svg" style="vertical-align: -0.671ex; width:11.161ex; height:3.009ex;"/></span> is of degree one for the first meaning but not for the second one.
+</p><p>Differential equations that describe natural phenomena usually have only first and second order derivatives in them, but there are some exceptions, such as the <a class="online" href="https://en.wikipedia.org/wiki/Thin-film_equation" title="Thin-film equation — not included offline">thin-film equation</a>, which is a fourth order partial differential equation.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Homogeneous_linear_equations">Homogeneous linear equations</h3></div>
+<p>A linear differential equation is <i>homogeneous</i> if each term in the equation includes either the dependent variable or one of its derivatives. If this is not the case, so that there is a term that does not include either the dependent variable itself or a derivative of it, the equation is <i>inhomogeneous</i> or <i>heterogeneous</i>. See the examples section below.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Examples">Examples</h3></div>
+<p>The first group of examples are ordinary differential equations, where <i>u</i> is an unknown function of <i>x</i>, and <i>c</i> and <i>ω</i> are constants that are assumed to be known. These examples illustrate the distinction between <i>linear</i> and <i>nonlinear</i> differential equations, and between homogeneous differential equations and <i>inhomogeneous</i> ones, defined above.
+</p>
+<ul><li>Inhomogeneous first-order linear constant-coefficient ordinary differential equation:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {du}{dx}}=cu+x^{2}.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mi>c</mi>
+<mi>u</mi>
+<mo>+</mo>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {du}{dx}}=cu+x^{2}.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {du}{dx}}=cu+x^{2}.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4d1e88e8e0f171663f3226b7.svg" style="vertical-align: -2.005ex; width:14.688ex; height:5.509ex;"/></span></dd></dl></li>
+<li>Homogeneous second-order linear ordinary differential equation:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {d^{2}u}{dx^{2}}}-x{\frac {du}{dx}}+u=0.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi>d</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>−<!-- − --></mo>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mi>u</mi>
+<mo>=</mo>
+<mn>0.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {d^{2}u}{dx^{2}}}-x{\frac {du}{dx}}+u=0.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {d^{2}u}{dx^{2}}}-x{\frac {du}{dx}}+u=0.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ca763dd04daeb09fdd287e06.svg" style="vertical-align: -2.171ex; width:21.068ex; height:6.009ex;"/></span></dd></dl></li>
+<li>Homogeneous second-order linear constant-coefficient ordinary differential equation describing the <a class="online" href="https://en.wikipedia.org/wiki/Harmonic_oscillator" title="Harmonic oscillator — not included offline">harmonic oscillator</a>:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {d^{2}u}{dx^{2}}}+\omega ^{2}u=0.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi>d</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<msup>
+<mi>ω<!-- ω --></mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+<mo>=</mo>
+<mn>0.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {d^{2}u}{dx^{2}}}+\omega ^{2}u=0.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {d^{2}u}{dx^{2}}}+\omega ^{2}u=0.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a86ed0909ba8d277db8d3e46.svg" style="vertical-align: -2.171ex; width:16.016ex; height:6.009ex;"/></span></dd></dl></li>
+<li>First-order nonlinear ordinary differential equation:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {du}{dx}}=u^{2}+4.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<msup>
+<mi>u</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mo>+</mo>
+<mn>4.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {du}{dx}}=u^{2}+4.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {du}{dx}}=u^{2}+4.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/1a7efc90cc2d7dff813073e1.svg" style="vertical-align: -2.005ex; width:13.514ex; height:5.509ex;"/></span></dd></dl></li>
+<li>Second-order nonlinear (due to sine function) ordinary differential equation describing the motion of a <a class="online" href="https://en.wikipedia.org/wiki/Pendulum" title="Pendulum — not included offline">pendulum</a> of length <i>L</i>:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L{\frac {d^{2}u}{dx^{2}}}+g\sin u=0.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi>d</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mi>g</mi>
+<mi>sin</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mi>u</mi>
+<mo>=</mo>
+<mn>0.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L{\frac {d^{2}u}{dx^{2}}}+g\sin u=0.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle L{\frac {d^{2}u}{dx^{2}}}+g\sin u=0.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/926a97bf31be91b97d6496e2.svg" style="vertical-align: -2.171ex; width:19.845ex; height:6.009ex;"/></span></dd></dl></li></ul>
+<p>The next group of examples are partial differential equations. The unknown function <i>u</i> depends on two variables <i>x</i> and <i>t</i> or <i>x</i> and <i>y</i>.
+</p>
+<ul><li>Homogeneous first-order linear partial differential equation:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {\partial u}{\partial t}}+t{\frac {\partial u}{\partial x}}=0.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>t</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mi>t</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mn>0.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {\partial u}{\partial t}}+t{\frac {\partial u}{\partial x}}=0.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {\partial u}{\partial t}}+t{\frac {\partial u}{\partial x}}=0.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/1349ad18e3055fefc59bba6e.svg" style="vertical-align: -2.005ex; width:15.556ex; height:5.509ex;"/></span></dd></dl></li>
+<li>Homogeneous second-order linear constant coefficient partial differential equation of elliptic type, the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Laplace_equation" title="Laplace equation — not included offline">Laplace equation</a>:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {\partial ^{2}u}{\partial x^{2}}}+{\frac {\partial ^{2}u}{\partial y^{2}}}=0.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<msup>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mn>0.</mn>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {\partial ^{2}u}{\partial x^{2}}}+{\frac {\partial ^{2}u}{\partial y^{2}}}=0.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {\partial ^{2}u}{\partial x^{2}}}+{\frac {\partial ^{2}u}{\partial y^{2}}}=0.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/f1b5d188da1a6521757905c8.svg" style="vertical-align: -2.505ex; width:16.875ex; height:6.343ex;"/></span></dd></dl></li>
+<li>Third-order non-linear partial differential equation, the <a class="online" href="https://en.wikipedia.org/wiki/Korteweg%E2%80%93De_Vries_equation" title="Korteweg–De Vries equation — not included offline">KdV equation</a>:
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {\partial u}{\partial t}}=6u{\frac {\partial u}{\partial x}}-{\frac {\partial ^{3}u}{\partial x^{3}}}.}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>t</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mn>6</mn>
+<mi>u</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>−<!-- − --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msup>
+<mi>u</mi>
+</mrow>
+<mrow>
+<mi mathvariant="normal">∂<!-- ∂ --></mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {\partial u}{\partial t}}=6u{\frac {\partial u}{\partial x}}-{\frac {\partial ^{3}u}{\partial x^{3}}}.}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {\partial u}{\partial t}}=6u{\frac {\partial u}{\partial x}}-{\frac {\partial ^{3}u}{\partial x^{3}}}.}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/78a057e94495e37f56a9bca9.svg" style="vertical-align: -2.171ex; width:20.609ex; height:6.009ex;"/></span></dd></dl></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Initial_conditions_and_boundary_conditions">Initial conditions and boundary conditions</h2></div>
+<p>The general solution of a first-order ordinary differential equation includes a constant, which can be thought of as a constant of integration. Similarly, the general solution of a <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle n}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>n</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle n}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle n}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6f2e8619e6ab7277e7b04c05.svg" style="vertical-align: -0.338ex; width:1.395ex; height:1.676ex;"/></span>th order ODE contains <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle n}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>n</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle n}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle n}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6f2e8619e6ab7277e7b04c05.svg" style="vertical-align: -0.338ex; width:1.395ex; height:1.676ex;"/></span> constants. 
+</p><p>To determine the values of these constants, additional conditions must be provided. If the independent variable corresponds to time, this information takes the form of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Initial_conditions" title="Initial conditions — not included offline">initial conditions</a>. For example, for a second-order ODE describing the motion of a particle, the initial conditions would typically be the position and velocity of the particle at the initial time. The ODE and its initial conditions form what is known as an <a class="online" href="https://en.wikipedia.org/wiki/Initial_value_problem" title="Initial value problem — not included offline">initial value problem</a>.
+</p><p>For the case of a spatial independent variable, these conditions are generally known as boundary conditions. These are often specified at different values of the independent variable. Examples include the motion of a vibrating string that is fixed at two endpoints. In this case the ODE and boundary conditions lead to a <a class="online" href="https://en.wikipedia.org/wiki/Boundary_value_problem" title="Boundary value problem — not included offline">boundary value problem</a>. 
+</p><p>More generally, the term <i>initial conditions</i> is normally used when the conditions are given at the same value of the independent variable, and the term <i>boundary conditions</i> is used when they are specified at different values of the independent variable. In either case, the number of initial or boundary conditions should match the order of the differential equation.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Existence_of_solutions">Existence of solutions</h2></div>
+<p>For a given differential equation, the questions of whether solutions are unique or exist at all are notable subjects of interest.
+</p><p>For a first-order initial value problem, the <a class="online" href="https://en.wikipedia.org/wiki/Peano_existence_theorem" title="Peano existence theorem — not included offline">Peano existence theorem</a> gives one set of circumstances in which a solution exists. Given any point <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle (a,b)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mo stretchy="false">(</mo>
+<mi>a</mi>
+<mo>,</mo>
+<mi>b</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle (a,b)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle (a,b)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/77b0bab8bf50630c7aa420c4.svg" style="vertical-align: -0.838ex; width:5.071ex; height:2.843ex;"/></span> in the xy-plane, define some rectangular region <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Z}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>Z</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Z}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Z}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/57122140a3a010bf944b4dbb.svg" style="vertical-align: -0.338ex; width:1.68ex; height:2.176ex;"/></span>, such that <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Z=[l,m]\times [n,p]}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>Z</mi>
+<mo>=</mo>
+<mo stretchy="false">[</mo>
+<mi>l</mi>
+<mo>,</mo>
+<mi>m</mi>
+<mo stretchy="false">]</mo>
+<mo>×<!-- × --></mo>
+<mo stretchy="false">[</mo>
+<mi>n</mi>
+<mo>,</mo>
+<mi>p</mi>
+<mo stretchy="false">]</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Z=[l,m]\times [n,p]}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Z=[l,m]\times [n,p]}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/2660d36fa624e22be6bc4155.svg" style="vertical-align: -0.838ex; width:17.572ex; height:2.843ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle (a,b)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mo stretchy="false">(</mo>
+<mi>a</mi>
+<mo>,</mo>
+<mi>b</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle (a,b)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle (a,b)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/77b0bab8bf50630c7aa420c4.svg" style="vertical-align: -0.838ex; width:5.071ex; height:2.843ex;"/></span> is in the interior of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Z}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>Z</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Z}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Z}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/57122140a3a010bf944b4dbb.svg" style="vertical-align: -0.338ex; width:1.68ex; height:2.176ex;"/></span>. If we are given a differential equation <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\textstyle {\frac {dy}{dx}}=g(x,y)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="false" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mi>g</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo>,</mo>
+<mi>y</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\textstyle {\frac {dy}{dx}}=g(x,y)}</annotation>
+</semantics>
+</math></span><img alt="{\textstyle {\frac {dy}{dx}}=g(x,y)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/b192e3e66287a24c4b2e2b30.svg" style="vertical-align: -1.338ex; width:12.179ex; height:4.176ex;"/></span> and the condition that <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle y=b}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>y</mi>
+<mo>=</mo>
+<mi>b</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle y=b}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle y=b}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ede81ea4eeda342e6a00c1c4.svg" style="vertical-align: -0.671ex; width:5.252ex; height:2.509ex;"/></span> when <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle x=a}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>x</mi>
+<mo>=</mo>
+<mi>a</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle x=a}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle x=a}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/97f55f4c7a3ada464b9f4fff.svg" style="vertical-align: -0.338ex; width:5.658ex; height:1.676ex;"/></span>, then there is locally a solution to this problem if <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle g(x,y)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>g</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo>,</mo>
+<mi>y</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle g(x,y)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle g(x,y)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/88b6dc93e89e4049e0a754d2.svg" style="vertical-align: -0.838ex; width:6.444ex; height:2.843ex;"/></span> is continuous on <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle Z}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>Z</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle Z}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle Z}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/57122140a3a010bf944b4dbb.svg" style="vertical-align: -0.338ex; width:1.68ex; height:2.176ex;"/></span>. This solution exists on some interval with its center at <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle a}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>a</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle a}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle a}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/77e0d92d7d9b36ba2b7dea43.svg" style="vertical-align: -0.338ex; width:1.23ex; height:1.676ex;"/></span>. The solution may not be unique. (See <a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">Ordinary differential equation</a> for other results.)
+</p><p>However, this only helps us with first order initial value problems. Suppose we had a linear initial value problem of the nth order:
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle f_{n}(x){\frac {d^{n}y}{dx^{n}}}+\cdots +f_{1}(x){\frac {dy}{dx}}+f_{0}(x)y=g(x)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msup>
+<mi>d</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msup>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<msup>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msup>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<mi>y</mi>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>x</mi>
+</mrow>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+<mi>y</mi>
+<mo>=</mo>
+<mi>g</mi>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle f_{n}(x){\frac {d^{n}y}{dx^{n}}}+\cdots +f_{1}(x){\frac {dy}{dx}}+f_{0}(x)y=g(x)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle f_{n}(x){\frac {d^{n}y}{dx^{n}}}+\cdots +f_{1}(x){\frac {dy}{dx}}+f_{0}(x)y=g(x)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/7e4b623f1122eb3832a1e32b.svg" style="vertical-align: -2.005ex; width:43.897ex; height:5.509ex;"/></span></dd></dl>
+<p>such that
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\begin{aligned}y(x_{0})&amp;=y_{0},&amp;y'(x_{0})&amp;=y'_{0},&amp;y''(x_{0})&amp;=y''_{0},&amp;\ldots \end{aligned}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mtable columnalign="right left right left right left right left right left right left" columnspacing="0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em" displaystyle="true" rowspacing="3pt">
+<mtr>
+<mtd>
+<mi>y</mi>
+<mo stretchy="false">(</mo>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo stretchy="false">)</mo>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<msub>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>,</mo>
+</mtd>
+<mtd>
+<msup>
+<mi>y</mi>
+<mo>′</mo>
+</msup>
+<mo stretchy="false">(</mo>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo stretchy="false">)</mo>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<msubsup>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+<mo>′</mo>
+</msubsup>
+<mo>,</mo>
+</mtd>
+<mtd>
+<msup>
+<mi>y</mi>
+<mo>″</mo>
+</msup>
+<mo stretchy="false">(</mo>
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo stretchy="false">)</mo>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<msubsup>
+<mi>y</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+<mo>″</mo>
+</msubsup>
+<mo>,</mo>
+</mtd>
+<mtd>
+<mo>…<!-- … --></mo>
+</mtd>
+</mtr>
+</mtable>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\begin{aligned}y(x_{0})&amp;=y_{0},&amp;y'(x_{0})&amp;=y'_{0},&amp;y''(x_{0})&amp;=y''_{0},&amp;\ldots \end{aligned}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\begin{aligned}y(x_{0})&amp;=y_{0},&amp;y'(x_{0})&amp;=y'_{0},&amp;y''(x_{0})&amp;=y''_{0},&amp;\ldots \end{aligned}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ee6c9efd7bc59b4f228dadec.svg" style="vertical-align: -1.005ex; width:53.209ex; height:3.176ex;"/></span></dd></dl>
+<p>For any nonzero <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle f_{n}(x)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>x</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle f_{n}(x)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle f_{n}(x)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/904b22f2ba12f1d9c6d9a831.svg" style="vertical-align: -0.838ex; width:5.497ex; height:2.843ex;"/></span>, if <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \{f_{0},f_{1},\ldots \}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mo fence="false" stretchy="false">{</mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mo>,</mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>,</mo>
+<mo>…<!-- … --></mo>
+<mo fence="false" stretchy="false">}</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \{f_{0},f_{1},\ldots \}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \{f_{0},f_{1},\ldots \}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/b27061bbf80eee8a26325fa8.svg" style="vertical-align: -0.838ex; width:11.503ex; height:2.843ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle g}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>g</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle g}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle g}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/de25dafae2415ab17318d02d.svg" style="vertical-align: -0.671ex; width:1.116ex; height:2.009ex;"/></span> are continuous on some interval containing <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle x_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>x</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle x_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle x_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d76f4aa5b3bfa01206ebfe31.svg" style="vertical-align: -0.671ex; width:2.384ex; height:2.009ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle y}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>y</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle y}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle y}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/67684e48d26ca68fb8d02ccc.svg" style="vertical-align: -0.671ex; width:1.155ex; height:2.009ex;"/></span> exists and is unique.<sup class="reference" id="cite_ref-15"><a href="#cite_note-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Related_concepts">Related concepts</h2></div>
+<ul><li>A <a class="online" href="https://en.wikipedia.org/wiki/Delay_differential_equation" title="Delay differential equation — not included offline">delay differential equation</a> (DDE) is an equation for a function of a single variable, usually called <b>time</b>, in which the derivative of the function at a certain time is given in terms of the values of the function at earlier times.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integral_equation" title="Integral equation — not included offline">Integral equations</a> may be viewed as the analog to differential equations where instead of the equation involving derivatives, the equation contains <a href="Integral.html" title="Integral">integrals</a>.</li>
+<li>An <a class="online" href="https://en.wikipedia.org/wiki/Integro-differential_equation" title="Integro-differential equation — not included offline">integro-differential equation</a> (IDE) is an equation that combines aspects of a differential equation and an integral equation.</li>
+<li>A <a class="online" href="https://en.wikipedia.org/wiki/Stochastic_differential_equation" title="Stochastic differential equation — not included offline">stochastic differential equation</a> (SDE) is an equation in which the unknown quantity is a <a class="online" href="https://en.wikipedia.org/wiki/Stochastic_process" title="Stochastic process — not included offline">stochastic process</a> and the equation involves some known stochastic processes, for example, the <a class="online" href="https://en.wikipedia.org/wiki/Wiener_process" title="Wiener process — not included offline">Wiener process</a> in the case of diffusion equations.</li>
+<li>A <a class="online" href="https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation" title="Stochastic partial differential equation — not included offline">stochastic partial differential equation</a> (SPDE) is an equation that generalizes SDEs to include space-time noise processes, with applications in <a class="online" href="https://en.wikipedia.org/wiki/Quantum_field_theory" title="Quantum field theory — not included offline">quantum field theory</a> and <a class="online" href="https://en.wikipedia.org/wiki/Statistical_mechanics" title="Statistical mechanics — not included offline">statistical mechanics</a>.</li>
+<li>An ultrametric pseudo-differential equation is an equation which contains <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/P-adic_numbers" title="P-adic numbers — not included offline">p-adic numbers</a> in an <a class="online" href="https://en.wikipedia.org/wiki/Ultrametric_space" title="Ultrametric space — not included offline">ultrametric space</a>. Mathematical models that involve ultrametric pseudo-differential equations use <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pseudo-differential_operators" title="Pseudo-differential operators — not included offline">pseudo-differential operators</a> instead of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Differential_operators" title="Differential operators — not included offline">differential operators</a>.</li>
+<li>A <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Differential_algebraic_equation" title="Differential algebraic equation — not included offline">differential algebraic equation</a> (DAE) is a differential equation comprising differential and algebraic terms, given in implicit form.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Connection_to_difference_equations">Connection to difference equations</h2></div>
+<p>Differential equations are closely related to <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Difference_equations" title="Difference equations — not included offline">difference equations</a>, in which the independent variable assumes only discrete values, and the equation relates the value of the unknown function at a point to its values at nearby points. Many numerical methods for differential equations, for example the <a class="online" href="https://en.wikipedia.org/wiki/Euler_method" title="Euler method — not included offline">Euler method</a>, involve the approximation of the solution of a differential equation by the solution of a corresponding difference equation.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Applications">Applications</h2></div>
+<p>The study of differential equations is a wide field in <a class="online" href="https://en.wikipedia.org/wiki/Pure_mathematics" title="Pure mathematics — not included offline">pure</a> and <a class="online" href="https://en.wikipedia.org/wiki/Applied_mathematics" title="Applied mathematics — not included offline">applied mathematics</a>, <a href="Physics.html" title="Physics">physics</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Engineering" title="Engineering — not included offline">engineering</a>. All of these disciplines are concerned with the properties of differential equations of various types. Pure mathematics focuses on the existence and uniqueness of solutions, while applied mathematics is concerned with finding solutions, either directly or approximately, and studying their behaviour. Differential equations play an important role in modeling virtually every physical, technical, or biological process, from celestial motion, to bridge design, to interactions between neurons. Differential equations such as those used to solve real-life problems may not have <a class="online" href="https://en.wikipedia.org/wiki/Closed-form_expression" title="Closed-form expression — not included offline">closed form</a> solutions. Instead, solutions can be approximated using <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Numerical_ordinary_differential_equations" title="Numerical ordinary differential equations — not included offline">numerical methods</a>.
+</p><p>Many fundamental laws of <a href="Physics.html" title="Physics">physics</a> and <a href="Chemistry.html" title="Chemistry">chemistry</a> can be formulated as differential equations. In <a href="Biology.html" title="Biology">biology</a> and <a href="Economics.html" title="Economics">economics</a>, differential equations are used to <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Mathematical_modelling" title="Mathematical modelling — not included offline">model</a> the behavior of <a class="online" href="https://en.wikipedia.org/wiki/Complex_system" title="Complex system — not included offline">complex systems</a>. The mathematical theory of differential equations first developed together with the sciences where the equations had originated and where the results found application. However, diverse problems, sometimes originating in quite distinct scientific fields, may give rise to identical differential equations. When this happens, mathematical theory behind the equations can be viewed as a unifying principle behind diverse phenomena. As an example, consider the propagation of light and sound in the atmosphere, and of waves on the surface of a pond. All of them may be described by the same second-order <a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">partial differential equation</a>, the <a class="online" href="https://en.wikipedia.org/wiki/Wave_equation" title="Wave equation — not included offline">wave equation</a>, which allows us to think of light and sound as forms of waves, much like familiar waves in the water. Conduction of heat, the theory of which was developed by <a class="online" href="https://en.wikipedia.org/wiki/Joseph_Fourier" title="Joseph Fourier — not included offline">Joseph Fourier</a>, is governed by another second-order partial differential equation, the <a class="online" href="https://en.wikipedia.org/wiki/Heat_equation" title="Heat equation — not included offline">heat equation</a>. It turns out that many <a class="online" href="https://en.wikipedia.org/wiki/Diffusion" title="Diffusion — not included offline">diffusion</a> processes, while seemingly different, are described by the same equation.
+</p><p>The number of differential equations that have received a name, in various scientific areas, demonstrates the importance of the topic. See <a class="online" href="https://en.wikipedia.org/wiki/List_of_named_differential_equations" title="List of named differential equations — not included offline">List of named differential equations</a>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Software">Software</h2></div>
+<p>Some <a class="online" href="https://en.wikipedia.org/wiki/Computer_algebra_system" title="Computer algebra system — not included offline">CAS</a> software can solve differential equations. These are the commands used in the leading programs:
+</p>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Maple_(software)" title="Maple (software) — not included offline">Maple</a>:<sup class="reference" id="cite_ref-16"><a href="#cite_note-16"><span class="cite-bracket">[</span>16<span class="cite-bracket">]</span></a></sup> <code>dsolve</code></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wolfram_Mathematica" title="Wolfram Mathematica — not included offline">Mathematica</a>:<sup class="reference" id="cite_ref-17"><a href="#cite_note-17"><span class="cite-bracket">[</span>17<span class="cite-bracket">]</span></a></sup> <code>DSolve[]</code></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Maxima_(software)" title="Maxima (software) — not included offline">Maxima</a>:<sup class="reference" id="cite_ref-18"><a href="#cite_note-18"><span class="cite-bracket">[</span>18<span class="cite-bracket">]</span></a></sup> <code>ode2(equation, y, x)</code></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SageMath" title="SageMath — not included offline">SageMath</a>:<sup class="reference" id="cite_ref-19"><a href="#cite_note-19"><span class="cite-bracket">[</span>19<span class="cite-bracket">]</span></a></sup> <code>desolve()</code></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SymPy" title="SymPy — not included offline">SymPy</a>:<sup class="reference" id="cite_ref-20"><a href="#cite_note-20"><span class="cite-bracket">[</span>20<span class="cite-bracket">]</span></a></sup> <code>sympy.solvers.ode.dsolve(equation)</code></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Xcas" title="Xcas — not included offline">Xcas</a>:<sup class="reference" id="cite_ref-21"><a href="#cite_note-21"><span class="cite-bracket">[</span>21<span class="cite-bracket">]</span></a></sup> <code>desolve(y'=k*y,y)</code></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1184024115">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .div-col{margin-top:0.3em;column-width:30em}.mw-parser-output .div-col-small{font-size:90%}.mw-parser-output .div-col-rules{column-rule:1px solid #aaa}.mw-parser-output .div-col dl,.mw-parser-output .div-col ol,.mw-parser-output .div-col ul{margin-top:0}.mw-parser-output .div-col li,.mw-parser-output .div-col dd{page-break-inside:avoid;break-inside:avoid-column}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="div-col" style="column-width: 22em;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Exact_differential_equation" title="Exact differential equation — not included offline">Exact differential equation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Functional_differential_equation" title="Functional differential equation — not included offline">Functional differential equation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Initial_condition" title="Initial condition — not included offline">Initial condition</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Integral_equations" title="Integral equations — not included offline">Integral equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Numerical_methods_for_ordinary_differential_equations" title="Numerical methods for ordinary differential equations — not included offline">Numerical methods for ordinary differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Numerical_methods_for_partial_differential_equations" title="Numerical methods for partial differential equations — not included offline">Numerical methods for partial differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem" title="Picard–Lindelöf theorem — not included offline">Picard–Lindelöf theorem</a> on existence and uniqueness of solutions</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Recurrence_relation" title="Recurrence relation — not included offline">Recurrence relation</a>, also known as 'difference equation'</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Abstract_differential_equation" title="Abstract differential equation — not included offline">Abstract differential equation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/System_of_differential_equations" title="System of differential equations — not included offline">System of differential equations</a></li></ul>
+</div>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="mw-references-wrap mw-references-columns" style="column-width: calc( 0.9 * 30em );"><ol class="references">
+<li id="cite_note-Zill2012-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-Zill2012_1-0">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation book cs1" id="CITEREFDennis_G._Zill2012">Dennis G. Zill (15 March 2012). <a class="external text online" href="https://books.google.com/books?id=pasKAAAAQBAJ&amp;q=%22ordinary+differential%22" rel="nofollow"><i>A First Course in Differential Equations with Modeling Applications</i></a>. Cengage Learning. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-1-285-40110-2</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=A+First+Course+in+Differential+Equations+with+Modeling+Applications&amp;rft.pub=Cengage+Learning&amp;rft.date=2012-03-15&amp;rft.isbn=978-1-285-40110-2&amp;rft.au=Dennis+G.+Zill&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DpasKAAAAQBAJ%26q%3D%2522ordinary%2Bdifferential%2522&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text">Newton, Isaac. (c.1671). Methodus Fluxionum et Serierum Infinitarum (The Method of Fluxions and Infinite Series), published in 1736 [Opuscula, 1744, Vol. I. p. 66].</span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFBernoulli1695"><a class="online" href="https://en.wikipedia.org/wiki/Jacob_Bernoulli" title="Jacob Bernoulli — not included offline">Bernoulli, Jacob</a> (1695), "Explicationes, Annotationes &amp; Additiones ad ea, quae in Actis sup. de Curva Elastica, Isochrona Paracentrica, &amp; Velaria, hinc inde memorata, &amp; paratim controversa legundur; ubi de Linea mediarum directionum, alliisque novis", <i><a class="online" href="https://en.wikipedia.org/wiki/Acta_Eruditorum" title="Acta Eruditorum — not included offline">Acta Eruditorum</a></i></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Acta+Eruditorum&amp;rft.atitle=Explicationes%2C+Annotationes+%26+Additiones+ad+ea%2C+quae+in+Actis+sup.+de+Curva+Elastica%2C+Isochrona+Paracentrica%2C+%26+Velaria%2C+hinc+inde+memorata%2C+%26+paratim+controversa+legundur%3B+ubi+de+Linea+mediarum+directionum%2C+alliisque+novis&amp;rft.date=1695&amp;rft.aulast=Bernoulli&amp;rft.aufirst=Jacob&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFHairerNørsettWanner1993">Hairer, Ernst; Nørsett, Syvert Paul; Wanner, Gerhard (1993), <i>Solving ordinary differential equations I: Nonstiff problems</i>, Berlin, New York: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Springer-Verlag" title="Springer-Verlag — not included offline">Springer-Verlag</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-3-540-56670-0</bdi></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Solving+ordinary+differential+equations+I%3A+Nonstiff+problems&amp;rft.place=Berlin%2C+New+York&amp;rft.pub=Springer-Verlag&amp;rft.date=1993&amp;rft.isbn=978-3-540-56670-0&amp;rft.aulast=Hairer&amp;rft.aufirst=Ernst&amp;rft.au=N%C3%B8rsett%2C+Syvert+Paul&amp;rft.au=Wanner%2C+Gerhard&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFFrasier1983">Frasier, Craig (July 1983). <a class="external text online" href="http://homes.chass.utoronto.ca/~cfraser/vibration.pdf" rel="nofollow">"Review of <i>The evolution of dynamics, vibration theory from 1687 to 1742</i>, by John T. Cannon and Sigalia Dostrovsky"</a> <span class="cs1-format">(PDF)</span>. <i>Bulletin of the American Mathematical Society</i>. New Series. <b>9</b> (1).</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Bulletin+of+the+American+Mathematical+Society&amp;rft.atitle=Review+of+The+evolution+of+dynamics%2C+vibration+theory+from+1687+to+1742%2C+by+John+T.+Cannon+and+Sigalia+Dostrovsky&amp;rft.volume=9&amp;rft.issue=1&amp;rft.date=1983-07&amp;rft.aulast=Frasier&amp;rft.aufirst=Craig&amp;rft_id=http%3A%2F%2Fhomes.chass.utoronto.ca%2F~cfraser%2Fvibration.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFWheelerCrummett1987">Wheeler, Gerard F.; Crummett, William P. (1987). "The Vibrating String Controversy". <i><a class="online" href="https://en.wikipedia.org/wiki/American_Journal_of_Physics" title="American Journal of Physics — not included offline">Am. J. Phys.</a></i> <b>55</b> (1): <span class="nowrap">33–</span>37. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/1987AmJPh..55...33W" rel="nofollow">1987AmJPh..55...33W</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1119%2F1.15311" rel="nofollow">10.1119/1.15311</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Am.+J.+Phys.&amp;rft.atitle=The+Vibrating+String+Controversy&amp;rft.volume=55&amp;rft.issue=1&amp;rft.pages=33-37&amp;rft.date=1987&amp;rft_id=info%3Adoi%2F10.1119%2F1.15311&amp;rft_id=info%3Abibcode%2F1987AmJPh..55...33W&amp;rft.aulast=Wheeler&amp;rft.aufirst=Gerard+F.&amp;rft.au=Crummett%2C+William+P.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text">For a special collection of the 9 groundbreaking papers by the three authors, see <a class="external text online" href="http://www.lynge.com/item.php?bookid=38975&amp;s_currency=EUR&amp;c_sourcepage=" rel="nofollow">First Appearance of the wave equation: D'Alembert, Leonhard Euler, Daniel Bernoulli. - the controversy about vibrating strings</a> <a class="external text online" href="https://web.archive.org/web/20200209023122/http://www.lynge.com/item.php?bookid=38975&amp;s_currency=EUR&amp;c_sourcepage=" rel="nofollow">Archived</a> 2020-02-09 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> (retrieved 13 Nov 2012). Herman HJ Lynge and Son.</span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text">For Lagrange's contributions to the acoustic wave equation, consult <a class="external text online" href="https://books.google.com/books?id=D8GqhULfKfAC&amp;pg=PA18" rel="nofollow">Acoustics: An Introduction to Its Physical Principles and Applications</a> Allan D. Pierce, Acoustical Soc of America, 1989; page 18.(retrieved 9 Dec 2012)</span>
+</li>
+<li id="cite_note-Speiser-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-Speiser_9-0">^</a></b></span> <span class="reference-text">Speiser, David. <i><a class="external text online" href="https://books.google.com/books?id=9uf97reZZCUC&amp;pg=PA191" rel="nofollow">Discovering the Principles of Mechanics 1600-1800</a></i>, p. 191 (Basel: Birkhäuser, 2008).</span>
+</li>
+<li id="cite_note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><cite class="citation book cs1 cs1-prop-foreign-lang-source" id="CITEREFFourier1822">Fourier, Joseph (1822). <a class="external text online" href="https://archive.org/details/bub_gb_TDQJAAAAIAAJ" rel="nofollow"><i>Théorie analytique de la chaleur</i></a> (in French). Paris: Firmin Didot Père et Fils. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/OCLC_(identifier)" title="OCLC (identifier) — not included offline">OCLC</a> <a class="external text online" href="https://search.worldcat.org/oclc/2688081" rel="nofollow">2688081</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Th%C3%A9orie+analytique+de+la+chaleur&amp;rft.place=Paris&amp;rft.pub=Firmin+Didot+P%C3%A8re+et+Fils&amp;rft.date=1822&amp;rft_id=info%3Aoclcnum%2F2688081&amp;rft.aulast=Fourier&amp;rft.aufirst=Joseph&amp;rft_id=https%3A%2F%2Farchive.org%2Fdetails%2Fbub_gb_TDQJAAAAIAAJ&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFBoyceDiPrima1967">Boyce, William E.; DiPrima, Richard C. (1967). <i>Elementary Differential Equations and Boundary Value Problems</i> (4th ed.). John Wiley &amp; Sons. p. 3.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Elementary+Differential+Equations+and+Boundary+Value+Problems&amp;rft.pages=3&amp;rft.edition=4th&amp;rft.pub=John+Wiley+%26+Sons&amp;rft.date=1967&amp;rft.aulast=Boyce&amp;rft.aufirst=William+E.&amp;rft.au=DiPrima%2C+Richard+C.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-12">^</a></b></span> <span class="reference-text"><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Eric_W_Weisstein" title="Eric W Weisstein — not included offline">Weisstein, Eric W</a>. "Ordinary Differential Equation Order." From <a class="online" href="https://en.wikipedia.org/wiki/MathWorld" title="MathWorld — not included offline">MathWorld</a>--A Wolfram Web Resource. <a class="external free online" href="http://mathworld.wolfram.com/OrdinaryDifferentialEquationOrder.html" rel="nofollow">http://mathworld.wolfram.com/OrdinaryDifferentialEquationOrder.html</a></span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20160401070512/http://www.kshitij-iitjee.com/Maths/Differential-Equations/order-and-degree-of-a-differential-equation.aspx" rel="nofollow">Order and degree of a differential equation</a>, accessed Dec 2015.</span>
+</li>
+<li id="cite_note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFElias_Loomis1887">Elias Loomis (1887). <a class="external text online" href="https://books.google.com/books?id=DTI4AQAAMAAJ" rel="nofollow"><i>Elements of the Differential and Integral Calculus</i></a> (revised ed.). Harper &amp; Bros. p. 247.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Elements+of+the+Differential+and+Integral+Calculus&amp;rft.pages=247&amp;rft.edition=revised&amp;rft.pub=Harper+%26+Bros.&amp;rft.date=1887&amp;rft.au=Elias+Loomis&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DDTI4AQAAMAAJ&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span> <a class="external text online" href="https://books.google.com/books?id=DTI4AQAAMAAJ&amp;pg=PA247" rel="nofollow">Extract of page 247</a></span>
+</li>
+<li id="cite_note-15"><span class="mw-cite-backlink"><b><a href="#cite_ref-15">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFZill2001">Zill, Dennis G. (2001). <i>A First Course in Differential Equations</i> (5th ed.). Brooks/Cole. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0-534-37388-7</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=A+First+Course+in+Differential+Equations&amp;rft.edition=5th&amp;rft.pub=Brooks%2FCole&amp;rft.date=2001&amp;rft.isbn=0-534-37388-7&amp;rft.aulast=Zill&amp;rft.aufirst=Dennis+G.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.maplesoft.com/support/help/Maple/view.aspx?path=dsolve" rel="nofollow">"dsolve - Maple Programming Help"</a>. <i>www.maplesoft.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2020-05-09</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.maplesoft.com&amp;rft.atitle=dsolve+-+Maple+Programming+Help&amp;rft_id=https%3A%2F%2Fwww.maplesoft.com%2Fsupport%2Fhelp%2FMaple%2Fview.aspx%3Fpath%3Ddsolve&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://reference.wolfram.com/language/ref/DSolve.html" rel="nofollow">"DSolve - Wolfram Language Documentation"</a>. <i>www.wolfram.com</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2020-06-28</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.wolfram.com&amp;rft.atitle=DSolve+-+Wolfram+Language+Documentation&amp;rft_id=https%3A%2F%2Freference.wolfram.com%2Flanguage%2Fref%2FDSolve.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-18"><span class="mw-cite-backlink"><b><a href="#cite_ref-18">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFSchelter"><a class="online" href="https://en.wikipedia.org/wiki/Bill_Schelter" title="Bill Schelter — not included offline">Schelter, William F.</a> Gaertner, Boris (ed.). <a class="external text online" href="https://maxima.sourceforge.io/docs/tutorial/en/gaertner-tutorial-revision/Pages/ODE0001.htm" rel="nofollow">"Differential Equations - Symbolic Solutions"</a>. <i>The Computer Algebra Program Maxima - a Tutorial (in Maxima documentation on <a class="online" href="https://en.wikipedia.org/wiki/SourceForge" title="SourceForge — not included offline">SourceForge</a>)</i>. <a class="external text online" href="https://web.archive.org/web/20221004221208/https://maxima.sourceforge.io/docs/tutorial/en/gaertner-tutorial-revision/Pages/ODE0001.htm" rel="nofollow">Archived</a> from the original on 2022-10-04.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=The+Computer+Algebra+Program+Maxima+-+a+Tutorial+%28in+Maxima+documentation+on+SourceForge%29&amp;rft.atitle=Differential+Equations+-+Symbolic+Solutions&amp;rft.aulast=Schelter&amp;rft.aufirst=William+F.&amp;rft_id=https%3A%2F%2Fmaxima.sourceforge.io%2Fdocs%2Ftutorial%2Fen%2Fgaertner-tutorial-revision%2FPages%2FODE0001.htm&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-19"><span class="mw-cite-backlink"><b><a href="#cite_ref-19">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://doc.sagemath.org/html/en/tutorial/tour_algebra.html" rel="nofollow">"Basic Algebra and Calculus — Sage Tutorial v9.0"</a>. <i>doc.sagemath.org</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2020-05-09</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=doc.sagemath.org&amp;rft.atitle=Basic+Algebra+and+Calculus+%E2%80%94+Sage+Tutorial+v9.0&amp;rft_id=http%3A%2F%2Fdoc.sagemath.org%2Fhtml%2Fen%2Ftutorial%2Ftour_algebra.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-20"><span class="mw-cite-backlink"><b><a href="#cite_ref-20">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://docs.sympy.org/latest/modules/solvers/ode.html" rel="nofollow">"ODE"</a>. <i>SymPy 1.11 documentation</i>. 2022-08-22. <a class="external text online" href="https://web.archive.org/web/20220926154502/https://docs.sympy.org/latest/modules/solvers/ode.html" rel="nofollow">Archived</a> from the original on 2022-09-26.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=SymPy+1.11+documentation&amp;rft.atitle=ODE&amp;rft.date=2022-08-22&amp;rft_id=https%3A%2F%2Fdocs.sympy.org%2Flatest%2Fmodules%2Fsolvers%2Fode.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+<li id="cite_note-21"><span class="mw-cite-backlink"><b><a href="#cite_ref-21">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www-fourier.ujf-grenoble.fr/~parisse/giac/cascmd_en.pdf" rel="nofollow">"Symbolic algebra and Mathematics with Xcas"</a> <span class="cs1-format">(PDF)</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Symbolic+algebra+and+Mathematics+with+Xcas&amp;rft_id=http%3A%2F%2Fwww-fourier.ujf-grenoble.fr%2F~parisse%2Fgiac%2Fcascmd_en.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></span>
+</li>
+</ol></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation book cs1" id="CITEREFAbbottNeill2003">Abbott, P.; Neill, Hugh (2003). <a class="external text online" href="http://archive.org/details/calculus0000abbo" rel="nofollow"><i>Calculus</i></a>. London; Chicago: Hodder &amp; Stoughton Educational; <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Contemporary_Books" title="Contemporary Books — not included offline">Contemporary Books</a>. pp. <span class="nowrap">266–</span>277. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-07-142128-7</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Calculus&amp;rft.place=London%3B+Chicago&amp;rft.pages=266-277&amp;rft.pub=Hodder+%26+Stoughton+Educational%3B+Contemporary+Books&amp;rft.date=2003&amp;rft.isbn=978-0-07-142128-7&amp;rft.aulast=Abbott&amp;rft.aufirst=P.&amp;rft.au=Neill%2C+Hugh&amp;rft_id=http%3A%2F%2Farchive.org%2Fdetails%2Fcalculus0000abbo&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFBlanchard2006">Blanchard, Paul (2006). <a class="external text online" href="http://archive.org/details/studentsolutions0000blan" rel="nofollow"><i>Student Solutions Manual for Blanchard, Devaney, and Hall's Differential Equations</i></a> (3rd ed.). Belmont, CA: Brooks/Cole Thomson Learning. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-495-01461-4</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Student+Solutions+Manual+for+Blanchard%2C+Devaney%2C+and+Hall%27s+Differential+Equations&amp;rft.place=Belmont%2C+CA&amp;rft.edition=3rd&amp;rft.pub=Brooks%2FCole+Thomson+Learning&amp;rft.date=2006&amp;rft.isbn=978-0-495-01461-4&amp;rft.aulast=Blanchard&amp;rft.aufirst=Paul&amp;rft_id=http%3A%2F%2Farchive.org%2Fdetails%2Fstudentsolutions0000blan&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFBoyceDiPrimaMeade2017">Boyce, William E.; <a class="online" href="https://en.wikipedia.org/wiki/Richard_DiPrima" title="Richard DiPrima — not included offline">DiPrima, Richard C.</a>; Meade, Douglas B. (2017). <a class="external text online" href="https://books.google.com/books?id=SyaVDwAAQBAJ" rel="nofollow"><i>Elementary Differential Equations and Boundary Value Problems</i></a> (11th ed.). Hoboken, NJ: John Wiley &amp; Sons. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-1-119-44376-6</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Elementary+Differential+Equations+and+Boundary+Value+Problems&amp;rft.place=Hoboken%2C+NJ&amp;rft.edition=11th&amp;rft.pub=John+Wiley+%26+Sons&amp;rft.date=2017&amp;rft.isbn=978-1-119-44376-6&amp;rft.aulast=Boyce&amp;rft.aufirst=William+E.&amp;rft.au=DiPrima%2C+Richard+C.&amp;rft.au=Meade%2C+Douglas+B.&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DSyaVDwAAQBAJ&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFCoddingtonLevinson1955"><a class="online" href="https://en.wikipedia.org/wiki/Earl_A._Coddington" title="Earl A. Coddington — not included offline">Coddington, E. A.</a>; <a class="online" href="https://en.wikipedia.org/wiki/Norman_Levinson" title="Norman Levinson — not included offline">Levinson, N.</a> (1955). <span class="id-lock-registration" title="Free registration required"><a class="external text online" href="https://archive.org/details/theoryofordinary00codd" rel="nofollow"><i>Theory of Ordinary Differential Equations</i></a></span>. New York: McGraw-Hill.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Theory+of+Ordinary+Differential+Equations&amp;rft.place=New+York&amp;rft.pub=McGraw-Hill&amp;rft.date=1955&amp;rft.aulast=Coddington&amp;rft.aufirst=E.+A.&amp;rft.au=Levinson%2C+N.&amp;rft_id=https%3A%2F%2Farchive.org%2Fdetails%2Ftheoryofordinary00codd&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFInce1956">Ince, E. L. (1956). <i>Ordinary Differential Equations</i>. New York: Dover.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Ordinary+Differential+Equations&amp;rft.place=New+York&amp;rft.pub=Dover&amp;rft.date=1956&amp;rft.aulast=Ince&amp;rft.aufirst=E.+L.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFJohnson1913">Johnson, W. (1913). <a class="external text online" href="http://www.hti.umich.edu/cgi/b/bib/bibperm?q1=abv5010.0001.001" rel="nofollow"><i>A Treatise on Ordinary and Partial Differential Equations</i></a>. John Wiley and Sons.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=A+Treatise+on+Ordinary+and+Partial+Differential+Equations&amp;rft.pub=John+Wiley+and+Sons&amp;rft.date=1913&amp;rft.aulast=Johnson&amp;rft.aufirst=W.&amp;rft_id=http%3A%2F%2Fwww.hti.umich.edu%2Fcgi%2Fb%2Fbib%2Fbibperm%3Fq1%3Dabv5010.0001.001&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span> In <a class="external text online" href="http://hti.umich.edu/u/umhistmath/" rel="nofollow">University of Michigan Historical Math Collection</a></li>
+<li><cite class="citation book cs1" id="CITEREFPolyaninZaitsev2003">Polyanin, A. D.; Zaitsev, V. F. (2003). <a class="external text online" href="https://books.google.com/books?id=eB7NBQAAQBAJ" rel="nofollow"><i>Handbook of Exact Solutions for Ordinary Differential Equations</i></a> (2nd ed.). Boca Raton: Chapman &amp; Hall/CRC Press. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>1-58488-297-2</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Handbook+of+Exact+Solutions+for+Ordinary+Differential+Equations&amp;rft.place=Boca+Raton&amp;rft.edition=2nd&amp;rft.pub=Chapman+%26+Hall%2FCRC+Press&amp;rft.date=2003&amp;rft.isbn=1-58488-297-2&amp;rft.aulast=Polyanin&amp;rft.aufirst=A.+D.&amp;rft.au=Zaitsev%2C+V.+F.&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DeB7NBQAAQBAJ&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFPorter1978">Porter, Ronald I. (1978). "XIX Differential Equations". <a class="external text online" href="https://archive.org/details/furtherelementar0000port" rel="nofollow"><i>Further elementary analysis</i></a> (4th ed.). London: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bell_%26_Hyman,_Ltd." title="Bell &amp; Hyman, Ltd. — not included offline">Bell &amp; Hyman</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-7135-1594-7</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=XIX+Differential+Equations&amp;rft.btitle=Further+elementary+analysis&amp;rft.place=London&amp;rft.edition=4th&amp;rft.pub=Bell+%26+Hyman&amp;rft.date=1978&amp;rft.isbn=978-0-7135-1594-7&amp;rft.aulast=Porter&amp;rft.aufirst=Ronald+I.&amp;rft_id=https%3A%2F%2Farchive.org%2Fdetails%2Ffurtherelementar0000port&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFTeschl2012"><a class="online" href="https://en.wikipedia.org/wiki/Gerald_Teschl" title="Gerald Teschl — not included offline">Teschl, Gerald</a> (2012). <a class="external text online" href="https://www.mat.univie.ac.at/~gerald/ftp/book-ode/" rel="nofollow"><i>Ordinary Differential Equations and Dynamical Systems</i></a>. Providence, RI: <a class="online" href="https://en.wikipedia.org/wiki/American_Mathematical_Society" title="American Mathematical Society — not included offline">American Mathematical Society</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-8218-8328-0</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Ordinary+Differential+Equations+and+Dynamical+Systems&amp;rft.place=Providence%2C+RI&amp;rft.pub=American+Mathematical+Society&amp;rft.date=2012&amp;rft.isbn=978-0-8218-8328-0&amp;rft.aulast=Teschl&amp;rft.aufirst=Gerald&amp;rft_id=https%3A%2F%2Fwww.mat.univie.ac.at%2F~gerald%2Fftp%2Fbook-ode%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li>
+<li><cite class="citation book cs1" id="CITEREFZwillinger2014">Zwillinger, Daniel (2014). <a class="external text online" href="https://books.google.com/books?id=n7TiBQAAQBAJ&amp;q=%22Handbook+of+Differential+Equations%22" rel="nofollow"><i>Handbook of Differential Equations</i></a> (2nd ed.). Burlington: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Elsevier_Science" title="Elsevier Science — not included offline">Elsevier Science</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-1-4832-6396-0</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Handbook+of+Differential+Equations&amp;rft.place=Burlington&amp;rft.edition=2nd&amp;rft.pub=Elsevier+Science&amp;rft.date=2014&amp;rft.isbn=978-1-4832-6396-0&amp;rft.aulast=Zwillinger&amp;rft.aufirst=Daniel&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3Dn7TiBQAAQBAJ%26q%3D%2522Handbook%2Bof%2BDifferential%2BEquations%2522&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ADifferential+equation"></span></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1314755338">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .side-box{margin:4px 0;box-sizing:border-box;border:1px solid #aaa;font-size:88%;line-height:1.25em;background-color:var(--background-color-interactive-subtle,#f8f9fa);color:inherit;display:flow-root}.mw-parser-output .infobox .side-box{font-size:100%}.mw-parser-output .side-box-abovebelow,.mw-parser-output .side-box-text{padding:0.25em 0.9em}.mw-parser-output .side-box-image{padding:2px 0 2px 0.9em;text-align:center}.mw-parser-output .side-box-imageright{padding:2px 0.9em 2px 0;text-align:center}@media(min-width:500px){.mw-parser-output .side-box-flex{display:flex;align-items:center}.mw-parser-output .side-box-text{flex:1;min-width:0}}@media(min-width:640px){.mw-parser-output .side-box{width:238px}.mw-parser-output .side-box-right{clear:right;float:right;margin-left:1em}.mw-parser-output .side-box-left{margin-right:1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1311551236">
+/* start https://en.wikipedia.org/ */
+
+
+@media print{body.ns-0 .mw-parser-output .sistersitebox{display:none!important}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="side-box side-box-right sistersitebox">
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"><span></span></span></div>
+<div class="side-box-text plainlist">Wikiquote has quotations related to <i><b><a class="extiw external online" href="https://en.wikiquote.org/wiki/Special:Search/Differential_equation" title="q:Special:Search/Differential equation">Differential equation</a></b></i>.</div></div>
+</div>
+<div class="side-box side-box-right sistersitebox">
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Wikibooks has a book on the topic of: <i><b><a class="extiw external online" href="https://en.wikibooks.org/wiki/Ordinary_Differential_Equations" title="wikibooks:Ordinary Differential Equations">Ordinary Differential Equations</a></b></i></div></div>
+</div>
+<div class="side-box side-box-right sistersitebox">
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Wikiversity has learning resources about <i><b><a class="extiw external online" href="https://en.wikiversity.org/wiki/Differential_equations" title="v:Differential equations">Differential equations</a></b></i></div></div>
+</div>
+<div class="side-box side-box-right sistersitebox">
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist"><a class="online" href="https://en.wikipedia.org/wiki/Wikisource" title="Wikisource — not included offline">Wikisource</a> has the text of the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica_Eleventh_Edition" title="Encyclopædia Britannica Eleventh Edition — not included offline">1911 <i>Encyclopædia Britannica</i></a> article "<span style="font-weight:bold;"><a class="extiw external online" href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Differential_Equation" title="wikisource:1911 Encyclopædia Britannica/Differential Equation">Differential Equation</a></span>".</div></div>
+</div>
+<ul><li><style data-mw-deduplicate="TemplateStyles:r1316373843">
+/* start https://en.wikipedia.org/ */
+
+
+@media screen{html.skin-theme-clientpref-night .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="noviewer sister-inline-image" typeof="mw:File"></span> Media related to <a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Differential_equations" title="commons:Category:Differential equations">Differential equations</a> at Wikimedia Commons</li>
+<li><a class="external text online" href="http://ocw.mit.edu/courses/mathematics/18-03-differential-equations-spring-2010/video-lectures/" rel="nofollow">Lectures on Differential Equations</a> <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MIT" title="MIT — not included offline">MIT</a> Open CourseWare Videos</li>
+<li><a class="external text online" href="http://tutorial.math.lamar.edu/classes/de/de.aspx" rel="nofollow">Online Notes / Differential Equations</a> Paul Dawkins, <a class="online" href="https://en.wikipedia.org/wiki/Lamar_University" title="Lamar University — not included offline">Lamar University</a></li>
+<li><a class="external text online" href="http://www.sosmath.com/diffeq/diffeq.html" rel="nofollow">Differential Equations</a>, S.O.S. Mathematics</li>
+<li><a class="external text online" href="http://www.fioravante.patrone.name/mat/u-u/en/differential_equations_intro.htm" rel="nofollow">Introduction to modeling via differential equations</a> Introduction to modeling by means of differential equations, with critical remarks.</li>
+<li><a class="external text online" href="http://user.mendelu.cz/marik/maw/index.php?lang=en&amp;form=ode" rel="nofollow">Mathematical Assistant on Web</a> Symbolic ODE tool, using <a class="online" href="https://en.wikipedia.org/wiki/Maxima_(software)" title="Maxima (software) — not included offline">Maxima</a></li>
+<li><a class="external text online" href="http://eqworld.ipmnet.ru/en/solutions/ode.htm" rel="nofollow">Exact Solutions of Ordinary Differential Equations</a></li>
+<li><a class="external text online" href="http://www.hedengren.net/research/models.htm" rel="nofollow">Collection of ODE and DAE models of physical systems</a> <a class="external text online" href="https://web.archive.org/web/20081219003453/http://www.hedengren.net/research/models.htm" rel="nofollow">Archived</a> 2008-12-19 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> MATLAB models</li>
+<li><a class="external text online" href="http://www.jirka.org/diffyqs/" rel="nofollow">Notes on Diffy Qs: Differential Equations for Engineers</a> An introductory textbook on differential equations by Jiri Lebl of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/UIUC" title="UIUC — not included offline">UIUC</a></li>
+<li><a class="external text online" href="http://www.khanacademy.org/math/differential-equations" rel="nofollow">Khan Academy Video playlist on differential equations </a> Topics covered in a first year course in differential equations.</li>
+<li><a class="external text online" href="https://web.archive.org/web/20130607120716/http://math.rareinfos.com/category/courses/solutions-differential-equations/homogeneous-linear-systems/" rel="nofollow">MathDiscuss Video playlist on differential equations </a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Major_mathematics_areas3660" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible mw-collapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Major_mathematics_areas3660" style="font-size:114%;margin:0 4em">Major <a class="online" href="https://en.wikipedia.org/wiki/Mathematics" title="Mathematics — not included offline">mathematics</a> areas</div></th></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/History_of_mathematics" title="History of mathematics — not included offline">History</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Timeline_of_mathematics" title="Timeline of mathematics — not included offline">Timeline</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Future_of_mathematics" title="Future of mathematics — not included offline">Future</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lists_of_mathematics_topics" title="Lists of mathematics topics — not included offline">Lists</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Glossary_of_mathematical_symbols" title="Glossary of mathematical symbols — not included offline">Glossary</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Foundations_of_mathematics" title="Foundations of mathematics — not included offline">Foundations</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Category_theory" title="Category theory — not included offline">Category theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_theory" title="Information theory — not included offline">Information theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_logic" title="Mathematical logic — not included offline">Mathematical logic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Philosophy_of_mathematics" title="Philosophy of mathematics — not included offline">Philosophy of mathematics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Set_theory" title="Set theory — not included offline">Set theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Type_theory" title="Type theory — not included offline">Type theory</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Algebra.html" title="Algebra">Algebra</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Abstract_algebra" title="Abstract algebra — not included offline">Abstract</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Boolean_algebra" title="Boolean algebra — not included offline">Boolean</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Clifford_algebra" title="Clifford algebra — not included offline">Clifford</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Commutative_algebra" title="Commutative algebra — not included offline">Commutative</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Elementary_algebra" title="Elementary algebra — not included offline">Elementary</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Field_(mathematics)" title="Field (mathematics) — not included offline">Field theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Group_theory" title="Group theory — not included offline">Group theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Homological_algebra" title="Homological algebra — not included offline">Homological</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lie_algebra" title="Lie algebra — not included offline">Lie</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_algebra" title="Linear algebra — not included offline">Linear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multilinear_algebra" title="Multilinear algebra — not included offline">Multilinear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ring_theory" title="Ring theory — not included offline">Ring theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Universal_algebra" title="Universal algebra — not included offline">Universal</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_analysis" title="Mathematical analysis — not included offline">Analysis</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Calculus.html" title="Calculus">Calculus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Real_analysis" title="Real analysis — not included offline">Real analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Complex_analysis" title="Complex analysis — not included offline">Complex analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hypercomplex_analysis" title="Hypercomplex analysis — not included offline">Hypercomplex analysis</a></li>
+<li><a class="mw-selflink selflink">Differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Functional_analysis" title="Functional analysis — not included offline">Functional analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Harmonic_analysis" title="Harmonic analysis — not included offline">Harmonic analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Measure_(mathematics)" title="Measure (mathematics) — not included offline">Measure theory</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Discrete_mathematics" title="Discrete mathematics — not included offline">Discrete</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Combinatorics" title="Combinatorics — not included offline">Combinatorics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Discrete_geometry" title="Discrete geometry — not included offline">Discrete geometry</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Graph_theory" title="Graph theory — not included offline">Graph theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Matroid" title="Matroid — not included offline">Matroid theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Order_theory" title="Order theory — not included offline">Order theory</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Geometry.html" title="Geometry">Geometry</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Algebraic_geometry" title="Algebraic geometry — not included offline">Algebraic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Affine_geometry" title="Affine geometry — not included offline">Affine</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Analytic_geometry" title="Analytic geometry — not included offline">Analytic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Arithmetic_geometry" title="Arithmetic geometry — not included offline">Arithmetic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Complex_geometry" title="Complex geometry — not included offline">Complex</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computational_geometry" title="Computational geometry — not included offline">Computational</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Convex_geometry" title="Convex geometry — not included offline">Convex</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential_geometry" title="Differential geometry — not included offline">Differential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Discrete_geometry" title="Discrete geometry — not included offline">Discrete</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Euclidean_geometry" title="Euclidean geometry — not included offline">Euclidean</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_geometry" title="Finite geometry — not included offline">Finite</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Information_geometry" title="Information geometry — not included offline">Information</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Projective_geometry" title="Projective geometry — not included offline">Projective</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Number_theory" title="Number theory — not included offline">Number theory</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Algebraic_number_theory" title="Algebraic number theory — not included offline">Algebraic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Analytic_number_theory" title="Analytic number theory — not included offline">Analytic</a></li>
+<li><a href="Arithmetic.html" title="Arithmetic">Arithmetic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Diophantine_geometry" title="Diophantine geometry — not included offline">Diophantine geometry</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Topology" title="Topology — not included offline">Topology</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/General_topology" title="General topology — not included offline">General</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Algebraic_topology" title="Algebraic topology — not included offline">Algebraic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential_topology" title="Differential topology — not included offline">Differential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Geometric_topology" title="Geometric topology — not included offline">Geometric</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Homotopy_theory" title="Homotopy theory — not included offline">Homotopy theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Knot_theory" title="Knot theory — not included offline">Knot theory</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Applied_mathematics" title="Applied mathematics — not included offline">Applied</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Engineering_mathematics" title="Engineering mathematics — not included offline">Engineering mathematics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_and_theoretical_biology" title="Mathematical and theoretical biology — not included offline">Mathematical biology</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_chemistry" title="Mathematical chemistry — not included offline">Mathematical chemistry</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_economics" title="Mathematical economics — not included offline">Mathematical economics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_finance" title="Mathematical finance — not included offline">Mathematical finance</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Mathematical_geology" title="Mathematical geology — not included offline">Mathematical geology</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_linguistics" title="Mathematical linguistics — not included offline">Mathematical linguistics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_physics" title="Mathematical physics — not included offline">Mathematical physics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_psychology" title="Mathematical psychology — not included offline">Mathematical psychology</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_sociology" title="Mathematical sociology — not included offline">Mathematical sociology</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_statistics" title="Mathematical statistics — not included offline">Mathematical statistics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Probability_theory" title="Probability theory — not included offline">Probability</a></li>
+<li><a href="Statistics.html" title="Statistics">Statistics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Systems_science" title="Systems science — not included offline">Systems science</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Control_theory" title="Control theory — not included offline">Control theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Game_theory" title="Game theory — not included offline">Game theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Operations_research" title="Operations research — not included offline">Operations research</a></li></ul></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Computational_mathematics" title="Computational mathematics — not included offline">Computational</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Computer_science" title="Computer science — not included offline">Computer science</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Theory_of_computation" title="Theory of computation — not included offline">Theory of computation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computational_complexity_theory" title="Computational complexity theory — not included offline">Computational complexity theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Numerical_analysis" title="Numerical analysis — not included offline">Numerical analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_optimization" title="Mathematical optimization — not included offline">Optimization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_algebra" title="Computer algebra — not included offline">Computer algebra</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Lists_of_mathematics_topics" title="Lists of mathematics topics — not included offline">Related topics</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Mathematicians" title="Mathematicians — not included offline">Mathematicians</a>
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/List_of_mathematicians" title="List of mathematicians — not included offline">lists</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Informal_mathematics" title="Informal mathematics — not included offline">Informal mathematics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_films_about_mathematicians" title="List of films about mathematicians — not included offline">Films about mathematicians</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Recreational_mathematics" title="Recreational mathematics — not included offline">Recreational mathematics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematics_and_art" title="Mathematics and art — not included offline">Mathematics and art</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematics_education" title="Mathematics education — not included offline">Mathematics education</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Number" title="Number — not included offline">Number</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Large_numbers" title="Large numbers — not included offline">Large</a></li></ul></li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><b><span class="nowrap"><span class="skin-invert-image noviewer" typeof="mw:File"></span> </span><a class="online" href="https://en.wikipedia.org/wiki/Portal:Mathematics" title="Portal:Mathematics — not included offline">Mathematics portal</a></b></li>
+<li><span class="noviewer" typeof="mw:File"><span title="Category"></span></span> <b>Category</b></li>
+<li><span class="noviewer" typeof="mw:File"></span> <b><a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:Mathematics" title="commons:Category:Mathematics">Commons</a></b></li>
+<li><span class="noviewer" typeof="mw:File"><span title="WikiProject"></span></span> <b>WikiProject</b></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Differential_equations4315" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Differential_equations4315" style="font-size:114%;margin:0 4em"><a class="mw-selflink selflink">Differential equations</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">Classification</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Operations</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Differential_operator" title="Differential operator — not included offline">Differential operator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Notation_for_differentiation" title="Notation for differentiation — not included offline">Notation for differentiation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">Ordinary</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">Partial</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential-algebraic_system_of_equations" title="Differential-algebraic system of equations — not included offline">Differential-algebraic</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integro-differential_equation" title="Integro-differential equation — not included offline">Integro-differential</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Fractional_differential_equations" title="Fractional differential equations — not included offline">Fractional</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_differential_equation" title="Linear differential equation — not included offline">Linear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nonlinear_system#Nonlinear_differential_equations" title="Nonlinear system — not included offline">Non-linear</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Holonomic_function" title="Holonomic function — not included offline">Holonomic</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Attributes of variables</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Dependent_and_independent_variables" title="Dependent and independent variables — not included offline">Dependent and independent variables</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Homogeneous_differential_equation" title="Homogeneous differential equation — not included offline">Homogeneous</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Non-homogeneous_differential_equation" title="Non-homogeneous differential equation — not included offline">Nonhomogeneous</a></li>
+<li><a class="mw-selflink selflink">Coupled</a></li>
+<li><a class="mw-selflink selflink">Decoupled</a></li>
+<li><a class="mw-selflink selflink">Order</a></li>
+<li><a class="mw-selflink selflink">Degree</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Autonomous_system_(mathematics)" title="Autonomous system (mathematics) — not included offline">Autonomous</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Exact_differential_equation" title="Exact differential equation — not included offline">Exact differential equation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jet_bundle#Partial_differential_equations" title="Jet bundle — not included offline">On jet bundles</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Relation to processes</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Difference_equation" title="Difference equation — not included offline">Difference</a> (discrete analogue)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Stochastic_differential_equation" title="Stochastic differential equation — not included offline">Stochastic</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation" title="Stochastic partial differential equation — not included offline">Stochastic partial</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delay_differential_equation" title="Delay differential equation — not included offline">Delay</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Solutions</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th class="navbox-group" scope="row" style="width:1%">Existence/uniqueness</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem" title="Picard–Lindelöf theorem — not included offline">Picard–Lindelöf theorem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Peano_existence_theorem" title="Peano existence theorem — not included offline">Peano existence theorem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Carath%C3%A9odory%27s_existence_theorem" title="Carathéodory's existence theorem — not included offline">Carathéodory's existence theorem</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kowalevski_theorem" title="Cauchy–Kowalevski theorem — not included offline">Cauchy–Kowalevski theorem</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Solution topics</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Wronskian" title="Wronskian — not included offline">Wronskian</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_portrait" title="Phase portrait — not included offline">Phase portrait</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_space" title="Phase space — not included offline">Phase space</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lyapunov_stability" title="Lyapunov stability — not included offline">Lyapunov stability</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Asymptotic_stability" title="Asymptotic stability — not included offline">Asymptotic stability</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Exponential_stability" title="Exponential stability — not included offline">Exponential stability</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Rate_of_convergence" title="Rate of convergence — not included offline">Rate of convergence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Power_series_solution_of_differential_equations" title="Power series solution of differential equations — not included offline">Series solutions</a></li>
+<li><a href="Integral.html" title="Integral">Integral</a> solutions</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Numerical_integration" title="Numerical integration — not included offline">Numerical integration</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dirac_delta_function" title="Dirac delta function — not included offline">Dirac delta function</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Solution methods</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/List_of_mathematical_jargon#Proof_techniques" title="List of mathematical jargon — not included offline">Inspection</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integration_by_substitution" title="Integration by substitution — not included offline">Substitution</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Separation_of_variables" title="Separation of variables — not included offline">Separation of variables</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients" title="Method of undetermined coefficients — not included offline">Method of undetermined coefficients</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Variation_of_parameters" title="Variation of parameters — not included offline">Variation of parameters</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integrating_factor" title="Integrating factor — not included offline">Integrating factor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Integral_transform" title="Integral transform — not included offline">Integral transforms</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Euler_method" title="Euler method — not included offline">Euler method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_difference_method" title="Finite difference method — not included offline">Finite difference method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Crank%E2%80%93Nicolson_method" title="Crank–Nicolson method — not included offline">Crank–Nicolson method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods" title="Runge–Kutta methods — not included offline">Runge–Kutta methods</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_element_method" title="Finite element method — not included offline">Finite element method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Finite_volume_method" title="Finite volume method — not included offline">Finite volume method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Galerkin_method" title="Galerkin method — not included offline">Galerkin method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Perturbation_theory" title="Perturbation theory — not included offline">Perturbation theory</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Examples</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/List_of_named_differential_equations" title="List of named differential equations — not included offline">List of named differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_linear_ordinary_differential_equations" title="List of linear ordinary differential equations — not included offline">List of linear ordinary differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_nonlinear_ordinary_differential_equations" title="List of nonlinear ordinary differential equations — not included offline">List of nonlinear ordinary differential equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_nonlinear_partial_differential_equations" title="List of nonlinear partial differential equations — not included offline">List of nonlinear partial differential equations</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Mathematicians</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Isaac_Newton" title="Isaac Newton — not included offline">Isaac Newton</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz" title="Gottfried Wilhelm Leibniz — not included offline">Gottfried Wilhelm Leibniz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Leonhard_Euler" title="Leonhard Euler — not included offline">Leonhard Euler</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jacob_Bernoulli" title="Jacob Bernoulli — not included offline">Jacob Bernoulli</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/%C3%89mile_Picard" title="Émile Picard — not included offline">Émile Picard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/J%C3%B3zef_Maria_Hoene-Wro%C5%84ski" title="Józef Maria Hoene-Wroński — not included offline">Józef Maria Hoene-Wroński</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ernst_Leonard_Lindel%C3%B6f" title="Ernst Leonard Lindelöf — not included offline">Ernst Lindelöf</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Rudolf_Lipschitz" title="Rudolf Lipschitz — not included offline">Rudolf Lipschitz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange" title="Joseph-Louis Lagrange — not included offline">Joseph-Louis Lagrange</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy" title="Augustin-Louis Cauchy — not included offline">Augustin-Louis Cauchy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Crank" title="John Crank — not included offline">John Crank</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phyllis_Nicolson" title="Phyllis Nicolson — not included offline">Phyllis Nicolson</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Carl_David_Tolm%C3%A9_Runge" title="Carl David Tolmé Runge — not included offline">Carl David Tolmé Runge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Martin_Kutta" title="Martin Kutta — not included offline">Martin Kutta</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sofya_Kovalevskaya" title="Sofya Kovalevskaya — not included offline">Sofya Kovalevskaya</a></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Major_topics_in_mathematical_analysis1113" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Major_topics_in_mathematical_analysis1113" style="font-size:114%;margin:0 4em">Major topics in <a class="online" href="https://en.wikipedia.org/wiki/Mathematical_analysis" title="Mathematical analysis — not included offline">mathematical analysis</a></div></th></tr><tr><td class="navbox-list navbox-odd hlist" colspan="2" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><b><a href="Calculus.html" title="Calculus">Calculus</a></b>: <a href="Integral.html" title="Integral">Integration</a></li>
+<li><a href="Derivative.html" title="Derivative">Differentiation</a></li>
+<li><a class="mw-selflink selflink">Differential equations</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Ordinary_differential_equation" title="Ordinary differential equation — not included offline">ordinary</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Partial_differential_equation" title="Partial differential equation — not included offline">partial</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Stochastic_differential_equation" title="Stochastic differential equation — not included offline">stochastic</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus" title="Fundamental theorem of calculus — not included offline">Fundamental theorem of calculus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Calculus_of_variations" title="Calculus of variations — not included offline">Calculus of variations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vector_calculus" title="Vector calculus — not included offline">Vector calculus</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Tensor_calculus" title="Tensor calculus — not included offline">Tensor calculus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Matrix_calculus" title="Matrix calculus — not included offline">Matrix calculus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lists_of_integrals" title="Lists of integrals — not included offline">Lists of integrals</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Table_of_derivatives" title="Table of derivatives — not included offline">Table of derivatives</a></li></ul>
+</div></td></tr><tr><td class="navbox-list navbox-even hlist" colspan="2" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Real_analysis" title="Real analysis — not included offline">Real analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Complex_analysis" title="Complex analysis — not included offline">Complex analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hypercomplex_analysis" title="Hypercomplex analysis — not included offline">Hypercomplex analysis</a> (<a class="online" href="https://en.wikipedia.org/wiki/Quaternionic_analysis" title="Quaternionic analysis — not included offline">quaternionic analysis</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Functional_analysis" title="Functional analysis — not included offline">Functional analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fourier_analysis" title="Fourier analysis — not included offline">Fourier analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Least-squares_spectral_analysis" title="Least-squares spectral analysis — not included offline">Least-squares spectral analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Harmonic_analysis" title="Harmonic analysis — not included offline">Harmonic analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/P-adic_analysis" title="P-adic analysis — not included offline">P-adic analysis</a> (<a class="online" href="https://en.wikipedia.org/wiki/P-adic_number" title="P-adic number — not included offline">P-adic numbers</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Algebraic_analysis" title="Algebraic analysis — not included offline">Algebraic analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Tropical_analysis" title="Tropical analysis — not included offline">Tropical analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Measure_(mathematics)" title="Measure (mathematics) — not included offline">Measure theory</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Microlocal_analysis" title="Microlocal analysis — not included offline">Microlocal analysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Representation_theory" title="Representation theory — not included offline">Representation theory</a></li></ul>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Function_(mathematics)" title="Function (mathematics) — not included offline">Functions</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_function" title="Continuous function — not included offline">Continuous function</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Special_functions" title="Special functions — not included offline">Special functions</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Limit_(mathematics)" title="Limit (mathematics) — not included offline">Limit</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Series_(mathematics)" title="Series (mathematics) — not included offline">Series</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Infinity" title="Infinity — not included offline">Infinity</a></li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div><b><a class="online" href="https://en.wikipedia.org/wiki/Portal:Mathematics" title="Portal:Mathematics — not included offline">Mathematics portal</a></b></div></td></tr></tbody></table></div>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1038841319">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q11214#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1577" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q11214#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata1577" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://d-nb.info/gnd/4012249-9" rel="nofollow">GND</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://id.loc.gov/authorities/sh85037890" rel="nofollow">United States</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Équations différentielles"><a class="external text online" href="https://catalogue.bnf.fr/ark:/12148/cb133183122" rel="nofollow">France</a></span></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="Équations différentielles"><a class="external text online" href="https://data.bnf.fr/ark:/12148/cb133183122" rel="nofollow">BnF data</a></span></span></li><li><span class="uid"><a class="external text online" href="https://id.ndl.go.jp/auth/ndlna/00560651" rel="nofollow">Japan</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted" title="diferenciální rovnice"><a class="external text online" href="https://aleph.nkp.cz/F/?func=find-c&amp;local_base=aut&amp;ccl_term=ica=ph119444&amp;CON_LNG=ENG" rel="nofollow">Czech Republic</a></span></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007553020305171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/f9211138-6000-4501-8f3f-5c596e470b0f" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Differential_equation&amp;oldid=1344186921" title="Last edited on 2026-03-18">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

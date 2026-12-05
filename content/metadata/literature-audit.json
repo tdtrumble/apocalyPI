@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-11-21T16:45:52.981Z",
+  "books": 40,
+  "expected_files": 80,
+  "bytes": 60408431,
+  "errors": [],
+  "device_reader_test": "pending; no image built"
+}

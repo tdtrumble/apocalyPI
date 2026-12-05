@@ -1,0 +1,2430 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Series and parallel circuits</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Series and parallel circuits</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<p class="mw-empty-elt">
+</p>
+<p><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Terminal_(electronics)" title="Terminal (electronics) — not included offline">Two-terminal</a> components and <a class="mw-redirect" href="Electrical_network.html" title="Electrical networks">electrical networks</a> can be connected in <b>series</b> or <b>parallel</b>. The resulting electrical network will have two terminals, and itself can participate in a series or parallel <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Topology_(electrical_circuits)" title="Topology (electrical circuits) — not included offline">topology</a>. Whether a two-terminal "object" is an electrical component (e.g. a <a href="Resistor.html" title="Resistor">resistor</a>) or an electrical network (e.g. resistors in series) is a matter of perspective. This article will use "component" to refer to a two-terminal "object" that participates in the series/parallel networks.
+</p><p>Components connected in series are connected along a single "electrical path", and each component has the same electric current through it, equal to the current through the network. The voltage across the network is equal to the sum of the voltages across each component.<sup class="reference" id="cite_ref-Resnick_1966_1-0"><a href="#cite_note-Resnick_1966-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-Smith_1966_2-0"><a href="#cite_note-Smith_1966-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>
+</p><p>Components connected in parallel are connected along multiple paths, and each component has the same <a href="Voltage.html" title="Voltage">voltage</a> across it, equal to the voltage across the network. The current through the network is equal to the sum of the currents through each component.
+</p><p>The two preceding statements are equivalent, except for <a class="online" href="https://en.wikipedia.org/wiki/Duality_(electrical_circuits)" title="Duality (electrical circuits) — not included offline">exchanging the role of voltage and current</a>.
+</p><p>A circuit composed solely of components connected in series is known as a <b>series circuit</b>; likewise, one connected completely in parallel is known as a <b>parallel circuit</b>. Many circuits can be analyzed as a combination of series and parallel circuits, along with <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Topology_(electrical_circuits)" title="Topology (electrical circuits) — not included offline">other configurations</a>.
+</p><p>In a series circuit, the current that flows through each of the components is the same, and the voltage across the circuit is the sum of the individual <a class="online" href="https://en.wikipedia.org/wiki/Voltage_drop" title="Voltage drop — not included offline">voltage drops</a> across each component.<sup class="reference" id="cite_ref-Resnick_1966_1-1"><a href="#cite_note-Resnick_1966-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> In a parallel circuit, the voltage across each of the components is the same, and the total current is the sum of the currents flowing through each component.<sup class="reference" id="cite_ref-Resnick_1966_1-2"><a href="#cite_note-Resnick_1966-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>
+</p><p>Consider a very simple circuit consisting of four light bulbs and a 12-volt <a href="Electric_battery.html" title="Electric battery">electric battery</a>. If a wire joins the battery to one bulb, to the next bulb, to the next bulb, to the next bulb, then back to the battery in one continuous loop, the bulbs are said to be in series. If each bulb is wired to the battery in a separate loop, the bulbs are said to be in parallel. If the four light bulbs are connected in series, the same current flows through all of them and the voltage drop is 3 volts across each bulb, which may not be sufficient to make them glow.  If the light bulbs are connected in parallel, the currents through the light bulbs combine to form the current in the battery, while the voltage drop is 12 volts across each bulb and they all glow.
+</p><p>In a series circuit, every device must function for the circuit to be complete. If one bulb burns out in a series circuit, the entire circuit is broken. In parallel circuits, each light bulb has its own circuit, so all but one light could be burned out, and the last one will still function.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Series_circuits">Series circuits<span class="anchor" id="Zseries"></span><span class="anchor" id="Xseries"></span><span class="anchor" id="Yseries"></span><span class="anchor" id="Bseries"></span></h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1345125541">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .em-sidebar .sidebar-list-title{border-top:thin solid var(--border-color-base,#aaa)}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar sidebar-collapse nomobile nowraplinks em-sidebar" role="navigation"><tbody><tr><th class="sidebar-title"><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetism" title="Electromagnetism — not included offline">Electromagnetism</a></th></tr><tr><td class="sidebar-image"></td></tr><tr><td class="sidebar-content hlist">
+<ul><li><a href="Electricity.html" title="Electricity">Electricity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetism" title="Magnetism — not included offline">Magnetism</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Optics" title="Optics — not included offline">Optics</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/History_of_electromagnetic_theory" title="History of electromagnetic theory — not included offline">History</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computational_electromagnetics" title="Computational electromagnetics — not included offline">Computational</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_textbooks_in_electromagnetism" title="List of textbooks in electromagnetism — not included offline">Textbooks</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_electrical_phenomena" title="List of electrical phenomena — not included offline">Phenomena</a></li></ul></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a class="online" href="https://en.wikipedia.org/wiki/Electrostatics" title="Electrostatics — not included offline">Electrostatics</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Electric_charge" title="Electric charge — not included offline">Electric charge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charge_density" title="Charge density — not included offline">Charge density</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Coulomb%27s_law" title="Coulomb's law — not included offline">Coulomb law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_field" title="Electric field — not included offline">Electric field</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_flux" title="Electric flux — not included offline">Electric flux</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gauss%27s_law" title="Gauss's law — not included offline">Gauss's law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_potential" title="Electric potential — not included offline">Electric potential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_potential_energy" title="Electric potential energy — not included offline">Potential energy</a></li>
+<li><a href="Electrical_conductor.html" title="Electrical conductor">Conductor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electret" title="Electret — not included offline">Electret</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_dipole_moment" title="Electric dipole moment — not included offline">Electric dipole</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrostatic_discharge" title="Electrostatic discharge — not included offline">Electrostatic discharge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrostatic_induction" title="Electrostatic induction — not included offline">Electrostatic induction</a></li>
+<li><a href="Insulator_%2528electricity%2529.html" title="Insulator (electricity)">Insulator</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Permittivity" title="Permittivity — not included offline">Permittivity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Polarization_density" title="Polarization density — not included offline">Polarization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Static_electricity" title="Static electricity — not included offline">Static electricity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Triboelectric_effect" title="Triboelectric effect — not included offline">Triboelectricity</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a class="online" href="https://en.wikipedia.org/wiki/Magnetostatics" title="Magnetostatics — not included offline">Magnetostatics</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law" title="Ampère's circuital law — not included offline">Ampère's law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_force_law" title="Ampère's force law — not included offline">Ampère's force law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law" title="Biot–Savart law — not included offline">Biot–Savart law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gauss%27s_law_for_magnetism" title="Gauss's law for magnetism — not included offline">Gauss's law for magnetism</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_moment" title="Magnetic moment — not included offline">Magnetic dipole</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_field" title="Magnetic field — not included offline">Magnetic field</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_flux" title="Magnetic flux — not included offline">Magnetic flux</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_scalar_potential" title="Magnetic scalar potential — not included offline">Magnetic scalar potential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_vector_potential" title="Magnetic vector potential — not included offline">Magnetic vector potential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetization" title="Magnetization — not included offline">Magnetization</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Permeability_(electromagnetism)" title="Permeability (electromagnetism) — not included offline">Permeability</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Right-hand_rule#Electromagnetism" title="Right-hand rule — not included offline">Right-hand rule</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a class="online" href="https://en.wikipedia.org/wiki/Classical_electromagnetism" title="Classical electromagnetism — not included offline">Electrodynamics</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Maxwell%27s_equations" title="Maxwell's equations — not included offline">Maxwell's equations</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Displacement_current" title="Displacement current — not included offline">Displacement current</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_field" title="Electromagnetic field — not included offline">Electromagnetic field</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lorentz_force" title="Lorentz force — not included offline">Lorentz force</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Retarded_potential" title="Retarded potential — not included offline">Retarded potentials</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential" title="Liénard–Wiechert potential — not included offline">Liénard–Wiechert potential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jefimenko%27s_equations" title="Jefimenko's equations — not included offline">Jefimenko's equations</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_radiation" title="Electromagnetic radiation — not included offline">Radiation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Cyclotron_radiation" title="Cyclotron radiation — not included offline">Cyclotron radiation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction" title="Faraday's law of induction — not included offline">Faraday's law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Eddy_current" title="Eddy current — not included offline">Eddy current</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_induction" title="Electromagnetic induction — not included offline">Induction</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lenz%27s_law" title="Lenz's law — not included offline">Lenz's law</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_mass" title="Electromagnetic mass — not included offline">Electromagnetic mass</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Abraham%E2%80%93Lorentz_force" title="Abraham–Lorentz force — not included offline">Abraham–Lorentz force</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Larmor_formula" title="Larmor formula — not included offline">Larmor formula</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Poynting%27s_theorem" title="Poynting's theorem — not included offline">Poynting's theorem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Maxwell_stress_tensor" title="Maxwell stress tensor — not included offline">Maxwell tensor</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a href="Electrical_network.html" title="Electrical network">Electrical network</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a href="Alternating_current.html" title="Alternating current">Alternating current</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Capacitance" title="Capacitance — not included offline">Capacitance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Current_density" title="Current density — not included offline">Current density</a></li>
+<li><a href="Direct_current.html" title="Direct current">Direct current</a></li>
+<li><a href="Electric_current.html" title="Electric current">Electric current</a></li>
+<li><a href="Electric_power.html" title="Electric power">Electric power</a></li>
+<li><a href="Electrolysis.html" title="Electrolysis">Electrolysis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromotive_force" title="Electromotive force — not included offline">Electromotive force</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrical_impedance" title="Electrical impedance — not included offline">Impedance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Inductance" title="Inductance — not included offline">Inductance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joule_heating" title="Joule heating — not included offline">Joule heating</a></li>
+<li><a href="Kirchhoff%2527s_circuit_laws.html" title="Kirchhoff's circuit laws">Kirchhoff's laws</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Network_analysis_(electrical_circuits)" title="Network analysis (electrical circuits) — not included offline">Network analysis</a></li>
+<li><a href="Ohm%2527s_law.html" title="Ohm's law">Ohm's law</a></li>
+<li><a class="mw-selflink-fragment" href="#Parallel_circuits">Parallel circuit</a></li>
+<li><a href="Electrical_resistance_and_conductance.html" title="Electrical resistance and conductance">Resistance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resonator#Electromagnetics" title="Resonator — not included offline">Resonant cavities</a></li>
+<li><a class="mw-selflink-fragment" href="#Series_circuits">Series circuit</a></li>
+<li><a href="Voltage.html" title="Voltage">Voltage</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Watt" title="Watt — not included offline">Watt</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Waveguide_(radio_frequency)" title="Waveguide (radio frequency) — not included offline">Waveguides</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/London_equations" title="London equations — not included offline">London equations</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_circuit" title="Magnetic circuit — not included offline">Magnetic circuit</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/AC_motor" title="AC motor — not included offline">AC motor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DC_motor" title="DC motor — not included offline">DC motor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electric_machine" title="Electric machine — not included offline">Electric machine</a></li>
+<li><a href="Electric_motor.html" title="Electric motor">Electric motor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gyrator%E2%80%93capacitor_model" title="Gyrator–capacitor model — not included offline">Gyrator–capacitor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Induction_motor" title="Induction motor — not included offline">Induction motor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Linear_motor" title="Linear motor — not included offline">Linear motor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetomotive_force" title="Magnetomotive force — not included offline">Magnetomotive force</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Permeance" title="Permeance — not included offline">Permeance</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_complex_reluctance" title="Magnetic complex reluctance — not included offline">Reluctance (complex)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Magnetic_reluctance" title="Magnetic reluctance — not included offline">Reluctance (real)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Rotor_(electric)" title="Rotor (electric) — not included offline">Rotor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Stator_(electric_machines)" title="Stator (electric machines) — not included offline">Stator</a></li>
+<li><a href="Transformer.html" title="Transformer">Transformer</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c"><a class="online" href="https://en.wikipedia.org/wiki/Covariant_formulation_of_classical_electromagnetism" title="Covariant formulation of classical electromagnetism — not included offline">Covariant formulation</a></div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_tensor" title="Electromagnetic tensor — not included offline">Electromagnetic tensor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Classical_electromagnetism_and_special_relativity" title="Classical electromagnetism and special relativity — not included offline">Electromagnetism and special relativity</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Four-current" title="Four-current — not included offline">Four-current</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_four-potential" title="Electromagnetic four-potential — not included offline">Four-potential</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field" title="Mathematical descriptions of the electromagnetic field — not included offline">Mathematical descriptions</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Maxwell%27s_equations_in_curved_spacetime" title="Maxwell's equations in curved spacetime — not included offline">Maxwell equations in curved spacetime</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Relativistic_electromagnetism" title="Relativistic electromagnetism — not included offline">Relativistic electromagnetism</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electromagnetic_stress%E2%80%93energy_tensor" title="Electromagnetic stress–energy tensor — not included offline">Stress–energy tensor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Synchrotron_radiation" title="Synchrotron radiation — not included offline">Synchrotron radiation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bremsstrahlung" title="Bremsstrahlung — not included offline">Bremsstrahlung</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-content hlist">
+<div class="sidebar-list mw-collapsible mw-collapsed"><div class="sidebar-list-title" style="color: var(--color-base)"><div class="sidebar-list-title-c">Scientists</div></div><div class="sidebar-list-content mw-collapsible-content hlist">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Andr%C3%A9-Marie_Amp%C3%A8re" title="André-Marie Ampère — not included offline">Ampère</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_Arago" title="François Arago — not included offline">Arago</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Jean-Baptiste_Biot" title="Jean-Baptiste Biot — not included offline">Biot</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles-Augustin_de_Coulomb" title="Charles-Augustin de Coulomb — not included offline">Coulomb</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Humphry_Davy" title="Humphry Davy — not included offline">Davy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Albert_Einstein" title="Albert Einstein — not included offline">Einstein</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Michael_Faraday" title="Michael Faraday — not included offline">Faraday</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/George_Francis_FitzGerald" title="George Francis FitzGerald — not included offline">FitzGerald</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hippolyte_Fizeau" title="Hippolyte Fizeau — not included offline">Fizeau</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Benjamin_Franklin" title="Benjamin Franklin — not included offline">Franklin</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Luigi_Galvani" title="Luigi Galvani — not included offline">Galvani</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss" title="Carl Friedrich Gauss — not included offline">Gauss</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs" title="Josiah Willard Gibbs — not included offline">Gibbs</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/William_Gilbert_(physicist)" title="William Gilbert (physicist) — not included offline">Gilbert</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/George_Green_(mathematician)" title="George Green (mathematician) — not included offline">Green</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Oliver_Heaviside" title="Oliver Heaviside — not included offline">Heaviside</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hermann_von_Helmholtz" title="Hermann von Helmholtz — not included offline">Helmholtz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph_Henry" title="Joseph Henry — not included offline">Henry</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Heinrich_Hertz" title="Heinrich Hertz — not included offline">Hertz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Hopkinson" title="John Hopkinson — not included offline">Hopkinson</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/James_Prescott_Joule" title="James Prescott Joule — not included offline">Joule</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lord_Kelvin" title="Lord Kelvin — not included offline">Kelvin</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Gustav_Kirchhoff" title="Gustav Kirchhoff — not included offline">Kirchhoff</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Joseph_Larmor" title="Joseph Larmor — not included offline">Larmor</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Emil_Lenz" title="Emil Lenz — not included offline">Lenz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alfred-Marie_Li%C3%A9nard" title="Alfred-Marie Liénard — not included offline">Liénard</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hendrik_Lorentz" title="Hendrik Lorentz — not included offline">Lorentz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/James_Clerk_Maxwell" title="James Clerk Maxwell — not included offline">Maxwell</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Franz_Ernst_Neumann" title="Franz Ernst Neumann — not included offline">Neumann</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Georg_Ohm" title="Georg Ohm — not included offline">Ohm</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted" title="Hans Christian Ørsted — not included offline">Ørsted</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson" title="Siméon Denis Poisson — not included offline">Poisson</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/John_Henry_Poynting" title="John Henry Poynting — not included offline">Poynting</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/William_Ritchie_(physicist)" title="William Ritchie (physicist) — not included offline">Ritchie</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/F%C3%A9lix_Savart" title="Félix Savart — not included offline">Savart</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/George_Singer" title="George Singer — not included offline">Singer</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Charles_Proteus_Steinmetz" title="Charles Proteus Steinmetz — not included offline">Steinmetz</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nikola_Tesla" title="Nikola Tesla — not included offline">Tesla</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/J._J._Thomson" title="J. J. Thomson — not included offline">Thomson</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Alessandro_Volta" title="Alessandro Volta — not included offline">Volta</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wilhelm_Eduard_Weber" title="Wilhelm Eduard Weber — not included offline">Weber</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Emil_Wiechert" title="Emil Wiechert — not included offline">Wiechert</a></li></ul></div></div></td>
+</tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p><b>Series circuits</b> are sometimes referred to as current-coupled. The current in a series circuit goes through every component in the circuit. Therefore, all of the components in a series connection carry the same current.
+</p><p>A series circuit has only one path through which its current can flow. Opening or breaking a series circuit at any <a class="online" href="https://en.wikipedia.org/wiki/Single_point_of_failure" title="Single point of failure — not included offline">point</a> causes the entire circuit to "open" or stop operating. For example, if even one of the light bulbs in an older-style string of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Christmas_tree_lights" title="Christmas tree lights — not included offline">Christmas tree lights</a> burns out or is removed, the entire string becomes inoperable until the faulty bulb is replaced.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Current">Current<span class="anchor" id="Iseries"></span></h3></div>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle I=I_{1}=I_{2}=\cdots =I_{n}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>I</mi>
+<mo>=</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>=</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>=</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle I=I_{1}=I_{2}=\cdots =I_{n}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>In a series circuit, the current is the same for all of the elements.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Voltage">Voltage</h3></div>
+<p>In a series circuit, the voltage is the sum of the voltage drops of the individual components (resistance units).
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V=\sum _{i=1}^{n}V_{i}=I\sum _{i=1}^{n}R_{i}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>V</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<mi>I</mi>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V=\sum _{i=1}^{n}V_{i}=I\sum _{i=1}^{n}R_{i}}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Resistance">Resistance <span class="anchor" id="Rseries"></span></h3></div>
+<p>The total resistance of two or more resistors connected in series is equal to the sum of their individual resistances:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R=\sum _{i=1}^{n}R_{i}=R_{1}+R_{2}+R_{3}\cdots +R_{n}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>R</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R=\sum _{i=1}^{n}R_{i}=R_{1}+R_{2}+R_{3}\cdots +R_{n}.}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Conductance">Conductance</h3></div>
+<p><a class="mw-redirect" href="Electrical_resistance_and_conductance.html" title="Electrical conductance">Electrical conductance</a> presents a reciprocal quantity to resistance. Total conductance of a series circuits of pure resistances, therefore, can be calculated from the following expression:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G=\left(\sum _{i=1}^{n}{1 \over G_{i}}\right)^{-1}=\left({1 \over G_{1}}+{1 \over G_{2}}+{1 \over G_{3}}+\dots +{1 \over G_{n}}\right)^{-1}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G=\left(\sum _{i=1}^{n}{1 \over G_{i}}\right)^{-1}=\left({1 \over G_{1}}+{1 \over G_{2}}+{1 \over G_{3}}+\dots +{1 \over G_{n}}\right)^{-1}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>For a special case of two conductances in series, the total conductance is equal to:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G={\frac {G_{1}G_{2}}{G_{1}+G_{2}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G={\frac {G_{1}G_{2}}{G_{1}+G_{2}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Inductors">Inductors <span class="anchor" id="Lseries"></span></h3></div>
+<p><a href="Inductor.html" title="Inductor">Inductors</a> follow the same law, in that the total <a class="online" href="https://en.wikipedia.org/wiki/Inductance" title="Inductance — not included offline">inductance</a> of non-coupled inductors in series is equal to the sum of their individual inductances:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L=\sum _{i=1}^{n}L_{i}=L_{1}+L_{2}+L_{3}\cdots +L_{n}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L=\sum _{i=1}^{n}L_{i}=L_{1}+L_{2}+L_{3}\cdots +L_{n}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>However, in some situations, it is difficult to prevent adjacent inductors from influencing each other as the magnetic field of one device couples with the windings of its neighbors. This influence is defined by the mutual inductance M. For example, if two inductors are in series, there are two possible equivalent inductances depending on how the magnetic fields of both inductors influence each other.
+</p><p>When there are more than two inductors, the mutual inductance between each of them and the way the coils influence each other complicates the calculation. For a larger number of coils the total combined inductance is given by the sum of all mutual inductances between the various coils including the mutual inductance of each given coil with itself, which is termed self-inductance or simply inductance. For three coils, there are six mutual inductances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{12}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>12</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{12}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{12}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/944eeb3971f723715ae952e7.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{13}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>13</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{13}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{13}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/087b33d70d05c80269ec45cc.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{23}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>23</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{23}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{23}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/8dbffdc127ef458ebce30d90.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{21}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>21</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{21}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{21}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6d5f05ac1ca4b6b63ce55efe.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{31}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>31</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{31}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{31}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6fb3efec90222bb0b946c6a2.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{32}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>32</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{32}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{32}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/65e0d0c1097973646349ad57.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>. There are also the three self-inductances of the three coils: <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{11}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>11</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{11}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{11}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ed07c7c81a9e0e1db2ab899b.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{22}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>22</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{22}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{22}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/73d0579757b654ee78516eb6.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{33}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>33</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{33}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{33}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/b3eb895a5d52f6d62896dfb4.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>.
+</p><p>Therefore
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L=\left(M_{11}+M_{22}+M_{33}\right)+\left(M_{12}+M_{13}+M_{23}\right)+\left(M_{21}+M_{31}+M_{32}\right)}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mo>=</mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>11</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>22</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>33</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>+</mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>12</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>13</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>23</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>+</mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>21</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>31</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>32</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L=\left(M_{11}+M_{22}+M_{33}\right)+\left(M_{12}+M_{13}+M_{23}\right)+\left(M_{21}+M_{31}+M_{32}\right)}</annotation>
+</semantics>
+</math></span></span>
+</p><p>By reciprocity, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{ij}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mi>j</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{ij}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{ij}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/94e49c9948a12763ba1229a0.svg" style="vertical-align: -1.005ex; width:3.731ex; height:2.843ex;"/></span> = <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{ji}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mi>i</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{ji}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{ji}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/48f6d7af17fb341e34b7d284.svg" style="vertical-align: -1.005ex; width:3.731ex; height:2.843ex;"/></span> so that the last two groups can be combined. The first three terms represent the sum of the self-inductances of the various coils. The formula is easily extended to any number of series coils with mutual coupling. The method can be used to find the self-inductance of large coils of wire of any cross-sectional shape by computing the sum of the mutual inductance of each turn of wire in the coil with every other turn since in such a coil all turns are in series.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Capacitors">Capacitors<span class="anchor" id="Cseries"></span></h3></div>
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">See also: <a href="Capacitor.html#Networks" title="Capacitor">Capacitor § Networks</a></div>
+<p><a href="Capacitor.html" title="Capacitor">Capacitors</a> follow the same law using the reciprocals. The total <a class="online" href="https://en.wikipedia.org/wiki/Capacitance" title="Capacitance — not included offline">capacitance</a> of capacitors in series is equal to the reciprocal of the sum of the <a class="online" href="https://en.wikipedia.org/wiki/Multiplicative_inverse" title="Multiplicative inverse — not included offline">reciprocals</a> of their individual capacitances:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle C=\left(\sum _{i=1}^{n}{1 \over C_{i}}\right)^{-1}=\left({1 \over C_{1}}+{1 \over C_{2}}+{1 \over C_{3}}+\dots +{1 \over C_{n}}\right)^{-1}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>C</mi>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle C=\left(\sum _{i=1}^{n}{1 \over C_{i}}\right)^{-1}=\left({1 \over C_{1}}+{1 \over C_{2}}+{1 \over C_{3}}+\dots +{1 \over C_{n}}\right)^{-1}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>Equivalently using <a class="online" href="https://en.wikipedia.org/wiki/Elastance" title="Elastance — not included offline">elastance</a> (the reciprocal of capacitance), the total series elastance equals the sum of each capacitor's elastance.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Switches">Switches</h3></div>
+<p>Two or more <a class="online" href="https://en.wikipedia.org/wiki/Switch" title="Switch — not included offline">switches</a> in series form a <a class="online" href="https://en.wikipedia.org/wiki/Logical_conjunction" title="Logical conjunction — not included offline">logical AND</a>; the circuit only carries current if all switches are closed. See <a class="online" href="https://en.wikipedia.org/wiki/AND_gate" title="AND gate — not included offline">AND gate</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Cells_and_batteries">Cells and batteries</h3></div>
+<p>A <a class="mw-redirect" href="Electric_battery.html" title="Battery (electricity)">battery</a> is a collection of <a class="online" href="https://en.wikipedia.org/wiki/Electrochemical_cell" title="Electrochemical cell — not included offline">electrochemical cells</a>. If the cells are connected in series, the voltage of the battery will be the sum of the cell voltages. For example, a 12 volt <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Car_battery" title="Car battery — not included offline">car battery</a> contains six 2-volt cells connected in series. Some vehicles, such as trucks, have two 12 volt batteries in series to feed the 24-volt system.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Parallel_circuits">Parallel circuits<span class="anchor" id="Zparallel"></span><span class="anchor" id="Xparallel"></span><span class="anchor" id="Yparallel"></span><span class="anchor" id="Bparallel"></span><span class="anchor" id="Parallel_circuit_anchor"></span></h2></div>
+<p>If two or more components are connected in parallel, they have the same difference of potential (voltage) across their ends.  The potential differences across the components are the same in magnitude, and they also have identical polarities. The same voltage is applied to all circuit components connected in parallel. The total current is the sum of the currents through the individual components, in accordance with <a href="Kirchhoff%2527s_circuit_laws.html#Kirchhoff's_current_law" title="Kirchhoff's circuit laws">Kirchhoff's current law</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Voltage_2">Voltage<span class="anchor" id="Rparallel"></span></h3></div>
+<p>In a <b>parallel circuit</b>, the voltage is the same for all elements.
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V=V_{1}=V_{2}=\dots =V_{n}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>V</mi>
+<mo>=</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>=</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>=</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V=V_{1}=V_{2}=\dots =V_{n}}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Current_2">Current</h3></div>
+<p>The current in each individual resistor is found by <a href="Ohm%2527s_law.html" title="Ohm's law">Ohm's law</a>. Factoring out the voltage gives
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle I=\sum _{i=1}^{n}I_{i}=V\sum _{i=1}^{n}{1 \over R_{i}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>I</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<mi>V</mi>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle I=\sum _{i=1}^{n}I_{i}=V\sum _{i=1}^{n}{1 \over R_{i}}.}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Resistance_2">Resistance</h3></div>
+<p>To find the total <a class="mw-redirect" href="Electrical_resistance_and_conductance.html" title="Electrical resistance">resistance</a> of all components, add the <a class="online" href="https://en.wikipedia.org/wiki/Multiplicative_inverse" title="Multiplicative inverse — not included offline">reciprocals</a> of the resistances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R_{i}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R_{i}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle R_{i}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/54c6631dff1b8618ed90f4da.svg" style="vertical-align: -0.671ex; width:2.564ex; height:2.509ex;"/></span> of each component and take the reciprocal of the sum. Total resistance will always be less than the value of the smallest resistance:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R=\left(\sum _{i=1}^{n}{1 \over R_{i}}\right)^{-1}=\left({1 \over R_{1}}+{1 \over R_{2}}+{1 \over R_{3}}+\dots +{1 \over R_{n}}\right)^{-1}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>R</mi>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R=\left(\sum _{i=1}^{n}{1 \over R_{i}}\right)^{-1}=\left({1 \over R_{1}}+{1 \over R_{2}}+{1 \over R_{3}}+\dots +{1 \over R_{n}}\right)^{-1}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>For only two resistances, the unreciprocated expression is reasonably simple:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R={\frac {R_{1}R_{2}}{R_{1}+R_{2}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>R</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R={\frac {R_{1}R_{2}}{R_{1}+R_{2}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>This sometimes goes by the mnemonic <i>product over sum</i>.
+</p><p>For <i>N</i> equal resistances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R^{\prime }}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msup>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi class="MJX-variant" mathvariant="normal">′<!-- ′ --></mi>
+</mrow>
+</msup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R^{\prime }}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle R^{\prime }}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/884e90ef55b4fadcbb1aa79d.svg" style="vertical-align: -0.338ex; width:2.449ex; height:2.509ex;"/></span> in parallel, the reciprocal sum expression simplifies to:
+</p><p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R={\frac {R^{\prime }}{N}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>R</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<msup>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi class="MJX-variant" mathvariant="normal">′<!-- ′ --></mi>
+</mrow>
+</msup>
+<mi>N</mi>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R={\frac {R^{\prime }}{N}}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>To find the <a class="mw-redirect" href="Electric_current.html" title="Current (electricity)">current</a> in a component with resistance <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R_{i}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R_{i}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle R_{i}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/54c6631dff1b8618ed90f4da.svg" style="vertical-align: -0.671ex; width:2.564ex; height:2.509ex;"/></span>, use Ohm's law again:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle I_{i}={\frac {V}{R_{i}}}\,.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>V</mi>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle I_{i}={\frac {V}{R_{i}}}\,.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>The components divide the current according to their reciprocal resistances, so, in the case of two resistors,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {I_{1}}{I_{2}}}={\frac {R_{2}}{R_{1}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {I_{1}}{I_{2}}}={\frac {R_{2}}{R_{1}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>An old term for devices connected in parallel is <i>multiple</i>, such as multiple connections for <a class="online" href="https://en.wikipedia.org/wiki/Arc_lamp" title="Arc lamp — not included offline">arc lamps</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Conductance_2">Conductance</h3></div>
+<p>Since electrical conductance <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle G}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d767540bb2c3cdab44111c6f.svg" style="vertical-align: -0.338ex; width:1.827ex; height:2.176ex;"/></span> is reciprocal to resistance, the expression for total conductance of a parallel circuit of resistors is simply:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G=\sum _{i=1}^{n}G_{i}=G_{1}+G_{2}+G_{3}\cdots +G_{n}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G=\sum _{i=1}^{n}G_{i}=G_{1}+G_{2}+G_{3}\cdots +G_{n}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>The relations for total conductance and resistance stand in a complementary relationship: the expression for a series connection of resistances is the same as for parallel connection of conductances, and vice versa.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Inductors_2">Inductors<span class="anchor" id="Lparallel"></span></h3></div>
+<p><a href="Inductor.html" title="Inductor">Inductors</a> follow the same law, in that the total <a class="online" href="https://en.wikipedia.org/wiki/Inductance" title="Inductance — not included offline">inductance</a> of non-coupled inductors in parallel is equal to the reciprocal of the sum of the reciprocals of their individual inductances:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L=\left(\sum _{i=1}^{n}{1 \over L_{i}}\right)^{-1}=\left({1 \over L_{1}}+{1 \over L_{2}}+{1 \over L_{3}}+\dots +{1 \over L_{n}}\right)^{-1}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>=</mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L=\left(\sum _{i=1}^{n}{1 \over L_{i}}\right)^{-1}=\left({1 \over L_{1}}+{1 \over L_{2}}+{1 \over L_{3}}+\dots +{1 \over L_{n}}\right)^{-1}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>If the inductors are situated in each other's magnetic fields, this approach is invalid due to mutual inductance. If the mutual inductance between two coils in parallel is <span class="texhtml mvar" style="font-style:italic;">M</span>, the equivalent inductor is:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L={\frac {L_{1}L_{2}-M^{2}}{L_{1}+L_{2}-2M}}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<msup>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msup>
+</mrow>
+<mrow>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<mn>2</mn>
+<mi>M</mi>
+</mrow>
+</mfrac>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L={\frac {L_{1}L_{2}-M^{2}}{L_{1}+L_{2}-2M}}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>If <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L_{1}=L_{2}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L_{1}=L_{2}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle L_{1}=L_{2}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/eca0ff02dff636cb27b8cf9d.svg" style="vertical-align: -0.671ex; width:8.373ex; height:2.509ex;"/></span>
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L={\frac {L+M}{2}}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>L</mi>
+<mo>+</mo>
+<mi>M</mi>
+</mrow>
+<mn>2</mn>
+</mfrac>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L={\frac {L+M}{2}}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>The sign of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>M</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ff705340b3d9fe0b44e2d335.svg" style="vertical-align: -0.338ex; width:2.442ex; height:2.176ex;"/></span> depends on how the magnetic fields influence each other. For two equal tightly coupled coils the total inductance is close to that of every single coil. If the polarity of one coil is reversed so that <span class="texhtml mvar" style="font-style:italic;">M</span> is negative, then the parallel inductance is nearly zero or the combination is almost non-inductive. It is assumed in the "tightly coupled" case <span class="texhtml mvar" style="font-style:italic;">M</span> is very nearly equal to <span class="texhtml mvar" style="font-style:italic;">L</span>. However, if the inductances are not equal and the coils are tightly coupled there can be near short circuit conditions and high circulating currents for both positive and negative values of <span class="texhtml mvar" style="font-style:italic;">M</span>, which can cause problems.
+</p><p>More than three inductors become more complex and the mutual inductance of each inductor on each other inductor and their influence on each other must be considered. For three coils, there are three mutual inductances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{12}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>12</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{12}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{12}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/944eeb3971f723715ae952e7.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{13}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>13</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{13}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{13}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/087b33d70d05c80269ec45cc.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle M_{23}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>M</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>23</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle M_{23}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle M_{23}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/8dbffdc127ef458ebce30d90.svg" style="vertical-align: -0.671ex; width:4.13ex; height:2.509ex;"/></span>. This is best handled by matrix methods and summing the terms of the inverse of the <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle L}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>L</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle L}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle L}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ee03c95031ed2a1f1a08317a.svg" style="vertical-align: -0.338ex; width:1.583ex; height:2.176ex;"/></span> matrix (3×3 in this case).
+</p><p>The pertinent equations are of the form:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle v_{i}=\sum _{j}L_{i,j}{\frac {di_{j}}{dt}}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>v</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<munder>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+</mrow>
+</munder>
+<msub>
+<mi>L</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>,</mo>
+<mi>j</mi>
+</mrow>
+</msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<mi>d</mi>
+<msub>
+<mi>i</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<mi>d</mi>
+<mi>t</mi>
+</mrow>
+</mfrac>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle v_{i}=\sum _{j}L_{i,j}{\frac {di_{j}}{dt}}}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Capacitors_2">Capacitors<span class="anchor" id="Cparallel"></span></h3></div>
+<p>The total <a class="online" href="https://en.wikipedia.org/wiki/Capacitance" title="Capacitance — not included offline">capacitance</a> of <a class="mw-redirect" href="Capacitor.html" title="Capacitors">capacitors</a> in parallel is equal to the sum of their individual capacitances:
+</p>
+<p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle C=\sum _{i=1}^{n}C_{i}=C_{1}+C_{2}+C_{3}\cdots +C_{n}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>C</mi>
+<mo>=</mo>
+<munderover>
+<mo>∑<!-- ∑ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+<mo>=</mo>
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</munderover>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>i</mi>
+</mrow>
+</msub>
+<mo>=</mo>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>⋯<!-- ⋯ --></mo>
+<mo>+</mo>
+<msub>
+<mi>C</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>n</mi>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle C=\sum _{i=1}^{n}C_{i}=C_{1}+C_{2}+C_{3}\cdots +C_{n}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>The working voltage of a parallel combination of capacitors is always limited by the smallest working voltage of an individual capacitor.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Switches_2">Switches</h3></div>
+<p>Two or more <a class="online" href="https://en.wikipedia.org/wiki/Switch" title="Switch — not included offline">switches</a> in parallel form a <a class="online" href="https://en.wikipedia.org/wiki/Logical_disjunction" title="Logical disjunction — not included offline">logical OR</a>; the circuit carries current if at least one switch is closed. See <a class="online" href="https://en.wikipedia.org/wiki/OR_gate" title="OR gate — not included offline">OR gate</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Cells_and_batteries_2">Cells and batteries</h3></div>
+<p>If the cells of a battery are connected in parallel, the battery voltage will be the same as the cell voltage, but the current supplied by each cell will be a fraction of the total current. For example, if a battery comprises four identical cells connected in parallel and delivers a current of 1 <a class="online" href="https://en.wikipedia.org/wiki/Ampere" title="Ampere — not included offline">ampere</a>, the current supplied by each cell will be 0.25 ampere. If the cells are not identical in voltage, cells with higher voltages will attempt to charge those with lower ones, potentially damaging them.
+</p><p>Parallel-connected batteries were widely used to power the <a class="online" href="https://en.wikipedia.org/wiki/Vacuum_tube" title="Vacuum tube — not included offline">valve</a> filaments in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Portable_radio" title="Portable radio — not included offline">portable radios</a>. Lithium-ion rechargeable batteries (particularly laptop batteries) are often connected in parallel to increase the ampere-hour rating. Some solar electric systems have batteries in parallel to increase the storage capacity; a close approximation of total amp-hours is the sum of all amp-hours of in-parallel batteries.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Combining_conductances">Combining conductances<span class="anchor" id="Gparallel"></span><span class="anchor" id="Gseries"></span></h2></div>
+<p>From <a href="Kirchhoff%2527s_circuit_laws.html" title="Kirchhoff's circuit laws">Kirchhoff's circuit laws</a> the rules for combining conductance can be deducted. For two conductances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G_{1}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G_{1}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle G_{1}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/bfaf6290cd9671097454a5bd.svg" style="vertical-align: -0.671ex; width:2.881ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G_{2}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G_{2}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle G_{2}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e86fee7a1dd980726ea3ca38.svg" style="vertical-align: -0.671ex; width:2.881ex; height:2.509ex;"/></span> in <i>parallel</i>, the voltage across them is the same and from Kirchhoff's current law (KCL) the total current is
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle I=I_{1}+I_{2}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>I</mi>
+<mo>=</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>I</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle I=I_{1}+I_{2}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>Substituting Ohm's law for conductances gives
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle GV=G_{1}V+G_{2}V}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mi>V</mi>
+<mo>=</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mi>V</mi>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mi>V</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle GV=G_{1}V+G_{2}V}</annotation>
+</semantics>
+</math></span></span>
+and the equivalent conductance will be,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G=G_{1}+G_{2}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G=G_{1}+G_{2}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>For two conductances <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G_{1}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G_{1}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle G_{1}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/bfaf6290cd9671097454a5bd.svg" style="vertical-align: -0.671ex; width:2.881ex; height:2.509ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G_{2}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G_{2}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle G_{2}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/e86fee7a1dd980726ea3ca38.svg" style="vertical-align: -0.671ex; width:2.881ex; height:2.509ex;"/></span> in series the current through them will be the same and Kirchhoff's Voltage Law says that the voltage across them is the sum of the voltages across each conductance, that is,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle V=V_{1}+V_{2}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>V</mi>
+<mo>=</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>V</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle V=V_{1}+V_{2}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>Substituting Ohm's law for conductance then gives,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {I}{G}}={\frac {I}{G_{1}}}+{\frac {I}{G_{2}}}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>I</mi>
+<mi>G</mi>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>I</mi>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mi>I</mi>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {I}{G}}={\frac {I}{G_{1}}}+{\frac {I}{G_{2}}}}</annotation>
+</semantics>
+</math></span></span>
+which in turn gives the formula for the equivalent conductance,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {1}{G}}={\frac {1}{G_{1}}}+{\frac {1}{G_{2}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<mi>G</mi>
+</mfrac>
+</mrow>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {1}{G}}={\frac {1}{G_{1}}}+{\frac {1}{G_{2}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p><p>This equation can be rearranged slightly, though this is a special case that will only rearrange like this for two components.
+</p><p><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G={\frac {G_{1}G_{2}}{G_{1}+G_{2}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G={\frac {G_{1}G_{2}}{G_{1}+G_{2}}}.}</annotation>
+</semantics>
+</math></span></span>
+For three conductances in series,
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle G={\frac {G_{1}G_{2}G_{3}}{G_{1}G_{2}+G_{1}G_{3}+G_{2}G_{3}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>G</mi>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<msub>
+<mi>G</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle G={\frac {G_{1}G_{2}G_{3}}{G_{1}G_{2}+G_{1}G_{3}+G_{2}G_{3}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Notation">Notation</h2></div>
+<p>The value of two components in parallel is often represented in equations by the <a class="online" href="https://en.wikipedia.org/wiki/Parallel_(operator)" title="Parallel (operator) — not included offline">parallel operator</a>, two vertical lines (∥), borrowing the <a class="online" href="https://en.wikipedia.org/wiki/Parallel_(geometry)#Symbol" title="Parallel (geometry) — not included offline">parallel lines notation from geometry</a>.
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R\equiv R_{1}\parallel R_{2}\equiv \left(R_{1}^{-1}+R_{2}^{-1}\right)^{-1}\equiv {\frac {R_{1}R_{2}}{R_{1}+R_{2}}}}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>R</mi>
+<mo>≡<!-- ≡ --></mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>∥<!-- ∥ --></mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>≡<!-- ≡ --></mo>
+<msup>
+<mrow>
+<mo>(</mo>
+<mrow>
+<msubsup>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msubsup>
+<mo>+</mo>
+<msubsup>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msubsup>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo>≡<!-- ≡ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R\equiv R_{1}\parallel R_{2}\equiv \left(R_{1}^{-1}+R_{2}^{-1}\right)^{-1}\equiv {\frac {R_{1}R_{2}}{R_{1}+R_{2}}}}</annotation>
+</semantics>
+</math></span></span>
+</p><p>This simplifies expressions that would otherwise become complicated by expansion of the terms.  For instance:
+<span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle R_{1}\parallel R_{2}\parallel R_{3}\equiv {\frac {R_{1}R_{2}R_{3}}{R_{1}R_{2}+R_{1}R_{3}+R_{2}R_{3}}}.}" display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<mo>∥<!-- ∥ --></mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>∥<!-- ∥ --></mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>≡<!-- ≡ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mrow>
+<mrow>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>1</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>2</mn>
+</mrow>
+</msub>
+<msub>
+<mi>R</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>3</mn>
+</mrow>
+</msub>
+</mrow>
+</mfrac>
+</mrow>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle R_{1}\parallel R_{2}\parallel R_{3}\equiv {\frac {R_{1}R_{2}R_{3}}{R_{1}R_{2}+R_{1}R_{3}+R_{2}R_{3}}}.}</annotation>
+</semantics>
+</math></span></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Applications">Applications</h2></div>
+<p>A common application of series circuit in consumer electronics is in batteries, where several cells connected in series are used to obtain a convenient operating voltage. Two disposable zinc cells in series might power a flashlight or remote control at 3 volts; the battery pack for a hand-held power tool might contain a dozen lithium-ion cells wired in series to provide 48 volts.
+</p><p>Series circuits were formerly used for lighting in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Electric_multiple_units" title="Electric multiple units — not included offline">electric multiple units</a> trains.  For example, if the supply voltage was 600 volts there might be eight 70-volt bulbs in series (total 560 volts) plus a <a href="Resistor.html" title="Resistor">resistor</a> to drop the remaining 40 volts.  Series circuits for train lighting were superseded, first by <a class="online" href="https://en.wikipedia.org/wiki/Motor%E2%80%93generator" title="Motor–generator — not included offline">motor–generators</a>, then by <a class="online" href="https://en.wikipedia.org/wiki/Solid-state_electronics" title="Solid-state electronics — not included offline">solid-state</a> devices.
+</p><p>Series resistance can also be applied to the arrangement of blood vessels within a given organ.  Each organ is supplied by a large artery, smaller arteries, arterioles, capillaries, and veins arranged in series. The total resistance is the sum of the individual resistances, as expressed by the following equation: <span class="texhtml"><i>R</i><sub>total</sub> = <i>R</i><sub>artery</sub> + <i>R</i><sub>arterioles</sub> + <i>R</i><sub>capillaries</sub></span>. The largest proportion of resistance in this series is contributed by the arterioles.<sup class="reference" id="cite_ref-BRS_3-0"><a href="#cite_note-BRS-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</p><p>Parallel resistance is illustrated by the <a href="Circulatory_system.html" title="Circulatory system">circulatory system</a>. Each organ is supplied by an artery that branches off the <a class="online" href="https://en.wikipedia.org/wiki/Aorta" title="Aorta — not included offline">aorta</a>. The total resistance of this parallel arrangement is expressed by the following equation: <span class="texhtml">1/<i>R</i><sub>total</sub> = 1/<i>R</i><sub>a</sub> + 1/<i>R</i><sub>b</sub> + ... + 1/<i>R</i><sub>n</sub></span>. <span class="texhtml"><i>R</i><sub>a</sub></span>, <span class="texhtml"><i>R</i><sub>b</sub></span>, and <span class="texhtml"><i>R</i><sub>n</sub></span> are the resistances of the renal, hepatic, and other arteries respectively. The total resistance is less than the resistance of any of the individual arteries.<sup class="reference" id="cite_ref-BRS_3-1"><a href="#cite_note-BRS-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1184024115">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .div-col{margin-top:0.3em;column-width:30em}.mw-parser-output .div-col-small{font-size:90%}.mw-parser-output .div-col-rules{column-rule:1px solid #aaa}.mw-parser-output .div-col dl,.mw-parser-output .div-col ol,.mw-parser-output .div-col ul{margin-top:0}.mw-parser-output .div-col li,.mw-parser-output .div-col dd{page-break-inside:avoid;break-inside:avoid-column}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="div-col">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Anti-parallel_(electronics)" title="Anti-parallel (electronics) — not included offline">Anti-parallel (electronics)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Electrical_impedance#Combining_impedances" title="Electrical impedance — not included offline">Combining impedances</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Current_divider" title="Current divider — not included offline">Current divider</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Equivalent_impedance_transforms" title="Equivalent impedance transforms — not included offline">Equivalent impedance transforms</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hydraulic_analogy" title="Hydraulic analogy — not included offline">Hydraulic analogy</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Network_analysis_(electrical_circuits)" title="Network analysis (electrical circuits) — not included offline">Network analysis (electrical circuits)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resistance_distance" title="Resistance distance — not included offline">Resistance distance</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Series-parallel_duality" title="Series-parallel duality — not included offline">Series-parallel duality</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Series-parallel_partial_order" title="Series-parallel partial order — not included offline">Series-parallel partial order</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Series_and_parallel_springs" title="Series and parallel springs — not included offline">Series and parallel springs</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Topology_(electrical_circuits)" title="Topology (electrical circuits) — not included offline">Topology (electrical circuits)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Voltage_divider" title="Voltage divider — not included offline">Voltage divider</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wheatstone_bridge" title="Wheatstone bridge — not included offline">Wheatstone bridge</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Y-%CE%94_transform" title="Y-Δ transform — not included offline">Y-Δ transform</a></li></ul>
+</div>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap"><ol class="references">
+<li id="cite_note-Resnick_1966-1"><span class="mw-cite-backlink">^ <a href="#cite_ref-Resnick_1966_1-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Resnick_1966_1-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-Resnick_1966_1-2"><sup><i><b>c</b></i></sup></a></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation book cs1 cs1-prop-long-vol" id="CITEREFResnickHalliday1966">Resnick, Robert; Halliday, David (1966). "Chapter 32". <i>Physics</i>. Vol. I and II (Combined international ed.). <a class="online" href="https://en.wikipedia.org/wiki/Wiley_(publisher)" title="Wiley (publisher) — not included offline">Wiley</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/LCCN_(identifier)" title="LCCN (identifier) — not included offline">LCCN</a> <a class="external text online" href="https://lccn.loc.gov/66-11527" rel="nofollow">66-11527</a>. Example 1.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Chapter+32&amp;rft.btitle=Physics&amp;rft.edition=Combined+international&amp;rft.pub=Wiley&amp;rft.date=1966&amp;rft_id=info%3Alccn%2F66-11527&amp;rft.aulast=Resnick&amp;rft.aufirst=Robert&amp;rft.au=Halliday%2C+David&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></span>
+</li>
+<li id="cite_note-Smith_1966-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-Smith_1966_2-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFSmith1966">Smith, R. J. (1966). <i>Circuits, Devices and Systems</i> (International ed.). New York: <a class="online" href="https://en.wikipedia.org/wiki/Wiley_(publisher)" title="Wiley (publisher) — not included offline">Wiley</a>. p. 21. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/LCCN_(identifier)" title="LCCN (identifier) — not included offline">LCCN</a> <a class="external text online" href="https://lccn.loc.gov/66-17612" rel="nofollow">66-17612</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Circuits%2C+Devices+and+Systems&amp;rft.place=New+York&amp;rft.pages=21&amp;rft.edition=International&amp;rft.pub=Wiley&amp;rft.date=1966&amp;rft_id=info%3Alccn%2F66-17612&amp;rft.aulast=Smith&amp;rft.aufirst=R.+J.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></span>
+</li>
+<li id="cite_note-BRS-3"><span class="mw-cite-backlink">^ <a href="#cite_ref-BRS_3-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-BRS_3-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFCostanzo">Costanzo, Linda S. <i>Physiology</i>. Board Review Series. p. 74.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Physiology&amp;rft.series=Board+Review+Series&amp;rft.pages=74&amp;rft.aulast=Costanzo&amp;rft.aufirst=Linda+S.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation book cs1" id="CITEREFWilliams2005">Williams, Tim (2005). <i>The Circuit Designer's Companion</i>. <a class="online" href="https://en.wikipedia.org/wiki/Butterworth-Heinemann" title="Butterworth-Heinemann — not included offline">Butterworth-Heinemann</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0-7506-6370-7</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Circuit+Designer%27s+Companion&amp;rft.pub=Butterworth-Heinemann&amp;rft.date=2005&amp;rft.isbn=0-7506-6370-7&amp;rft.aulast=Williams&amp;rft.aufirst=Tim&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></li>
+<li><cite class="citation magazine cs1"><a class="external text online" href="http://www.edn.com/design/components-and-packaging/4421194/Resistor-combinations--How-many-values-using-1kohm-resistors--" rel="nofollow">"Resistor combinations: How many values using 1K ohm resistors?"</a>. <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/EDN_magazine" title="EDN magazine — not included offline">EDN magazine</a></i>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=EDN+magazine&amp;rft.atitle=Resistor+combinations%3A+How+many+values+using+1K+ohm+resistors%3F&amp;rft_id=http%3A%2F%2Fwww.edn.com%2Fdesign%2Fcomponents-and-packaging%2F4421194%2FResistor-combinations--How-many-values-using-1kohm-resistors--&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></li>
+<li><cite class="citation book cs1 cs1-prop-foreign-lang-source" id="CITEREFGrotz2018">Grotz, Bernhard (2018-01-04). <a class="external text online" href="https://www.grund-wissen.de/physik/mechanik/festkoerper-fluessigkeiten-gase/fluessigkeiten.html" rel="nofollow">"Strömungswiderstand"</a>. <i>Mechanik der Flüssigkeiten</i> (in German).</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Str%C3%B6mungswiderstand&amp;rft.btitle=Mechanik+der+Fl%C3%BCssigkeiten&amp;rft.date=2018-01-04&amp;rft.aulast=Grotz&amp;rft.aufirst=Bernhard&amp;rft_id=https%3A%2F%2Fwww.grund-wissen.de%2Fphysik%2Fmechanik%2Ffestkoerper-fluessigkeiten-gase%2Ffluessigkeiten.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASeries+and+parallel+circuits"></span></li></ul></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Series_and_parallel_circuits&amp;oldid=1353953903" title="Last edited on 2026-05-13">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

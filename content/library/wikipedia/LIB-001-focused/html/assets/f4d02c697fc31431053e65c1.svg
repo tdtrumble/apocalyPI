@@ -1,0 +1,20 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="13.426ex" height="2.009ex" style="vertical-align: -0.338ex;" viewBox="0 -719.6 5780.5 865.1" role="img" focusable="false" xmlns="http://www.w3.org/2000/svg" aria-labelledby="MathJax-SVG-1-Title">
+<title id="MathJax-SVG-1-Title">{\displaystyle {\texttt {10010100001}}}</title>
+<defs aria-hidden="true">
+<path stroke-width="1" id="E1-MJTT-31" d="M99 461Q99 470 99 474T104 487T120 498T151 502Q213 517 251 596Q264 622 283 622Q308 622 319 597V76H373H401Q428 76 439 69T450 38Q450 11 428 1H127Q104 10 104 38Q104 62 115 69T153 76H181H235V269Q235 461 234 461Q184 426 137 424H133Q124 424 119 425T109 431T99 447V461Z"></path>
+<path stroke-width="1" id="E1-MJTT-30" d="M42 305Q42 450 111 535T257 621Q335 621 390 562Q482 468 482 306Q482 174 418 82T262 -10T106 82T42 305ZM257 545Q209 545 168 481T126 320Q126 220 162 147Q204 65 262 65Q318 65 358 139T398 320V328Q395 411 364 470T284 543Q270 545 257 545Z"></path>
+</defs>
+<g stroke="currentColor" fill="currentColor" stroke-width="0" transform="matrix(1 0 0 -1 0 0)" aria-hidden="true">
+ <use xlink:href="#E1-MJTT-31"></use>
+ <use xlink:href="#E1-MJTT-30" x="525" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="1051" y="0"></use>
+ <use xlink:href="#E1-MJTT-31" x="1576" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="2102" y="0"></use>
+ <use xlink:href="#E1-MJTT-31" x="2627" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="3153" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="3678" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="4204" y="0"></use>
+ <use xlink:href="#E1-MJTT-30" x="4729" y="0"></use>
+ <use xlink:href="#E1-MJTT-31" x="5255" y="0"></use>
+</g>
+</svg>

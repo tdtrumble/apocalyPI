@@ -1,0 +1,377 @@
+{
+  "files": [
+    {
+      "key": "R01",
+      "path": "content/source/manuals/LIB-126/iaru-emergency-telecommunications-2016.pdf",
+      "sha256": "c75728a01bf75e6a643998d50db21f792b758370a8ad2a896bdebc729b3f3ea4",
+      "bytes": 605522,
+      "pages": 94,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        48
+      ]
+    },
+    {
+      "key": "R02",
+      "path": "content/source/manuals/LIB-126/yaesu-FT60RE-operating-manual.pdf",
+      "sha256": "40bf4b132cea2b1605b7b74b220f40c906cf2c4e32f934800d59ac58989ad63f",
+      "bytes": 2028954,
+      "pages": 84,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": true,
+      "preview_pdf_pages": [
+        1,
+        2,
+        43
+      ]
+    },
+    {
+      "key": "R03",
+      "path": "content/source/manuals/LIB-126/yaesu-FT891-operating-manual.pdf",
+      "sha256": "17154a29374ffc2637e274ed8294d8dd8acad8cc191c8a2aefa35e2d7fd3ef4b",
+      "bytes": 20671641,
+      "pages": 62,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": true,
+      "preview_pdf_pages": [
+        1,
+        2,
+        32
+      ]
+    },
+    {
+      "key": "R04",
+      "path": "content/source/manuals/LIB-126/arrl-simple-wire-dipole.pdf",
+      "sha256": "c656cbbef7fa85504475ca7f1957f4889387697c50da8123d5cf32d61d2b9dde",
+      "bytes": 1876039,
+      "pages": 5,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": false,
+      "identity_verification": "Cover, article title and construction illustration visually confirmed",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "R05",
+      "path": "content/source/manuals/LIB-126/arrl-vhf-ground-plane.pdf",
+      "sha256": "c80b7ec741e618ff964faeb942bf28c09712ecc88b817fc9374fbfb4da38bbd4",
+      "bytes": 87757,
+      "pages": 2,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "R06",
+      "path": "content/source/manuals/LIB-126/fema-ics205-radio-plan.pdf",
+      "sha256": "cbe54dc5ae6de7af1d01f5c84c68031645f5d92b095763b3667ed13efd872377",
+      "bytes": 258133,
+      "pages": 3,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 99,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "R07",
+      "path": "content/source/manuals/LIB-126/fema-ics205a-communications-list.pdf",
+      "sha256": "f3900b90813d2f37f15c81e2a14e30b3ee4121239c27a895647b7c850330b36e",
+      "bytes": 55143,
+      "pages": 2,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 112,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "R08",
+      "path": "content/source/manuals/LIB-126/fema-ics213-general-message.pdf",
+      "sha256": "e745a3a7b78bea3295e33b1efbc291011a9b78bdd1c937115c8c5301e7b9454f",
+      "bytes": 26863,
+      "pages": 2,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 15,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "R09",
+      "path": "content/source/manuals/LIB-126/fema-ics214-activity-log.pdf",
+      "sha256": "fe7d710eb7c188c9b114b6dad08ed4ee72bf0883fc5f7b59f2f519e4fec3b87b",
+      "bytes": 422115,
+      "pages": 3,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 161,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "R10",
+      "path": "content/source/manuals/LIB-126/icom-IC2300H-instruction-manual.pdf",
+      "sha256": "1d7fe168ad4b73c213095e265557a364d81bc47fc74b20b0b452f9a2880d07f1",
+      "bytes": 21931548,
+      "pages": 66,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 17,
+      "encrypted": true,
+      "preview_pdf_pages": [
+        1,
+        2,
+        34
+      ]
+    },
+    {
+      "key": "R11",
+      "path": "content/source/manuals/LIB-126/icom-IC2300H-memory-programming.pdf",
+      "sha256": "0592a40b0dfdcae451f41f980d446ee54021d1d2198bd73b708e4a6d794bad50",
+      "bytes": 100772,
+      "pages": 1,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1
+      ]
+    },
+    {
+      "key": "R12",
+      "path": "content/source/manuals/LIB-126/midland-T71-T75-owner-manual.pdf",
+      "sha256": "01dff16a62c2f5e9d072d492f7844012967810e5d96153323122b040a65a830a",
+      "bytes": 2074323,
+      "pages": 20,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "key": "R13",
+      "path": "content/source/manuals/LIB-126/yaesu-FT891-advanced-manual.pdf",
+      "sha256": "7fc016e7ee72c3f6f2e6ccb9cd1ad0ecba2483e806fde65ec4757b7fee5373fa",
+      "bytes": 14251852,
+      "pages": 114,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": true,
+      "preview_pdf_pages": [
+        1,
+        2,
+        58
+      ]
+    },
+    {
+      "key": "W01",
+      "path": "content/source/manuals/LIB-125/nasa-fastener-design-RP1228.pdf",
+      "sha256": "7942e1937732b71a8a86b10b9c9454ea434220ffef7214cdb22696a5cc494602",
+      "bytes": 5345208,
+      "pages": 100,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        51
+      ]
+    },
+    {
+      "key": "W02",
+      "path": "content/source/manuals/LIB-125/tap-clearance-drill-sizes.pdf",
+      "sha256": "547dedd84af11f5d323a59c2cbc3b665eb58b38fdca4f7ad668460aa34741ef5",
+      "bytes": 273265,
+      "pages": 2,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "W03",
+      "path": "content/source/manuals/LIB-125/parker-oring-handbook-ORD5700.pdf",
+      "sha256": "30b2ce2e984a4551a0a718b03c697f0f16fdf49f908522e4e694bf05a2b7076e",
+      "bytes": 29925776,
+      "pages": 292,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        147
+      ]
+    },
+    {
+      "key": "W04",
+      "path": "content/source/manuals/LIB-125/skf-bearing-maintenance-handbook.pdf",
+      "sha256": "fb187363e7909b42f448eee2f9e15881138d6ffd6176699ea315175b70101bcf",
+      "bytes": 14182652,
+      "pages": 454,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": true,
+      "preview_pdf_pages": [
+        1,
+        2,
+        228
+      ]
+    },
+    {
+      "key": "W05",
+      "path": "content/source/manuals/LIB-125/gates-belt-preventive-maintenance.pdf",
+      "sha256": "7c4e616c3cb4fb1b0e78da6d096d6ae703f2beb2510229ecba2a8ca66410f3dd",
+      "bytes": 9428059,
+      "pages": 92,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        47
+      ]
+    },
+    {
+      "key": "W07",
+      "path": "content/source/manuals/LIB-125/fluke-abcs-of-dmms.pdf",
+      "sha256": "8ace9e8e58bf766d36f439ecc98307bf22987396e4e830335e3f5c8f83b05cff",
+      "bytes": 708541,
+      "pages": 8,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "key": "W08",
+      "path": "content/source/manuals/LIB-125/fluke-multimeter-safety.pdf",
+      "sha256": "f896ed808219ba7dc225c6ee64261a78db2feaa9f139c5f1322f0e3d70337414",
+      "bytes": 4171044,
+      "pages": 7,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 0,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "W09",
+      "path": "content/source/manuals/LIB-125/uponor-residential-plumbing-installation-1124.pdf",
+      "sha256": "ce5af2159873cf3a492b1638356766538c8f37c03de18037a179b5044f955f81",
+      "bytes": 13381437,
+      "pages": 76,
+      "pdf_parse_ok": true,
+      "all_pages_decoded": true,
+      "topic_identifier_found": true,
+      "identity_verification": "Text identifier checked; visual samples prepared",
+      "form_field_count": 67,
+      "encrypted": false,
+      "preview_pdf_pages": [
+        1,
+        2,
+        39
+      ]
+    }
+  ],
+  "pages": 1489,
+  "failures": [],
+  "scope": "All pages parsed and decoded; topic identifiers checked. Contact sheets sample covers, contents and middle pages; full technical and Pi reader review remain separate."
+}

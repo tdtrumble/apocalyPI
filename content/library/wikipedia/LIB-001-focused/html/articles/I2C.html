@@ -1,0 +1,1403 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>I2C</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>I2C</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en"><style data-mw-deduplicate="TemplateStyles:r1305433154">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}@media print{body.ns-0 .mw-parser-output .ambox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">Not to be confused with <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/I%C2%B2S" title="I²S — not included offline">I²S</a>; <a class="online" href="https://en.wikipedia.org/wiki/I3C_(bus)" title="I3C (bus) — not included offline">I3C</a>; or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/InterChip_USB" title="InterChip USB — not included offline">InterChip USB (IC-USB, HSIC, SSIC)</a>.</div>
+<style data-mw-deduplicate="TemplateStyles:r1358620234">
+/* start https://en.wikipedia.org/ */
+
+
+@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:#f8f9fa}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="infobox infobox-table"><caption class="infobox-title">I<sup>2</sup>C</caption><tbody><tr><td class="infobox-image" colspan="4">
+</td></tr><tr><th class="infobox-label" scope="row">Type</th><td class="infobox-data" colspan="3">
+<a href="Serial_communication.html" title="Serial communication">Serial communication</a> <a class="online" href="https://en.wikipedia.org/wiki/Bus_(computing)" title="Bus (computing) — not included offline">bus</a></td></tr><tr><th class="infobox-header" colspan="4" style="background:#ccccff;color:inherit;">Production history</th></tr><tr><th class="infobox-label" scope="row">Designer</th><td class="infobox-data" colspan="3">
+<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Philips_Semiconductors" title="Philips Semiconductors — not included offline">Philips Semiconductors</a><br/>(now <a class="online" href="https://en.wikipedia.org/wiki/NXP_Semiconductors" title="NXP Semiconductors — not included offline">NXP Semiconductors</a>)</td></tr><tr><th class="infobox-label" scope="row">Designed</th><td class="infobox-data" colspan="3">
+1980<span style="display:none"> (<span class="bday dtstart published updated">1980</span>)</span><sup class="reference" id="cite_ref-i2c-patent-NL_1-0"><a href="#cite_note-i2c-patent-NL-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup></td></tr><tr><th class="infobox-header" colspan="4" style="background:#ccccff;color:inherit;">Data</th></tr><tr><th class="infobox-label" scope="row">Data signal</th><td class="infobox-data" colspan="3">
+<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Open-collector" title="Open-collector — not included offline">Open-collector</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Open-drain" title="Open-drain — not included offline">open-drain</a></td></tr><tr><th class="infobox-label" scope="row">Width</th><td class="infobox-data" colspan="3">
+1-bit (SDA) with separate clock (SCL)</td></tr><tr><th class="infobox-label" scope="row">Bitrate</th><td class="infobox-data" colspan="3">
+0.1, 0.4, 1.0, 3.4 or <span class="nowrap"><span data-sort-value="7006500000000000000♠"></span>5.0 <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Megabit_per_second" title="Megabit per second — not included offline">Mbit/s</a></span> depending on mode</td></tr><tr><th class="infobox-label" scope="row">Protocol</th><td class="infobox-data" colspan="3">
+<a href="Serial_communication.html" title="Serial communication">Serial</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Half-duplex" title="Half-duplex — not included offline">half-duplex</a></td></tr><tr><th class="infobox-header" colspan="4" style="background:#ccccff;color:inherit;">Pinout</th></tr><tr><th class="infobox-label" scope="row">SDA</th><td class="infobox-data infobox-data-a">
+Data Pin</td></tr><tr><th class="infobox-label" scope="row">SCL</th><td class="infobox-data infobox-data-a">
+Clock Pin</td></tr></tbody></table>
+<p><b>I<sup>2</sup>C</b> (<b>Inter-Integrated Circuit</b>; pronounced as "<i title="English pronunciation respelling">eye-squared-see</i>" or "<i title="English pronunciation respelling">eye-two-see</i>"), alternatively known as <b>I2C</b> and <b>IIC</b>, is a <a class="online" href="https://en.wikipedia.org/wiki/Synchronous_circuit" title="Synchronous circuit — not included offline">synchronous</a>, <a class="online" href="https://en.wikipedia.org/wiki/Master%E2%80%93slave_(technology)" title="Master–slave (technology) — not included offline">multi-master/multi-slave</a>, <a class="online" href="https://en.wikipedia.org/wiki/Single-ended_signaling" title="Single-ended signaling — not included offline">single-ended</a>, <a href="Serial_communication.html" title="Serial communication">serial communication</a> <a class="online" href="https://en.wikipedia.org/wiki/Bus_(computing)" title="Bus (computing) — not included offline">bus</a> invented in 1980 by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Philips_Semiconductors" title="Philips Semiconductors — not included offline">Philips Semiconductors</a> (now <a class="online" href="https://en.wikipedia.org/wiki/NXP_Semiconductors" title="NXP Semiconductors — not included offline">NXP Semiconductors</a>).<sup class="reference" id="cite_ref-i2c-patent-NL_1-1"><a href="#cite_note-i2c-patent-NL-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup> It is widely used for attaching lower-speed peripheral <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Integrated_circuits" title="Integrated circuits — not included offline">integrated circuits</a> (ICs) to processors and <a class="online" href="https://en.wikipedia.org/wiki/Microcontroller" title="Microcontroller — not included offline">microcontrollers</a> in short-distance, intra-board communication.
+</p><p>The I<sup>2</sup>C bus can be found in a wide range of electronics applications where simplicity and low manufacturing cost are more important than speed. <a class="online" href="https://en.wikipedia.org/wiki/Personal_computer" title="Personal computer — not included offline">PC</a> components and systems which involve I<sup>2</sup>C include <a class="online" href="https://en.wikipedia.org/wiki/Serial_presence_detect" title="Serial presence detect — not included offline">serial presence detect</a> (SPD) <a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EEPROMs</a> on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Dual_in-line_memory_module" title="Dual in-line memory module — not included offline">dual in-line memory modules</a> (DIMMs) and <a class="online" href="https://en.wikipedia.org/wiki/Extended_Display_Identification_Data" title="Extended Display Identification Data — not included offline">Extended Display Identification Data</a> (EDID) for monitors via <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/VGA" title="VGA — not included offline">VGA</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DVI" title="DVI — not included offline">DVI</a>, and <a class="online" href="https://en.wikipedia.org/wiki/HDMI" title="HDMI — not included offline">HDMI</a> connectors. Common I<sup>2</sup>C applications include reading hardware monitors, sensors, <a class="online" href="https://en.wikipedia.org/wiki/Real-time_clock" title="Real-time clock — not included offline">real-time clocks</a>, controlling actuators, accessing low-speed <a class="online" href="https://en.wikipedia.org/wiki/Digital-to-analog_converter" title="Digital-to-analog converter — not included offline">DACs</a> and <a class="online" href="https://en.wikipedia.org/wiki/Analog-to-digital_converter" title="Analog-to-digital converter — not included offline">ADCs</a>, controlling simple <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/LCD" title="LCD — not included offline">LCD</a> or <a class="online" href="https://en.wikipedia.org/wiki/OLED" title="OLED — not included offline">OLED</a> displays, changing <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Computer_display" title="Computer display — not included offline">computer display</a> settings (e.g., backlight, contrast, hue, color balance) via <a class="online" href="https://en.wikipedia.org/wiki/Display_Data_Channel" title="Display Data Channel — not included offline">Display Data Channel</a>, and changing speaker volume.
+</p><p>A particular strength of I<sup>2</sup>C is the capability of a <a class="online" href="https://en.wikipedia.org/wiki/Microcontroller" title="Microcontroller — not included offline">microcontroller</a> to control a network of device chips with just two <a class="mw-redirect" href="General-purpose_input%252Foutput.html" title="General-purpose I/O">general-purpose I/O</a> pins. Many other bus technologies used in similar applications, such as <a class="mw-redirect" href="Serial_Peripheral_Interface.html" title="Serial Peripheral Interface Bus">Serial Peripheral Interface Bus</a> (SPI), require more pins and signals to connect multiple devices.
+</p><p><a class="online" href="https://en.wikipedia.org/wiki/System_Management_Bus" title="System Management Bus — not included offline">System Management Bus</a> (SMBus), defined by Intel and Duracell in 1994, is a subset of I<sup>2</sup>C, defining a stricter usage. One purpose of SMBus is to promote robustness and interoperability. Accordingly, modern I<sup>2</sup>C systems incorporate some policies and rules from SMBus, sometimes supporting both I<sup>2</sup>C and SMBus, requiring only minimal reconfiguration either by commanding or output pin use. System management for PC systems uses SMBus, whose pins are allocated in both conventional <a class="online" href="https://en.wikipedia.org/wiki/Peripheral_Component_Interconnect" title="Peripheral Component Interconnect — not included offline">PCI</a> and <a class="online" href="https://en.wikipedia.org/wiki/PCI_Express" title="PCI Express — not included offline">PCI Express</a> connectors.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Invention">Invention</h2></div>
+<p>In the European Patent EP0051332B1 Ad P.M.M. Moelands and Herman Schutte are named as inventors of the I2C bus. Both were working in 1980 as development engineers in the central application laboratory CAB of Philips in Eindhoven, where the I2C bus was developed as "Two-wire bus-system comprising a clock wire and a data wire for interconnecting a number of stations". The US patent was granted under number <style data-mw-deduplicate="TemplateStyles:r1041539562">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .citation{word-wrap:break-word}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="citation patent"><a class="external text online" href="https://worldwide.espacenet.com/textdoc?DB=EPODOC&amp;IDX=US4689740A" rel="nofollow">US 4689740A</a></span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Apatent&amp;rft.number=4689740A&amp;rft.cc=US&amp;rft.title="><span style="display: none;"> </span></span>. The internal development name of the bus was first COMIC, which was later changed to I2C. The patent was transferred to Koninklijke Philips NV.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Design">Design</h2></div><p>
+I<sup>2</sup>C patents and specifications used the terms <i><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Master/slave_(technology)" title="Master/slave (technology) — not included offline">master/slave</a></i> between 1980 and 2021.<sup class="reference" id="cite_ref-i2c-patent-NL_1-2"><a href="#cite_note-i2c-patent-NL-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-i2c-spec_3-0"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>  In 2021, revision 7 of the I<sup>2</sup>C specification changed the terms to <i>controller/target</i>.<sup class="reference" id="cite_ref-i2c-spec_3-1"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-mipi_4-0"><a href="#cite_note-mipi-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup> The technical definitions of such devices, and their roles on an I<sup>2</sup>C bus, remain unchanged.<sup class="reference" id="cite_ref-mipi_4-1"><a href="#cite_note-mipi-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup></p>
+<p>I<sup>2</sup>C uses only two <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal" title="Digital signal — not included offline">signals</a>: serial data line (SDA) and serial clock line (SCL). Both are bidirectional and <a class="online" href="https://en.wikipedia.org/wiki/Pull-up_resistor" title="Pull-up resistor — not included offline">pulled up with resistors</a>.<sup class="reference" id="cite_ref-i2c-spec_3-2"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup> Typical <a class="mw-redirect" href="Voltage.html" title="Voltages">voltages</a> used are +5 V or +3.3 V, although systems with other voltages are permitted.
+</p><p>The I<sup>2</sup>C <a href="#Reference_design">reference design</a> has a 7-bit <a class="online" href="https://en.wikipedia.org/wiki/Address_space" title="Address space — not included offline">address space</a>, with a rarely used 10-bit extension. Some vendors report 8-bit and 11-bit addresses instead, as the lowest bit in the first address byte is used to differentiate between write and read commands.<sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup>
+</p><p>Common I<sup>2</sup>C bus speeds are the <span class="nowrap"><span data-sort-value="7005100000000000000♠"></span>100 <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Kilobit_per_second" title="Kilobit per second — not included offline">kbit/s</a></span> <i>standard mode</i> and the <span class="nowrap">400 kbit/s</span> <i>fast mode</i>. There is also a <span class="nowrap">10 kbit/s</span> <i>low-speed mode</i>, but arbitrarily low clock frequencies are also allowed. Later revisions of I<sup>2</sup>C can host more nodes and run at faster speeds (<span class="nowrap">400 kbit/s</span> <i>fast mode</i>, <span class="nowrap">1 Mbit/s</span> <i>fast mode plus</i>, <span class="nowrap">3.4 Mbit/s</span> <i>high-speed mode</i>, and <span class="nowrap">5 Mbit/s</span> <i>ultra-fast mode</i>). These speeds are more widely used on embedded systems than on PCs.
+</p><p>Note that the bit rates are quoted for the transfers between controller (master) and target (slave) without clock stretching or other hardware overhead. Protocol overheads include a target address and perhaps a register address within the target device, as well as per-byte ACK/NACK bits. Thus the actual transfer rate of user data is lower than those peak bit rates alone would imply. For example, if each interaction with a target inefficiently allows only 1 byte of data to be transferred, the data rate will be less than half the peak bit rate.
+</p><p>The number of nodes that can exist on a given I<sup>2</sup>C bus is limited by the address space and also by the total bus <a class="online" href="https://en.wikipedia.org/wiki/Capacitance" title="Capacitance — not included offline">capacitance</a> of 400 <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Picofarad" title="Picofarad — not included offline">pF</a>, which restricts practical communication distances to a few meters. The relatively high impedance and low noise immunity require a common ground potential, which again restricts practical use to communication within the same PC board or small system of boards.
+</p>
+<table class="wikitable">
+<caption>I<sup>2</sup>C modes
+</caption>
+<tbody><tr>
+<th>Mode<sup class="reference" id="cite_ref-i2c-spec_3-3"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</th>
+<th>Maximum<br/>speed
+</th>
+<th>Maximum<br/>capacitance
+</th>
+<th>Drive
+</th>
+<th>Direction
+</th></tr>
+<tr>
+<td>Standard mode (Sm)
+</td>
+<td><span class="nowrap">100 kbit/s</span>
+</td>
+<td>400 <a class="online" href="https://en.wikipedia.org/wiki/Farad" title="Farad — not included offline">pF</a>
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Open_collector" title="Open collector — not included offline">Open drain</a>*
+</td>
+<td>Bidirectional
+</td></tr>
+<tr>
+<td>Fast mode (Fm)
+</td>
+<td><span class="nowrap">400 kbit/s</span>
+</td>
+<td>400 pF
+</td>
+<td>Open drain*
+</td>
+<td>Bidirectional
+</td></tr>
+<tr>
+<td>Fast mode plus (Fm+)
+</td>
+<td><span class="nowrap">1 Mbit/s</span>
+</td>
+<td>550 pF
+</td>
+<td>Open drain*
+</td>
+<td>Bidirectional
+</td></tr>
+<tr>
+<td>High-speed mode (Hs)
+</td>
+<td><span class="nowrap">1.7 Mbit/s</span>
+</td>
+<td>400 pF
+</td>
+<td>Open drain*
+</td>
+<td>Bidirectional
+</td></tr>
+<tr>
+<td>High-speed mode (Hs)
+</td>
+<td><span class="nowrap">3.4 Mbit/s</span>
+</td>
+<td>100 pF
+</td>
+<td>Open drain*
+</td>
+<td>Bidirectional
+</td></tr>
+<tr>
+<td>Ultra-fast mode (UFm)
+</td>
+<td><span class="nowrap">5 Mbit/s</span>
+</td>
+<td>?
+</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/Push%E2%80%93pull_output" title="Push–pull output — not included offline">Push–pull</a>
+</td>
+<td>Unidirectional
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading3"><h3 id="Reference_design">Reference design</h3></div>
+<p>The aforementioned reference design is a bus with a <a class="online" href="https://en.wikipedia.org/wiki/Clock_signal" title="Clock signal — not included offline">clock</a> (SCL) and data (SDA) lines with 7-bit addressing. The bus has two roles for nodes, either controller (master) or target (slave):
+</p>
+<ul><li>Controller (master) node: Node that generates the clock and initiates communication with targets (slaves).</li>
+<li>Target (slave) node: Node that receives the clock and responds when addressed by the controller (master).</li></ul>
+<p>The bus is a multi-controller bus, which means that any number of controller nodes can be present. Additionally, controller and target roles may be changed between messages (after a STOP is sent).
+</p><p>There may be four potential modes of operation for a given bus device, although most devices only use a single role and its two modes:
+</p>
+<ul><li>Controller (master) transmit: Controller node is sending data to a target (slave).</li>
+<li>Controller (master) receive: Controller node is receiving data from a target (slave).</li>
+<li>Target (slave) transmit: Target node is sending data to the controller (master).</li>
+<li>Target (slave) receive: Target node is receiving data from the controller (master).</li></ul>
+<p>In addition to 0 and 1 data bits, the I<sup>2</sup>C bus allows special START and STOP signals, which act as message delimiters and are distinct from the data bits. (This is in contrast to the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Start_bit" title="Start bit — not included offline">start bits</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Stop_bit" title="Stop bit — not included offline">stop bits</a> used in <a class="online" href="https://en.wikipedia.org/wiki/Asynchronous_serial_communication" title="Asynchronous serial communication — not included offline">asynchronous serial communication</a>, which are distinguished from data bits only by their timing.)
+</p><p>The controller is initially in controller transmit mode by sending a START followed by the 7-bit address of the target it wishes to communicate with, which is finally followed by a single bit representing whether it wishes to write (0) to or read (1) from the target.
+</p><p>If the target exists on the bus then it will respond with an <a class="online" href="https://en.wikipedia.org/wiki/Acknowledgement_(data_networks)" title="Acknowledgement (data networks) — not included offline">ACK</a> bit (active low for acknowledged) for that address. The controller then continues in either transmit or receive mode (according to the read/write bit it sent), and the target continues in the complementary mode (receive or transmit, respectively).
+</p><p>The address and the data bytes are sent <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Most_significant_bit" title="Most significant bit — not included offline">most significant bit</a> first. The start condition is indicated by a high-to-low transition of SDA with SCL high; the stop condition is indicated by a low-to-high transition of SDA with SCL high. All other transitions of SDA take place with SCL low.
+</p><p>If the controller wishes to write to the target, then it repeatedly sends a byte with the target sending an ACK bit. (In this situation, the controller is in controller transmit mode, and the target is in target receive mode.)
+</p><p>If the controller wishes to read from the target, then it repeatedly receives a byte from the target, the controller sending an ACK bit after every byte except the last one. (In this situation, the controller is in controller receive mode, and the target is in target transmit mode.)
+</p><p>An I<sup>2</sup>C transaction may consist of multiple messages. The controller terminates a message with a STOP condition if this is the end of the transaction or it may send another START condition to retain control of the bus for another message (a "combined format" transaction).
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Message_protocols">Message protocols</h3></div>
+<p>I<sup>2</sup>C defines basic types of transactions, each of which begins with a START and ends with a STOP:
+</p>
+<ul><li>Single message where a controller (master) writes data to a target (slave).</li>
+<li>Single message where a controller (master) reads data from a target (slave).</li>
+<li>Combined format, where a controller (master) issues at least two reads or writes to one or more targets (slaves).</li></ul>
+<p>In a combined transaction, each read or write begins with a START and the target address. The START conditions after the first are also called <i>repeated START</i> bits. Repeated STARTs are not preceded by STOP conditions, which is how targets know that the next message is part of the same transaction.
+</p><p>Any given target will only respond to certain messages, as specified in its product documentation.
+</p><p>Pure I<sup>2</sup>C systems support arbitrary message structures. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a> is restricted to nine of those structures, such as <i>read word N</i> and <i>write word N</i>, involving a single target. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMBus" title="PMBus — not included offline">PMBus</a> extends SMBus with a <i>Group</i> protocol, allowing multiple such SMBus transactions to be sent in one combined message. The terminating STOP indicates when those grouped actions should take effect. For example, one PMBus operation might reconfigure three power supplies (using three different I<sup>2</sup>C target addresses), and their new configurations would take effect at the same time: when they receive that STOP.
+</p><p>With only a few exceptions, neither I<sup>2</sup>C nor SMBus define message semantics, such as the meaning of data bytes in messages. Message semantics are otherwise product-specific. Those exceptions include messages addressed to the I<sup>2</sup>C <i>general call</i> address (0x00) or to the SMBus <i>Alert Response Address</i>; and messages involved in the SMBus <i>Address Resolution Protocol</i> (ARP) for dynamic address allocation and management.
+</p><p>In practice, most targets adopt request-response control models, where one or more bytes following a write command are treated as a command or address. Those bytes determine how subsequent written bytes are treated or how the target responds on subsequent reads. Most SMBus operations involve single-byte commands.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Messaging_example:_24C32_EEPROM">Messaging example: 24C32 EEPROM</h3></div>
+<p>One specific example is the 24C32 type <a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EEPROM</a>, which uses two request bytes that are called Address High and Address Low. (Accordingly, these EEPROMs are not usable by pure SMBus hosts, which support only single-byte commands or addresses.) These bytes are used for addressing bytes within the 32 <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Kilobit" title="Kilobit — not included offline">kbit</a> (or 4 <a class="online" href="https://en.wikipedia.org/wiki/Kilobyte" title="Kilobyte — not included offline">kB</a>) EEPROM address space. The same two-byte addressing is also used by larger EEPROMs, like the 24C512, which stores 512 kbits (or 64 kB). Writing data to and reading from these EEPROMs uses a simple protocol: the address is written, and then data is transferred until the end of the message. The data transfer part of the protocol can cause trouble on the SMBus, since the data bytes are not preceded by a count, and more than 32 bytes can be transferred at once. I<sup>2</sup>C EEPROMs smaller than 32 kbit, like the 2 kbit 24C02, are often used on the SMBus with inefficient single-byte data transfers to overcome this problem.
+</p><p>A single message writes to the EEPROM. After the START, the controller sends the chip's bus address with the direction bit clear (<i>write</i>), then sends the two-byte address of data within the EEPROM and then sends data bytes to be written starting at that address, followed by a STOP. When writing multiple bytes, all the bytes must be in the same 32-byte page. While it is busy saving those bytes to memory, the EEPROM will not respond to further I<sup>2</sup>C requests. (That is another incompatibility with SMBus: SMBus devices must always respond to their bus addresses.)
+</p><p>To read starting at a particular address in the EEPROM, a combined message is used. After a START, the controller first writes that chip's bus address with the direction bit clear (<i>write</i>) and then the two bytes of EEPROM data address. It then sends a (repeated) START and the EEPROM's bus address with the direction bit set (<i>read</i>). The EEPROM will then respond with the data bytes beginning at the specified EEPROM data address — a combined message: first a write, then a read. The controller issues an ACK after each read byte except the last byte, and then issues a STOP. The EEPROM increments the address after each data byte transferred; multi-byte reads can retrieve the entire contents of the EEPROM using one combined message.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Physical_layer">Physical layer</h3></div>
+<p>At the <a class="online" href="https://en.wikipedia.org/wiki/Physical_layer" title="Physical layer — not included offline">physical layer</a>, both SCL and SDA lines are an <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Open-drain" title="Open-drain — not included offline">open-drain</a> (<a class="online" href="https://en.wikipedia.org/wiki/MOSFET" title="MOSFET — not included offline">MOSFET</a>) or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Open-collector" title="Open-collector — not included offline">open-collector</a> (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/BJT" title="BJT — not included offline">BJT</a>) bus design, thus a <a class="online" href="https://en.wikipedia.org/wiki/Pull-up_resistor" title="Pull-up resistor — not included offline">pull-up resistor</a> is needed for each line. A logic "0" is output by pulling the line to ground, and a logic "1" is output by letting the line float (output <a class="online" href="https://en.wikipedia.org/wiki/High_impedance" title="High impedance — not included offline">high impedance</a>) so that the pull-up resistor pulls it high. A line is never actively driven high. This wiring allows multiple nodes to connect to the bus without short circuits from signal contention. High-speed systems (and some others) may use a <a class="online" href="https://en.wikipedia.org/wiki/Current_source" title="Current source — not included offline">current source</a> instead of a resistor to pull up only SCL or both SCL and SDA, to accommodate higher bus capacitance and enable faster rise times.
+</p><p>An important consequence of this is that multiple nodes may be driving the lines simultaneously. If <i>any</i> node is driving the line low, it will be low. Nodes that are trying to transmit a logical one (i.e., letting the line float high) can detect this and conclude that another node is active at the same time.
+</p><p>When used on SCL, this is called <i>clock stretching</i> and is a flow-control mechanism for targets. When used on SDA, this is called <a class="online" href="https://en.wikipedia.org/wiki/Arbiter_(electronics)" title="Arbiter (electronics) — not included offline">arbitration</a> and ensures that there is only one transmitter at a time.
+</p><p>When idle, both lines are high. To start a transaction, SDA is pulled low while SCL remains high. It is illegal<sup class="reference" id="cite_ref-i2c-spec_3-5"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup><sup class="reference nowrap"><span title="Page: 14">: 14 </span></sup> to transmit a stop marker by releasing SDA to float high again (although such a "void message" is usually harmless), so the next step is to pull SCL low.
+</p><p>Except for the start and stop signals, the SDA line only changes while the clock is low; transmitting a data bit consists of pulsing the clock line high while holding the data line steady at the desired level.
+</p><p>While SCL is low, the transmitter (initially the controller) sets SDA to the desired value and (after a small delay to let the value propagate) lets SCL float high. The controller then waits for SCL to actually go high; this will be delayed by the finite rise time of the SCL signal (the <a class="online" href="https://en.wikipedia.org/wiki/RC_time_constant" title="RC time constant — not included offline">RC time constant</a> of the <a class="online" href="https://en.wikipedia.org/wiki/Pull-up_resistor" title="Pull-up resistor — not included offline">pull-up resistor</a> and the <a class="online" href="https://en.wikipedia.org/wiki/Parasitic_capacitance" title="Parasitic capacitance — not included offline">parasitic capacitance</a> of the bus) and may be additionally delayed by a target's clock stretching.
+</p><p>Once SCL is high, the controller waits a minimum time (4 μs for standard-speed I<sup>2</sup>C) to ensure that the receiver has seen the bit, then pulls it low again. This completes transmission of one bit.
+</p><p>After every 8 data bits in one direction, an "acknowledge" bit is transmitted in the other direction. The transmitter and receiver switch roles for one bit, and the original receiver transmits a single "0" bit (ACK) back. If the transmitter sees a "1" bit (NACK) instead, it learns that:
+</p>
+<ul><li>(If controller transmitting to target) The target is unable to accept the data. No such target, command not understood, or unable to accept any more data.</li>
+<li>(If target transmitting to controller) The controller wishes the transfer to stop after this data byte.</li></ul>
+<p>Only the SDA line changes direction during acknowledge bits; the SCL is always controlled by the controller.
+</p><p>After the acknowledge bit, the clock line is low and the controller may do one of three things:
+</p>
+<ul><li>Begin transferring another byte of data: the transmitter sets SDA, and the controller pulses SCL high.</li>
+<li>Send a "Stop": Set SDA low, let SCL go high, then let SDA go high. This releases the I<sup>2</sup>C bus.</li>
+<li>Send a "Repeated start": Set SDA high, let SCL go high, then pull SDA low again. This starts a new I<sup>2</sup>C bus message without releasing the bus.</li></ul>
+<div class="mw-heading mw-heading4"><h4 id="Clock_stretching_using_SCL">Clock stretching using SCL</h4></div>
+<p>One of the more significant features of the I<sup>2</sup>C protocol is clock stretching. An addressed target device may hold the clock line (SCL) low after receiving (or sending) a byte, indicating that it is not yet ready to process more data. The controller that is communicating with the target may not finish the transmission of the current bit, but must wait until the clock line actually goes high. If the target is clock-stretching, the clock line will still be low (because the connections are <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Open-drain" title="Open-drain — not included offline">open-drain</a>). The same is true if a second, slower, controller tries to drive the clock at the same time. (If there is more than one controller, all but one of them will normally lose arbitration.)
+</p><p>The controller must wait until it observes the clock line going high, and an additional minimal time (4 μs for standard <span class="nowrap">100 kbit/s</span> I<sup>2</sup>C) before pulling the clock low again.
+</p><p>Although the controller may also hold the SCL line low for as long as it desires (this is not allowed since Rev. 6 of the protocol – subsection 3.1.1), the term "clock stretching" is normally used only when targets do it. Although in theory any clock pulse may be stretched, generally it is the intervals before or after the acknowledgment bit that are used. For example, if the target is a <a class="online" href="https://en.wikipedia.org/wiki/Microcontroller" title="Microcontroller — not included offline">microcontroller</a>, its I<sup>2</sup>C interface could stretch the clock after each byte, until the software decides whether to send a positive acknowledgment or a NACK.
+</p><p>Clock stretching is the only time in I<sup>2</sup>C where the target drives SCL. Many targets do not need to clock stretch and thus treat SCL as strictly an input with no circuitry to drive it. Some controllers, such as those found inside custom <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ASIC" title="ASIC — not included offline">ASICs</a>, may not support clock stretching; often these devices will be labeled as a "two-wire interface" and not I<sup>2</sup>C.
+</p><p>To maximize bus <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Throughput" title="Throughput — not included offline">throughput</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a> places limits on how far clocks may be stretched. Hosts and targets adhering to those limits cannot block access to the bus for more than a short time, which is not a guarantee made by pure I<sup>2</sup>C systems.
+</p>
+<div class="mw-heading mw-heading4"><h4 id="Arbitration_using_SDA">Arbitration using SDA</h4></div>
+<p>Every controller monitors the bus for start and stop bits and does not start a message while another controller is keeping the bus busy. However, two controllers may start transmission at about the same time; in this case, arbitration occurs. Target transmit mode can also be arbitrated when a controller addresses multiple targets, but this is less common. In contrast to protocols (such as <a href="Ethernet.html" title="Ethernet">Ethernet</a>) that use random back-off delays before issuing a retry, I<sup>2</sup>C has a deterministic arbitration policy. Each transmitter checks the level of the data line (SDA) and compares it with the levels it expects; if they do not match, that transmitter has lost arbitration and drops out of this protocol interaction.
+</p><p>If one transmitter sets SDA to 1 (not driving a signal) and a second transmitter sets it to 0 (pull to ground), the result is that the line is low. The first transmitter then observes that the level of the line is different from that expected and concludes that another node is transmitting. The first node to notice such a difference is the one that loses arbitration: it stops driving SDA. If it is a controller, it also stops driving SCL and waits for a STOP; then it may try to reissue its entire message. In the meantime, the other node has not noticed any difference between the expected and actual levels on SDA and therefore continues transmission. It can do so without problems because so far the signal has been exactly as it expected; no other transmitter has disturbed its message.
+</p><p>If the two controllers are sending a message to two different targets, the one sending the lower target address always "wins" arbitration in the address stage. Since the two controllers may send messages to the same target address, and addresses sometimes refer to multiple targets, arbitration must sometimes continue into the data stages.
+</p><p>Arbitration occurs very rarely, but is necessary for proper multi-controller support. As with clock stretching, not all devices support arbitration. Those that do, generally label themselves as supporting "multi-controller" communication.
+</p><p>One case which must be handled carefully in multi-controller I<sup>2</sup>C implementations is that of the controllers talking to each other. One controller may lose arbitration to an incoming message, and must change its role from controller to target in time to acknowledge its own address.
+</p><p>In the extremely rare case that two controllers simultaneously send identical messages, both will regard the communication as successful, but the target will only see one message. For this reason, when a target can be accessed by multiple controllers, every command recognized by the target either must be <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Idempotent" title="Idempotent — not included offline">idempotent</a> or must be guaranteed never to be issued by two controllers at the same time. (For example, a command which is issued by only one controller need not be idempotent, nor is it necessary for a specific command to be idempotent when some mutual exclusion mechanism ensures that only one controller can be caused to issue that command at any given time.)
+</p>
+<div class="mw-heading mw-heading4"><h4 id="Arbitration_in_SMBus">Arbitration in SMBus</h4></div>
+<p>While I<sup>2</sup>C only arbitrates between controllers, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a> uses arbitration in three additional contexts, where multiple targets respond to the controller, and one gets its message through.
+</p>
+<ul><li>Although conceptually a single-controller bus, a target device that supports the "host notify protocol" acts as a controller to perform the notification. It seizes the bus and writes a 3-byte message to the reserved "SMBus Host" address (0x08), passing its address and two bytes of data. When two targets try to notify the host at the same time, one of them will lose arbitration and need to retry.</li>
+<li>An alternative target notification system uses the separate SMBALERT# signal to request attention. In this case, the host performs a 1-byte read from the reserved "SMBus Alert Response Address" (0x0C), which is a kind of broadcast address. All alerting targets respond with a data byte containing their own address. When the target successfully transmits its own address (winning arbitration against others) it stops raising that interrupt. In both this and the preceding case, arbitration ensures that one target's message will be received, and the others will know they must retry.</li>
+<li>SMBus also supports an "address resolution protocol", wherein devices return a 16-byte "Unique Device Identifier" (UDID).  Multiple devices may respond; the one with the lowest UDID will win arbitration and be recognized.</li></ul>
+<div class="mw-heading mw-heading4"><h4 id="Arbitration_in_PMBus">Arbitration in PMBus</h4></div>
+<p><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMBus" title="PMBus — not included offline">PMBus</a> version 1.3 extends the SMBus alert response protocol in its "zone read" protocol.<sup class="reference" id="cite_ref-7"><a href="#cite_note-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> Targets may be grouped into "zones", and all targets in a zone may be addressed to respond, with their responses masked (omitting unwanted information), inverted (so wanted information is sent as 0 bits, which win arbitration), or reordered (so the most significant information is sent first). Arbitration ensures that the highest priority response is the one first returned to the controller.
+</p><p>PMBus reserves I<sup>2</sup>C addresses 0x28 and 0x37 for zone reads and writes, respectively.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Differences_between_modes">Differences between modes</h3></div>
+<p>There are several possible operating modes for I<sup>2</sup>C communication. All are compatible in that the <span class="nowrap">100 kbit/s</span> <i>standard mode</i> may always be used, but combining devices of different capabilities on the same bus can cause issues, as follows:
+</p>
+<ul><li><i>Fast mode</i> is highly compatible and simply tightens several of the timing parameters to achieve <span class="nowrap">400 kbit/s</span> speed. <i>Fast mode</i> is widely supported by I<sup>2</sup>C target devices, so a controller may use it as long as it knows that the bus capacitance and pull-up strength allow it.</li>
+<li><i>Fast mode plus</i> achieves up to <span class="nowrap">1 Mbit/s</span> using more powerful (20 mA) drivers and pull-ups to achieve faster rise and fall times. Compatibility with <i>standard</i> and <i>fast mode</i> devices (with 3 mA pull-down capability) can be achieved if there is some way to reduce the strength of the pull-ups when talking to them.</li>
+<li><i>High speed mode</i> (<span class="nowrap">3.4 Mbit/s</span>) is compatible with normal I<sup>2</sup>C devices on the same bus, but requires the controller have an active pull-up on the clock line, which is enabled during high speed transfers. The first data bit is transferred with a normal open-drain rising clock edge, which may be stretched. For the remaining seven data bits and the ACK, the controller drives the clock high at the appropriate time and the target may not stretch it. All high-speed transfers are preceded by a single-byte "controller code" at fast or standard speed. This code serves three purposes:
+<ol><li>it tells high-speed target devices to change to high-speed timing rules,</li>
+<li>it ensures that fast or normal speed devices will not try to participate in the transfer (because it does not match their address), and</li>
+<li>because it identifies the controller (there are eight controller codes, and each controller must use a different one), it ensures that arbitration is complete before the high-speed portion of the transfer, and so the high-speed portion need not make allowances for that ability.</li></ol></li>
+<li><i>Ultra-Fast mode</i> is essentially a write-only I<sup>2</sup>C subset, which is incompatible with other modes except in that it is easy to add support for it to an existing I<sup>2</sup>C interface hardware design. Only one controller is permitted, and it actively drives data lines at all times to achieve a <span class="nowrap">5 Mbit/s</span> transfer rate. Clock stretching, arbitration, read transfers, and acknowledgements are all omitted. It is mainly intended for animated <a class="online" href="https://en.wikipedia.org/wiki/LED_display" title="LED display — not included offline">LED displays</a> where a transmission error would only cause an inconsequential brief visual <a class="online" href="https://en.wikipedia.org/wiki/Glitch" title="Glitch — not included offline">glitch</a>. The resemblance to other I<sup>2</sup>C bus modes is limited to:
+<ul><li>the start and stop conditions are used to delimit transfers,</li>
+<li>I<sup>2</sup>C addressing allows multiple target devices to share the bus without <a class="mw-redirect" href="Serial_Peripheral_Interface.html" title="SPI bus">SPI bus</a> style target select signals, and</li>
+<li>a ninth clock pulse is sent per byte transmitted, marking the position of the unused acknowledgement bits.</li></ul></li></ul>
+<p>Some of the vendors provide a so-called non-standard <i>Turbo mode</i> with a speed up to <span class="nowrap">1.4 Mbit/s</span>.
+</p><p>In all modes, the clock frequency is controlled by the controller(s), and a longer-than-normal bus may be operated at a slower-than-nominal speed by <a class="online" href="https://en.wikipedia.org/wiki/Underclocking" title="Underclocking — not included offline">underclocking</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Circuit_interconnections">Circuit interconnections</h3></div>
+<p>I<sup>2</sup>C is popular for interfacing peripheral circuits to prototyping systems, such as the <a class="online" href="https://en.wikipedia.org/wiki/Arduino" title="Arduino — not included offline">Arduino</a> and <a href="Raspberry_Pi.html" title="Raspberry Pi">Raspberry Pi</a>. I<sup>2</sup>C does not employ a standardized connector; however, board designers have created various wiring schemes for I<sup>2</sup>C interconnections. To minimize the possible damage due to plugging 0.1-inch headers in backwards, some developers have suggested using alternating signal and power connections of the following wiring schemes: (GND, SCL, VCC, SDA) or (VCC, SDA, GND, SCL).<sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>
+</p><p>The vast majority of applications use I<sup>2</sup>C in the way it was originally designed—peripheral ICs directly wired to a processor on the same printed circuit board, and therefore over relatively short distances of less than 1 foot (30 cm), without a connector. However using a differential driver, an alternate version of I<sup>2</sup>C can communicate up to 20 meters (possibly over 100 meters) over <a class="online" href="https://en.wikipedia.org/wiki/Category_5_cable" title="Category 5 cable — not included offline">CAT5</a> or other cable.<sup class="reference" id="cite_ref-9"><a href="#cite_note-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-10"><a href="#cite_note-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup>
+</p><p>Several standard connectors carry I<sup>2</sup>C signals. For example, the <a class="online" href="https://en.wikipedia.org/wiki/UEXT" title="UEXT — not included offline">UEXT</a>, the 10-pin iPack,<sup class="reference" id="cite_ref-11"><a href="#cite_note-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup> and the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/6P6C" title="6P6C — not included offline">6P6C</a> <a class="online" href="https://en.wikipedia.org/wiki/Lego_Mindstorms_NXT#Connector" title="Lego Mindstorms NXT — not included offline">Lego Mindstorms NXT connectors</a> carry I<sup>2</sup>C.<sup class="reference" id="cite_ref-12"><a href="#cite_note-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-14"><a href="#cite_note-14"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-15"><a href="#cite_note-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup> Every <a class="online" href="https://en.wikipedia.org/wiki/HDMI" title="HDMI — not included offline">HDMI</a> and most <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DVI" title="DVI — not included offline">DVI</a> and <a class="online" href="https://en.wikipedia.org/wiki/VGA_connector" title="VGA connector — not included offline">VGA connectors</a> carry <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/DDC2" title="DDC2 — not included offline">DDC2</a> data over I<sup>2</sup>C. Additionally, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/8P8C" title="8P8C — not included offline">8P8C</a> connectors and a <a class="online" href="https://en.wikipedia.org/wiki/Category_5_cable" title="Category 5 cable — not included offline">CAT5 cable</a> normally used for the <a class="online" href="https://en.wikipedia.org/wiki/Ethernet_physical_layer" title="Ethernet physical layer — not included offline">Ethernet physical layer</a> can sometimes be used to carry differential-encoded<sup class="reference" id="cite_ref-16"><a href="#cite_note-16"><span class="cite-bracket">[</span>16<span class="cite-bracket">]</span></a></sup> or boosted single-ended I<sup>2</sup>C signals.<sup class="reference" id="cite_ref-17"><a href="#cite_note-17"><span class="cite-bracket">[</span>17<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Buffering_and_multiplexing">Buffering and multiplexing</h3></div>
+<p>When there are many I<sup>2</sup>C devices in a system, there can be a need to include bus <a class="online" href="https://en.wikipedia.org/wiki/Data_buffer" title="Data buffer — not included offline">buffers</a> or <a class="online" href="https://en.wikipedia.org/wiki/Multiplexer" title="Multiplexer — not included offline">multiplexers</a> to split large bus segments into smaller ones. This can be necessary to keep the capacitance of a bus segment below the allowable value or to allow multiple devices with the same address to be separated by a multiplexer. Many types of multiplexers and buffers exist and all must take into account the fact that I<sup>2</sup>C lines are specified to be bidirectional. Multiplexers can be implemented with analog switches, which can tie one segment to another. Analog switches maintain the bidirectional nature of the lines but do not isolate the capacitance of one segment from another or provide buffering capability.
+</p><p>Buffers can be used to isolate capacitance on one segment from another and/or allow I<sup>2</sup>C to be sent over longer cables or traces. Buffers for bi-directional lines such as I<sup>2</sup>C must use one of several schemes for preventing latch-up. I<sup>2</sup>C is open-drain, so buffers must drive a low on one side when they see a low on the other. One method for preventing latch-up is for a buffer to have carefully selected input and output levels such that the output level of its driver is higher than its input threshold, preventing it from triggering itself. For example, a buffer may have an input threshold of 0.4 V for detecting a low, but an output low level of 0.5 V. This method requires that all other devices on the bus have thresholds which are compatible and often means that multiple buffers implementing this scheme cannot be put in series with one another.
+</p><p>Alternatively, other types of buffers exist that implement current amplifiers or keep track of the state (i.e., which side drove the bus low) to prevent latch-up. The state method typically means that an unintended pulse is created during a hand-off when one side is driving the bus low, then the other drives it low, then the first side releases (this is common during an I<sup>2</sup>C acknowledgement).
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Sharing_SCL_between_multiple_buses">Sharing SCL between multiple buses</h3></div>
+<p>When having a single controller, it is possible to have multiple I<sup>2</sup>C buses share the same SCL line.<sup class="reference" id="cite_ref-18"><a href="#cite_note-18"><span class="cite-bracket">[</span>18<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-19"><a href="#cite_note-19"><span class="cite-bracket">[</span>19<span class="cite-bracket">]</span></a></sup> The packets on each bus are either sent one after the other or at the same time. This is possible because the communication on each bus can be subdivided into alternating short periods with high SCL followed by short periods with low SCL. And the clock can be stretched if one bus needs more time in one state.
+</p><p>Advantages are using target devices with the same address at the same time and saving connections or a faster throughput by using several data lines at the same time.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Line_state_table">Line state table</h3></div>
+<p>These tables show the various atomic states and bit operations that may occur during an I<sup>2</sup>C message.
+</p>
+<table class="wikitable">
+<caption>Line state
+</caption>
+<tbody><tr>
+<th>Type
+</th>
+<th>Inactive bus
+<p>(N)
+</p>
+</th>
+<th>Start
+<p>(S)
+</p>
+</th>
+<th>Idle
+<p>(i)
+</p>
+</th>
+<th>Stop
+<p>(P)
+</p>
+</th>
+<th>Clock stretching
+<p>(CS)
+</p>
+</th></tr>
+<tr>
+<th>Note
+</th>
+<td>Free to claim arbitration
+</td>
+<td>Bus claiming (controller)
+</td>
+<td>Bus claimed (controller)
+</td>
+<td>Bus freeing (controller)
+</td>
+<td>Paused by target
+</td></tr>
+<tr>
+<th>SDA
+</th>
+<td>Passive pullup
+</td>
+<td><b>Falling edge (controller)</b>
+</td>
+<td><b>Held low (controller)</b>
+</td>
+<td><b>Rising edge (controller)</b>
+</td>
+<td>Don't care
+</td></tr>
+<tr>
+<th>SCL
+</th>
+<td>Passive pullup
+</td>
+<td>Passive pullup
+</td>
+<td>Passive pullup
+</td>
+<td>Passive pullup
+</td>
+<td><b>Held low (target)</b>
+</td></tr></tbody></table>
+<table class="wikitable">
+<caption>Line state
+</caption>
+<tbody><tr>
+<th rowspan="2">Type
+</th>
+<th colspan="2">Sending one data bit (1) (0)
+<p>(SDA is set/sampled after SCL to avoid false state detection)
+</p>
+</th>
+<th colspan="2">Receiver reply with ACK bit
+<p>(Byte received from sender)
+</p>
+</th>
+<th colspan="2">Receiver reply with NACK bit
+<p>(Byte not received from sender)
+</p>
+</th></tr>
+<tr>
+<th>Bit setup (Bs)
+</th>
+<th>Ready to sample (Bx)
+</th>
+<th>Bit setup (Bs)
+</th>
+<th>ACK (A)
+</th>
+<th>Bit setup (Bs)
+</th>
+<th>NACK (A')
+</th></tr>
+<tr>
+<th>Note
+</th>
+<td>Sender set bit (controller/target)
+</td>
+<td>Receiver sample bit (controller/target)
+</td>
+<td>Sender transmitter hi-Z
+</td>
+<td>Sender sees SDA is low
+</td>
+<td>Sender transmitter hi-Z
+</td>
+<td>Sender sees SDA is high
+</td></tr>
+<tr>
+<th>SDA
+</th>
+<td>Set bit (after SCL falls)
+</td>
+<td>Capture bit (after SCL rises)
+</td>
+<td colspan="2">Held low by receiver (after SCL falls)
+</td>
+<td colspan="2">Driven high (or passive high) by receiver (after SCL falls)
+</td></tr>
+<tr>
+<th>SCL
+</th>
+<td><b>Falling edge (controller)</b>
+</td>
+<td><b>Rising edge (controller)</b>
+</td>
+<td><b>Falling edge (controller)</b>
+</td>
+<td><b>Rising edge (controller)</b>
+</td>
+<td><b>Falling edge (controller)</b>
+</td>
+<td><b>Rising edge (controller)</b>
+</td></tr></tbody></table>
+<table class="wikitable">
+<caption>Line state (repeated start)
+</caption>
+<tbody><tr>
+<th>Type
+</th>
+<th colspan="4">Setting up for a (Sr) signal after an ACK/NACK
+</th>
+<th>Repeated start (Sr)
+</th></tr>
+<tr>
+<th>Note
+</th>
+<td><b><u>Start here from ACK</u></b>
+</td>
+<td colspan="2">Avoiding stop (P) state
+</td>
+<td><b><u>Start here from NACK</u></b>
+</td>
+<td>Same as start (S) signal
+</td></tr>
+<tr>
+<th>SDA
+</th>
+<td>Was held low for ACK
+</td>
+<td>Rising edge
+</td>
+<td>Passive high
+</td>
+<td>Passive high
+</td>
+<td><b>Falling edge (controller)</b>
+</td></tr>
+<tr>
+<th>SCL
+</th>
+<td><b>Falling edge (controller)</b>
+</td>
+<td>Held low
+</td>
+<td><b>Rising edge (controller)</b>
+</td>
+<td>Passive high
+</td>
+<td>Passive pullup
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading3"><h3 id="Addressing_structure">Addressing structure</h3></div>
+<div class="mw-heading mw-heading4"><h4 id="7-bit_addressing">7-bit addressing</h4></div>
+<table class="wikitable">
+<tbody><tr>
+<th>Field:
+</th>
+<th>S
+</th>
+<td colspan="7">I<sup>2</sup>C address field
+</td>
+<td>R/W'
+</td>
+<td>A
+</td>
+<td>I<sup>2</sup>C message sequences...
+</td>
+<td>P
+</td></tr>
+<tr>
+<th>Type
+</th>
+<th rowspan="5">Start
+</th>
+<th colspan="8">Byte 1
+</th>
+<th rowspan="5">ACK
+</th>
+<th rowspan="5">Byte X, etc.
+<p>Rest of the read or write
+</p><p>message goes here
+</p>
+</th>
+<th rowspan="5">Stop
+</th></tr>
+<tr>
+<th>Bit position in byte X
+</th>
+<th>7
+</th>
+<th>6
+</th>
+<th>5
+</th>
+<th>4
+</th>
+<th>3
+</th>
+<th>2
+</th>
+<th>1
+</th>
+<th>0
+</th></tr>
+<tr>
+<th>7-bit address pos
+</th>
+<th>7
+</th>
+<th>6
+</th>
+<th>5
+</th>
+<th>4
+</th>
+<th>3
+</th>
+<th>2
+</th>
+<th>1
+</th></tr>
+<tr>
+<td rowspan="2">Note
+</td>
+<td rowspan="2">MSB
+</td>
+<td colspan="5" rowspan="2">
+</td>
+<td rowspan="2">LSB
+</td>
+<td>1 = Read
+</td></tr>
+<tr>
+<td>0 = Write
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading4"><h4 id="10-bit_addressing">10-bit addressing</h4></div>
+<table class="wikitable">
+<tbody><tr>
+<th>Field:
+</th>
+<th>S
+</th>
+<td colspan="5">10-bit mode indicator
+</td>
+<td colspan="2">Upper addr
+</td>
+<td>R/W'
+</td>
+<td>A
+</td>
+<td colspan="8">Lower address field
+</td>
+<td>A
+</td>
+<td>I<sup>2</sup>C message sequences
+</td>
+<td>P
+</td></tr>
+<tr>
+<th>Type
+</th>
+<th rowspan="6">Start
+</th>
+<th colspan="8">Byte 1
+</th>
+<th rowspan="6">ACK
+</th>
+<th colspan="8">Byte 2
+</th>
+<th rowspan="6">ACK
+</th>
+<th rowspan="6">Byte X etc.
+<p>Rest of the read or write
+</p><p>message goes here
+</p>
+</th>
+<th rowspan="6">Stop
+</th></tr>
+<tr>
+<th>Bit position in byte X
+</th>
+<th>7
+</th>
+<th>6
+</th>
+<th>5
+</th>
+<th>4
+</th>
+<th>3
+</th>
+<th>2
+</th>
+<th>1
+</th>
+<th>0
+</th>
+<th>7
+</th>
+<th>6
+</th>
+<th>5
+</th>
+<th>4
+</th>
+<th>3
+</th>
+<th>2
+</th>
+<th>1
+</th>
+<th>0
+</th></tr>
+<tr>
+<th>Bit value
+</th>
+<th>1
+</th>
+<th>1
+</th>
+<th>1
+</th>
+<th>1
+</th>
+<th>0
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th>
+<th>X
+</th></tr>
+<tr>
+<th>10-bit address pos
+</th>
+<th colspan="5">
+</th>
+<th>10
+</th>
+<th>9
+</th>
+<th>
+</th>
+<th>8
+</th>
+<th>7
+</th>
+<th>6
+</th>
+<th>5
+</th>
+<th>4
+</th>
+<th>3
+</th>
+<th>2
+</th>
+<th>1
+</th></tr>
+<tr>
+<td rowspan="2">Note
+</td>
+<td colspan="5" rowspan="2">Indicates 10-bit mode
+</td>
+<td rowspan="2">MSB
+</td>
+<td rowspan="2">
+</td>
+<td>1 = Read
+</td>
+<td colspan="7" rowspan="2">
+</td>
+<td rowspan="2">LSB
+</td></tr>
+<tr>
+<td>0 = Write
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading3"><h3 id="Reserved_addresses_in_7-bit_address_space">Reserved addresses in 7-bit address space</h3></div>
+<p>Two groups of 8 addresses each are reserved for special functions:
+</p>
+<ul><li>From: <code>0000 000</code> to <code>0000 111</code></li>
+<li>From: <code>1111 000</code> to <code>1111 111</code></li></ul>
+<table class="wikitable">
+<tbody><tr>
+<th rowspan="3">Reserved<br/>address<br/>index
+</th>
+<th colspan="3">8-bit byte
+</th>
+<th rowspan="3">Description
+</th></tr>
+<tr>
+<th colspan="2">7-bit address
+</th>
+<th>R/W value
+</th></tr>
+<tr>
+<th>MSB<br/>(4-bit)
+</th>
+<th>LSB<br/>(3-bit)
+</th>
+<th>1-bit
+</th></tr>
+<tr>
+<td>1
+</td>
+<td>0000
+</td>
+<td>000
+</td>
+<td>0
+</td>
+<td>General call
+</td></tr>
+<tr>
+<td>2
+</td>
+<td>0000
+</td>
+<td>000
+</td>
+<td>1
+</td>
+<td>Start byte
+</td></tr>
+<tr>
+<td>3
+</td>
+<td>0000
+</td>
+<td>001
+</td>
+<td>X
+</td>
+<td>CBUS address
+</td></tr>
+<tr>
+<td>4
+</td>
+<td>0000
+</td>
+<td>010
+</td>
+<td>X
+</td>
+<td>Reserved for different bus format
+</td></tr>
+<tr>
+<td>5
+</td>
+<td>0000
+</td>
+<td>011
+</td>
+<td>X
+</td>
+<td>Reserved for future purpose
+</td></tr>
+<tr>
+<td>6
+</td>
+<td>0000
+</td>
+<td>1XX
+</td>
+<td>X
+</td>
+<td>HS-mode controller code
+</td></tr>
+<tr>
+<td>7
+</td>
+<td>1111
+</td>
+<td>1XX
+</td>
+<td>1
+</td>
+<td>Device ID
+</td></tr>
+<tr>
+<td>8
+</td>
+<td>1111
+</td>
+<td>0XX
+</td>
+<td>X
+</td>
+<td>10-bit target (slave) addressing
+</td></tr></tbody></table>
+<p>In addition, the remaining 112 addresses are designated for specific classes of devices, and some of them are further reserved by either related standards or common usage.
+</p><p>SMBus reserves some additional addresses. In particular, <code>0001 000</code> is reserved for the SMBus host, which may be used by controller-capable devices, <code>0001 100</code> is the "SMBus alert response address" which is polled by the host after an out-of-band interrupt, and <code>1100 001</code> is the default address which is initially used by devices capable of dynamic address assignment.
+</p><p><br/>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Non-reserved_addresses_in_7-bit_address_space">Non-reserved addresses in 7-bit address space</h3></div>
+<table class="wikitable">
+<tbody><tr>
+<th>MSB (4-bit)</th>
+<th>Typical usage<sup class="reference" id="cite_ref-20"><a href="#cite_note-20"><span class="cite-bracket">[</span>20<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-21"><a href="#cite_note-21"><span class="cite-bracket">[</span>21<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-22"><a href="#cite_note-22"><span class="cite-bracket">[</span>22<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-DDC/CI_23-0"><a href="#cite_note-DDC/CI-23"><span class="cite-bracket">[</span>23<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-24"><a href="#cite_note-24"><span class="cite-bracket">[</span>24<span class="cite-bracket">]</span></a></sup>
+</th></tr>
+<tr>
+<td>0001</td>
+<td>Digital receivers, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>
+</td></tr>
+<tr>
+<td>0010</td>
+<td>TV video line decoders, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/IPMB" title="IPMB — not included offline">IPMB</a>
+</td></tr>
+<tr>
+<td>0011</td>
+<td>AV <a class="online" href="https://en.wikipedia.org/wiki/Codec" title="Codec — not included offline">codecs</a>
+</td></tr>
+<tr>
+<td>0100</td>
+<td>Video encoders, <a class="mw-redirect" href="General-purpose_input%252Foutput.html" title="GPIO">GPIO</a> expanders
+</td></tr>
+<tr>
+<td>0101</td>
+<td><a class="online" href="https://en.wikipedia.org/wiki/ACCESS.bus" title="ACCESS.bus — not included offline">ACCESS.bus</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMBus" title="PMBus — not included offline">PMBus</a>
+</td></tr>
+<tr>
+<td>0110</td>
+<td>VESA <a class="online" href="https://en.wikipedia.org/wiki/Display_Data_Channel" title="Display Data Channel — not included offline">DDC</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/PMBus" title="PMBus — not included offline">PMBus</a>
+</td></tr>
+<tr>
+<td>0111</td>
+<td>Display controller
+</td></tr>
+<tr>
+<td>1000</td>
+<td>TV signal processing, audio processing, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>
+</td></tr>
+<tr>
+<td>1001</td>
+<td>AV switching, <a class="online" href="https://en.wikipedia.org/wiki/Analog-to-digital_converter" title="Analog-to-digital converter — not included offline">ADCs</a> and <a class="online" href="https://en.wikipedia.org/wiki/Digital-to-analog_converter" title="Digital-to-analog converter — not included offline">DACs</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/IPMB" title="IPMB — not included offline">IPMB</a>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>
+</td></tr>
+<tr>
+<td>1010</td>
+<td>Storage memory, <a class="online" href="https://en.wikipedia.org/wiki/Real-time_clock" title="Real-time clock — not included offline">real-time clock</a>
+</td></tr>
+<tr>
+<td>1011</td>
+<td>AV processors
+</td></tr>
+<tr>
+<td>1100</td>
+<td><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Phase_locked_loop" title="Phase locked loop — not included offline">PLLs</a> and tuners, modulators and demodulators, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>
+</td></tr>
+<tr>
+<td>1101</td>
+<td>AV processors and decoders, audio power amplifiers, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>
+</td></tr>
+<tr>
+<td>1110</td>
+<td>AV <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Colour_space" title="Colour space — not included offline">colour space</a> converters
+</td></tr>
+</tbody></table>
+<p>Although MSB <code>1111</code> is reserved for Device ID and 10-bit target (slave) addressing, it is also used by VESA <a class="online" href="https://en.wikipedia.org/wiki/Display_Data_Channel" title="Display Data Channel — not included offline">DDC</a> display dependent devices such as <a class="online" href="https://en.wikipedia.org/wiki/Pointing_device" title="Pointing device — not included offline">pointing devices</a>.<sup class="reference" id="cite_ref-DDC/CI_23-1"><a href="#cite_note-DDC/CI-23"><span class="cite-bracket">[</span>23<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Transaction_format">Transaction format</h3></div>
+<p>An I<sup>2</sup>C <i>transaction</i> consists of one or more <i>messages</i>. Each message begins with a start symbol, and the transaction ends with a stop symbol. Start symbols after the first, which begin a message but not a transaction, are referred to as <i>repeated start</i> symbols.
+</p><p>Each message is a read or a write. A transaction consisting of a single message is called either a read or a write transaction. A transaction consisting of multiple messages is called a combined transaction. The most common form of the latter is a write message providing intra-device address information, followed by a read message.
+</p><p>Many I<sup>2</sup>C devices do not distinguish between a combined transaction and the same messages sent as separate transactions, but not all. The device ID protocol requires a single transaction; targets are forbidden from responding if they observe a stop symbol. Configuration, calibration or self-test modes that cause the target to respond unusually are also often automatically terminated at the end of a transaction.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Timing_diagram">Timing diagram</h3></div>
+<ol><li>Data transfer is initiated with a <i>start</i> condition (S) signalled by SDA being pulled low while SCL stays high.</li>
+<li>SCL is pulled low, and SDA sets the first data bit level while keeping SCL low (during blue bar time).</li>
+<li>The data is sampled (received) when SCL rises for the first bit (B1). For a bit to be valid, SDA must not change between a rising edge of SCL and the subsequent falling edge (the entire green bar time).</li>
+<li>This process repeats, SDA transitioning while SCL is low, and the data being read while SCL is high (B2 through Bn).</li>
+<li>The final bit is followed by a clock pulse, during which SDA is pulled low in preparation for the <i>stop</i> bit.</li>
+<li>A <i>stop</i> condition (P) is signalled when SCL rises, followed by SDA rising.</li></ol>
+<p>To avoid false marker detection, there is a minimum delay between the SCL falling edge and changing SDA, and between changing SDA and the SCL rising edge. The minimum delay time is dependent upon the data transfer rate in use. Note that an I<sup>2</sup>C message containing <span class="texhtml mvar" style="font-style:italic;">n</span> data bits (including acknowledgements) contains <span class="texhtml"><i>n</i> + 1</span> clock pulses.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Software_Design">Software Design</h3></div>
+<p>I<sup>2</sup>C lends itself to a "bus driver" software design. Software for attached devices is written to call a "bus driver" that handles the actual low-level I<sup>2</sup>C hardware. This permits the driver code for attached devices to port easily to other hardware, including a bit-banging design.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Operating_system_support">Operating system support</h2></div>
+<ul><li>In <a class="online" href="https://en.wikipedia.org/wiki/AmigaOS" title="AmigaOS — not included offline">AmigaOS</a> one can use the i2c.resource component<sup class="reference" id="cite_ref-25"><a href="#cite_note-25"><span class="cite-bracket">[</span>25<span class="cite-bracket">]</span></a></sup> for AmigaOS 4.x and <a class="online" href="https://en.wikipedia.org/wiki/MorphOS" title="MorphOS — not included offline">MorphOS</a> 3.x or the shared library <i>i2c.library</i> by Wilhelm Noeker for older systems.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Arduino" title="Arduino — not included offline">Arduino</a> developers can use the "Wire" library.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CircuitPython" title="CircuitPython — not included offline">CircuitPython</a> and <a class="online" href="https://en.wikipedia.org/wiki/MicroPython" title="MicroPython — not included offline">MicroPython</a> developers can use the busio.I2C or machine.I2C classes respectively.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Maximite" title="Maximite — not included offline">Maximite</a> supports I<sup>2</sup>C communications natively as part of its MMBasic.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PICAXE" title="PICAXE — not included offline">PICAXE</a> uses the i2c and hi2c commands.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ECos" title="ECos — not included offline">eCos</a> supports I<sup>2</sup>C for several hardware architectures.</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ChibiOS/RT" title="ChibiOS/RT — not included offline">ChibiOS/RT</a> supports I<sup>2</sup>C for several hardware architectures.</li>
+<li><span class="anchor" id="BSD"></span><span class="anchor" id="FreeBSD"></span><span class="anchor" id="OpenBSD"></span><span class="anchor" id="NetBSD"></span><a class="online" href="https://en.wikipedia.org/wiki/FreeBSD" title="FreeBSD — not included offline">FreeBSD</a>, <a class="online" href="https://en.wikipedia.org/wiki/NetBSD" title="NetBSD — not included offline">NetBSD</a> and <a class="online" href="https://en.wikipedia.org/wiki/OpenBSD" title="OpenBSD — not included offline">OpenBSD</a> also provide an I<sup>2</sup>C framework, with support for a number of common controllers and sensors.
+<ul><li>Since <a class="online" href="https://en.wikipedia.org/wiki/OpenBSD" title="OpenBSD — not included offline">OpenBSD</a> 3.9 (released 1 May 2006<span style="display:none"> (<span class="bday dtstart published updated">2006-05-01</span>)</span>), a central <style data-mw-deduplicate="TemplateStyles:r886049734">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .monospaced{font-family:monospace,monospace}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="monospaced">i2c_scan</span> subsystem probes all possible sensor chips at once during boot, using an <a class="online" href="https://en.wikipedia.org/wiki/Ad_hoc" title="Ad hoc — not included offline">ad hoc</a> weighting scheme and a local caching function for reading register values from the I<sup>2</sup>C targets;<sup class="reference" id="cite_ref-i2c_scan_26-0"><a href="#cite_note-i2c_scan-26"><span class="cite-bracket">[</span>26<span class="cite-bracket">]</span></a></sup> this makes it possible to probe sensors on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/General_purpose_technology" title="General purpose technology — not included offline">general-purpose</a> <a class="online" href="https://en.wikipedia.org/wiki/Commercial_off-the-shelf" title="Commercial off-the-shelf — not included offline">off-the-shelf</a> i386/amd64 hardware during boot without any configuration by the user nor a noticeable probing delay; the matching procedures of the individual drivers then only has to rely on a string-based "friendly-name" for matching;<sup class="reference" id="cite_ref-mmath_27-0"><a href="#cite_note-mmath-27"><span class="cite-bracket">[</span>27<span class="cite-bracket">]</span></a></sup> as a result, most I<sup>2</sup>C sensor drivers are automatically enabled by default in applicable architectures without ill effects on stability; individual sensors, both I<sup>2</sup>C and otherwise, are exported to the userland through the sysctl <a class="online" href="https://en.wikipedia.org/wiki/Hw.sensors" title="Hw.sensors — not included offline">hw.sensors</a> framework. As of March 2019, OpenBSD has over two dozen device drivers on I<sup>2</sup>C that export some kind of a sensor through the <a class="online" href="https://en.wikipedia.org/wiki/Hw.sensors" title="Hw.sensors — not included offline">hw.sensors</a> framework, and the majority of these drivers are fully enabled by default in i386/amd64 <code>GENERIC</code> kernels of OpenBSD.</li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/NetBSD" title="NetBSD — not included offline">NetBSD</a>, over two dozen I<sup>2</sup>C target devices exist that feature hardware monitoring sensors, which are accessible through the sysmon <a class="online" href="https://en.wikipedia.org/wiki/Envsys" title="Envsys — not included offline">envsys</a> framework as <a class="online" href="https://en.wikipedia.org/wiki/Property_list" title="Property list — not included offline">property lists</a>. On general-purpose hardware, each driver has to do its own probing; hence, all drivers for the I<sup>2</sup>C targets are disabled by default in NetBSD in <code>GENERIC</code> i386/amd64 builds.</li></ul></li>
+<li>In <a href="Linux.html" title="Linux">Linux</a>, I<sup>2</sup>C is handled with a device driver for the specific device, and another for the I<sup>2</sup>C (or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/SMBus" title="SMBus — not included offline">SMBus</a>) adapter to which it is connected. Hundreds of such drivers are part of current Linux kernel releases.</li>
+<li>In <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Mac_OS_X" title="Mac OS X — not included offline">Mac OS X</a>, there are about two dozen I<sup>2</sup>C kernel extensions that communicate with sensors for reading voltage, current, temperature, motion, and other physical status.</li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/Microsoft_Windows" title="Microsoft Windows — not included offline">Microsoft Windows</a>, I<sup>2</sup>C is implemented by the respective device drivers of much of the industry's available hardware. For <a class="online" href="https://en.wikipedia.org/wiki/Human_interface_device" title="Human interface device — not included offline">HID</a> embedded/<a class="online" href="https://en.wikipedia.org/wiki/System_on_a_chip" title="System on a chip — not included offline">SoC</a> devices, Windows 8 and later have an integrated I²C bus driver.<sup class="reference" id="cite_ref-28"><a href="#cite_note-28"><span class="cite-bracket">[</span>28<span class="cite-bracket">]</span></a></sup></li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/Windows_CE" title="Windows CE — not included offline">Windows CE</a>, I<sup>2</sup>C is implemented by the respective device drivers of much of the industry's available hardware.</li>
+<li>Unison OS, a POSIX RTOS for IoT, supports I<sup>2</sup>C for several MCU and MPU hardware architectures.</li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/RISC_OS" title="RISC OS — not included offline">RISC OS</a>, I<sup>2</sup>C is provided with a generic I<sup>2</sup>C interface from the IO controller and supported from the OS module system</li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/Sinclair_QDOS" title="Sinclair QDOS — not included offline">Sinclair QDOS</a> and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Minerva_(QDOS_reimplementation)" title="Minerva (QDOS reimplementation) — not included offline">Minerva</a> <a class="online" href="https://en.wikipedia.org/wiki/Sinclair_QL" title="Sinclair QL — not included offline">QL</a> <a class="mw-redirect" href="Operating_system.html" title="Operating systems">operating systems</a> I<sup>2</sup>C is supported by a set of extensions provided by TF Services.</li>
+<li>In <a class="online" href="https://en.wikipedia.org/wiki/Zephyr_(operating_system)" title="Zephyr (operating system) — not included offline">Zephyr OS</a>, I<sup>2</sup>C is supported through the i2c device driver API.<sup class="reference" id="cite_ref-29"><a href="#cite_note-29"><span class="cite-bracket">[</span>29<span class="cite-bracket">]</span></a></sup> This API provides a generic interface for communicating with I<sup>2</sup>C devices, allowing for a wide range of I<sup>2</sup>C devices to be supported.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Development_tools">Development tools</h2></div>
+<p>When developing or troubleshooting systems using I<sup>2</sup>C, visibility at the level of hardware signals can be important.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Host_adapters">Host adapters</h3></div>
+<p>There are a number of I<sup>2</sup>C host adapter hardware solutions for making an I<sup>2</sup>C controller or target connection to host computers, running <a href="Linux.html" title="Linux">Linux</a>, <a class="online" href="https://en.wikipedia.org/wiki/Mac_(computer)" title="Mac (computer) — not included offline">Mac</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Windows" title="Windows — not included offline">Windows</a>. Most options are <a href="USB.html" title="USB">USB</a>-to-I<sup>2</sup>C adapters. Not all of them require proprietary drivers or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/APIs" title="APIs — not included offline">APIs</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Protocol_analyzers">Protocol analyzers</h3></div>
+<p>I<sup>2</sup>C protocol analyzers are tools that sample an I<sup>2</sup>C bus and decode the electrical signals to provide a higher-level view of the data being transmitted on the bus.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Logic_analyzers">Logic analyzers</h3></div>
+<p>When developing and/or troubleshooting the I<sup>2</sup>C bus, examination of hardware signals can be very important. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Logic_analyzers" title="Logic analyzers — not included offline">Logic analyzers</a> are tools that collect, analyze, decode, and store signals, so people can view the high-speed waveforms at their leisure. Logic analyzers display time stamps of each signal level change, which can help find protocol problems. Most logic analyzers have the capability to decode bus signals into high-level protocol data and show ASCII data.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Popular_cable_systems">Popular cable systems</h2></div>
+<p>On various off-the-shelf modules, there are some main connectors and pinouts:<sup class="reference" id="cite_ref-30"><a href="#cite_note-30"><span class="cite-bracket">[</span>30<span class="cite-bracket">]</span></a></sup>
+</p>
+<ul><li><i>Qwiic</i>: introduced by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Sparkfun" title="Sparkfun — not included offline">Sparkfun</a> in 2017, uses 4-pin <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/JST_SH" title="JST SH — not included offline">JST SH</a> 1.0mm connectors<sup class="reference" id="cite_ref-31"><a href="#cite_note-31"><span class="cite-bracket">[</span>31<span class="cite-bracket">]</span></a></sup>
+<ul><li>pinout: GND, Vcc (3.3V), SDA, SCL</li></ul></li>
+<li><i>STEMMA QT</i>: introduced by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Adafruit" title="Adafruit — not included offline">Adafruit</a> in 2018, is not necessarily<sup class="reference" id="cite_ref-32"><a href="#cite_note-32"><span class="cite-bracket">[</span>32<span class="cite-bracket">]</span></a></sup> compatible with Qwiic, due to allowing a wider voltage range (3V–5V); device board size is standardized
+<ul><li>pinout: GND, Vcc (3V–5V), SDA, SCL</li></ul></li>
+<li><i>STEMMA</i>: by Adafruit, utilizes 4-pin <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/JST_PH" title="JST PH — not included offline">JST PH</a> 2.0mm connectors (3-pin connectors are meant for analog/PWM use)<sup class="reference" id="cite_ref-33"><a href="#cite_note-33"><span class="cite-bracket">[</span>33<span class="cite-bracket">]</span></a></sup>
+<ul><li>pinout: GND, Vcc (3V–5V), SDA, SCL</li></ul></li>
+<li><i>Grove</i>: by Seeed Studio, utilizes 4-pin 2.0mm proprietary connectors, known as A2005 series, or 1125S-4P<sup class="reference" id="cite_ref-34"><a href="#cite_note-34"><span class="cite-bracket">[</span>34<span class="cite-bracket">]</span></a></sup>
+<ul><li>pinout: GND, Vcc (3.3/5V), SDA, SCL</li></ul></li>
+<li><i>Gravity</i>: by DFRobot utilizes 4-pin <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/JST_PH" title="JST PH — not included offline">JST PH</a> 2.0mm connectors, same connector as STEMMA but with different pin use<sup class="reference" id="cite_ref-35"><a href="#cite_note-35"><span class="cite-bracket">[</span>35<span class="cite-bracket">]</span></a></sup>
+<ul><li>pinout: SDA, SCL, GND, Vcc (3.3/5V)</li></ul></li>
+<li><i>nodeLynk Interface</i>: utilizes 4-pin Molex SL 70553 series 2.54mm connectors
+<ul><li>pinout: SCL, SDA, Vcc (5V), GND</li></ul></li>
+<li><i>Breakout Garden</i>: by <a class="online" href="https://en.wikipedia.org/wiki/Pimoroni" title="Pimoroni — not included offline">Pimoroni</a> utilizes 5-pin 2.54mm <a class="online" href="https://en.wikipedia.org/wiki/Edge_connector" title="Edge connector — not included offline">edge connector</a> on 1.6mm thick circuitboard; pinout compatible with Raspberry Pi header
+<ul><li>pinout: Vcc (2V to 6V), SDA, SCL, unused/interrupt, GND</li></ul></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/UEXT" title="UEXT — not included offline">UEXT</a></i>: by Olimex is a 5x2 2.54mm shrouded header connector, implementing together I<sup>2</sup>C, <a href="Serial_Peripheral_Interface.html" title="Serial Peripheral Interface">SPI</a>, and <a class="mw-redirect" href="Universal_asynchronous_receiver-transmitter.html" title="UART">UART</a></li>
+<li><i><a class="online" href="https://en.wikipedia.org/wiki/Pmod_Interface" title="Pmod Interface — not included offline">Pmod Interface</a></i>: by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Digilent" title="Digilent — not included offline">Digilent</a>, a 6-pin single-line 2.54mm header connector, used for I<sup>2</sup>C, SPI, or UART; often on <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/FPGA" title="FPGA — not included offline">FPGA</a> boards
+<ul><li>pinout ("type 6", the I<sup>2</sup>C variant): unused/GPIO/interrupt from slave to master, unused/GPIO/reset, SCL, SDA, GND, Vcc (3.3V)</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Limitations">Limitations</h2></div>
+<p>The assignment of target addresses is a weakness of I<sup>2</sup>C. Seven bits are too few to prevent address collisions between the many thousands of available devices. What alleviates the issue of address collisions between different vendors and also allows connecting to several identical devices is that manufacturers dedicate pins that can be used to set the target address to one of a few address options per device. Two or three pins is typical, and with many devices, there are three or more wiring options per address pin.<sup class="reference" id="cite_ref-LTC4151_36-0"><a href="#cite_note-LTC4151-36"><span class="cite-bracket">[</span>36<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-max7314_37-0"><a href="#cite_note-max7314-37"><span class="cite-bracket">[</span>37<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-ucd9111_38-0"><a href="#cite_note-ucd9111-38"><span class="cite-bracket">[</span>38<span class="cite-bracket">]</span></a></sup>
+</p><p>10-bit I<sup>2</sup>C addresses are not yet widely used, and many host operating systems do not support them.<sup class="reference" id="cite_ref-39"><a href="#cite_note-39"><span class="cite-bracket">[</span>39<span class="cite-bracket">]</span></a></sup> Neither is the complex SMBus "ARP" scheme for dynamically assigning addresses (other than for PCI cards with SMBus presence, for which it is required).
+</p><p>Automatic bus configuration is a related issue. A given address may be used by a number of different protocol-incompatible devices in various systems, and hardly any device types can be detected at runtime. For example, <code>0x51</code> may be used by a 24LC02 or 24C32 <a class="online" href="https://en.wikipedia.org/wiki/EEPROM" title="EEPROM — not included offline">EEPROM</a>, with incompatible addressing; or by a PCF8563 <a class="online" href="https://en.wikipedia.org/wiki/Real-time_clock" title="Real-time clock — not included offline">RTC</a>, which cannot reliably be distinguished from either (without changing device state, which might not be allowed). The only reliable configuration mechanisms available to hosts involve out-of-band mechanisms such as tables provided by system firmware, which list the available devices. Again, this issue can partially be addressed by ARP in SMBus systems, especially when vendor and product identifiers are used, but that has not really caught on. The Rev. 3 version of the I<sup>2</sup>C specification adds a device ID mechanism.
+</p><p>I<sup>2</sup>C supports a limited range of speeds. Hosts supporting the multi-megabit speeds are rare. Support for the Fm+ <span class="nowrap">1 Mbit/s</span> speed is more widespread, since its electronics are simple variants of what is used at lower speeds. Many devices do not support the <span class="nowrap">400 kbit/s</span> speed (in part because SMBus does not yet support it). I<sup>2</sup>C nodes implemented in software (instead of dedicated hardware) may not even support the <span class="nowrap">100 kbit/s</span> speed; so the whole range defined in the specification is rarely usable. All devices must at least partially support the highest speed used or they may spuriously detect their device address.
+</p><p>Devices are allowed to stretch clock cycles to suit their particular needs, which can starve bandwidth needed by faster devices and increase latencies when talking to other device addresses. Bus capacitance also places a limit on the transfer speed, especially when current sources are not used to decrease signal rise times.
+</p><p>Because I<sup>2</sup>C is a shared bus, there is the potential for any device to have a fault and hang the entire bus. For example, if any device holds the SDA or SCL line low, it prevents the controller from sending START or STOP commands to reset the bus.<sup class="reference" id="cite_ref-40"><a href="#cite_note-40"><span class="cite-bracket">[</span>40<span class="cite-bracket">]</span></a></sup> Thus it is common for designs to include a reset signal that provides an external method of resetting the bus devices. However, many devices do not have a dedicated reset pin, forcing the designer to put in circuitry to allow devices to be power-cycled if they need to be reset.
+</p><p>Because of these limits (address management, bus configuration, potential faults, speed), few I<sup>2</sup>C bus segments have even a dozen devices. Instead, it is common for systems to have several smaller segments. One might be dedicated to use with high-speed devices for low-latency power management. Another might be used to control a few devices where latency and throughput are not important issues; yet another segment might be used only to read EEPROM chips describing add-on cards (such as the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Serial_Presence_Detect" title="Serial Presence Detect — not included offline">SPD</a> standard used with DRAM sticks).
+</p><p>On very low-power systems, the pull-up resistors can use more power than the entire rest of the design combined. On these, the resistors are often powered by a switchable voltage source, such as a DIO from a microcontroller. The pull-ups also limit the speed of the bus and have a small additional cost. Therefore, some designers are turning to other serial buses that do not need pull-ups, such as <a class="online" href="https://en.wikipedia.org/wiki/I3C_(bus)" title="I3C (bus) — not included offline">I3C</a> or <a href="Serial_Peripheral_Interface.html" title="Serial Peripheral Interface">SPI</a>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Derivative_technologies">Derivative technologies</h2></div>
+<p>I<sup>2</sup>C is the basis for the <a class="online" href="https://en.wikipedia.org/wiki/ACCESS.bus" title="ACCESS.bus — not included offline">ACCESS.bus</a>, the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/VESA" title="VESA — not included offline">VESA</a> <a class="online" href="https://en.wikipedia.org/wiki/Display_Data_Channel" title="Display Data Channel — not included offline">Display Data Channel</a> (DDC) interface, the <a class="online" href="https://en.wikipedia.org/wiki/System_Management_Bus" title="System Management Bus — not included offline">System Management Bus</a> (SMBus), <a class="online" href="https://en.wikipedia.org/wiki/Power_Management_Bus" title="Power Management Bus — not included offline">Power Management Bus</a> (PMBus) and the Intelligent Platform Management Bus (IPMB, one of the protocols of <a class="online" href="https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface" title="Intelligent Platform Management Interface — not included offline">IPMI</a>). These variants have differences in voltage and clock frequency ranges, and may have <a class="online" href="https://en.wikipedia.org/wiki/Interrupt_request" title="Interrupt request — not included offline">interrupt lines</a>.
+</p><p><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/High-availability" title="High-availability — not included offline">High-availability</a> systems (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/AdvancedTCA" title="AdvancedTCA — not included offline">AdvancedTCA</a>, <a class="online" href="https://en.wikipedia.org/wiki/MicroTCA" title="MicroTCA — not included offline">MicroTCA</a>) use 2-way redundant I<sup>2</sup>C for shelf management. Multi-controller I<sup>2</sup>C capability is a requirement in these systems.
+</p><p>TWI (Two-Wire Interface) or TWSI (Two-Wire Serial Interface) is essentially the same bus implemented on various system-on-chip processors from <a class="online" href="https://en.wikipedia.org/wiki/Atmel" title="Atmel — not included offline">Atmel</a> and other vendors.<sup class="reference" id="cite_ref-41"><a href="#cite_note-41"><span class="cite-bracket">[</span>41<span class="cite-bracket">]</span></a></sup> Vendors use the name TWI, even though I<sup>2</sup>C is not a registered trademark as of 2014-11-07.<sup class="reference" id="cite_ref-42"><a href="#cite_note-42"><span class="cite-bracket">[</span>42<span class="cite-bracket">]</span></a></sup> Trademark protection only exists for the respective logo (see upper right corner), and patents on I<sup>2</sup>C have now lapsed. According to <a class="online" href="https://en.wikipedia.org/wiki/Microchip_Technology" title="Microchip Technology — not included offline">Microchip Technology</a>, TWI and I2C have a few differences. One of them is that TWI does not support START byte.<sup class="reference" id="cite_ref-TB3181_43-0"><a href="#cite_note-TB3181-43"><span class="cite-bracket">[</span>43<span class="cite-bracket">]</span></a></sup>
+</p><p>In some cases, use of the term "two-wire interface" indicates incomplete implementation of the I<sup>2</sup>C specification. Not supporting arbitration or clock stretching is one common limitation, which is still useful for a single controller communicating with simple targets that never stretch the clock.
+</p><p><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MIPI_I3C_sensor_interface_standard" title="MIPI I3C sensor interface standard — not included offline">MIPI I3C sensor interface standard</a> (I3C) is a development of I<sup>2</sup>C, under development in 2017.<sup class="reference" id="cite_ref-44"><a href="#cite_note-44"><span class="cite-bracket">[</span>44<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Revisions">Revisions</h2></div>
+<table class="wikitable">
+<caption>History of I<sup>2</sup>C specification releases
+</caption>
+<tbody><tr>
+<th>Year
+</th>
+<th>Version
+</th>
+<th>Notes
+</th>
+<th>Refs
+</th></tr>
+<tr>
+<td>1980
+</td>
+<td>Patent
+</td>
+<td>In 1980, "Philips Nv" filed for a patent in Netherlands. In 1981, "U.S. Phillips Corp" applied for a patent in U.S. then later assigned in 1987 as U.S. Patent 4,689,740.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-patent-NL_1-3"><a href="#cite_note-i2c-patent-NL-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-i2c-patent-US_45-0"><a href="#cite_note-i2c-patent-US-45"><span class="cite-bracket">[</span>45<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-EETimes-20011017_46-0"><a href="#cite_note-EETimes-20011017-46"><span class="cite-bracket">[</span>46<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>1982
+</td>
+<td>Original
+</td>
+<td>The <span class="nowrap">100 kbit/s</span> I<sup>2</sup>C system was created as a simple internal bus system for building control electronics with various Philips chips.
+</td>
+<td class="table-na" data-sort-value="" style="background: var(--background-color-interactive, #ececec); color: var(--color-base, inherit); vertical-align: middle; text-align: center;"><span aria-hidden="true">—</span><style data-mw-deduplicate="TemplateStyles:r1152813436">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="sr-only">N/a</span>
+</td></tr>
+<tr>
+<td>1992
+</td>
+<td>1
+</td>
+<td>Added <span class="nowrap">400 kbit/s</span> <i>Fast-mode (Fm)</i> and a 10-bit addressing mode to increase capacity to 1008 nodes. This was the first standardized version.
+</td>
+<td class="table-na" data-sort-value="" style="background: var(--background-color-interactive, #ececec); color: var(--color-base, inherit); vertical-align: middle; text-align: center;"><span aria-hidden="true">—</span><span class="sr-only">N/a</span>
+</td></tr>
+<tr>
+<td>1998
+</td>
+<td>2
+</td>
+<td>Added <span class="nowrap">3.4 Mbit/s</span> <i>High-speed mode (Hs)</i> with power-saving requirements for electric voltage and current.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-2.0_47-0"><a href="#cite_note-i2c-spec-2.0-47"><span class="cite-bracket">[</span>47<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2000
+</td>
+<td>2.1
+</td>
+<td>Clarified version 2, without significant functional changes.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-2.1_48-0"><a href="#cite_note-i2c-spec-2.1-48"><span class="cite-bracket">[</span>48<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2007
+</td>
+<td>3
+</td>
+<td>Added <span class="nowrap">1 Mbit/s</span> <i>Fast-mode plus (Fm+)</i> (using 20 mA drivers), and a device ID mechanism.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-3_49-0"><a href="#cite_note-i2c-spec-3-49"><span class="cite-bracket">[</span>49<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2012
+</td>
+<td>4
+</td>
+<td>Added <span class="nowrap">5 Mbit/s</span> <i>Ultra Fast-mode (UFm)</i> for new USDA (data) and USCL (clock) lines using <a class="online" href="https://en.wikipedia.org/wiki/Push%E2%80%93pull_output" title="Push–pull output — not included offline">push-pull</a> logic without <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pull-up_resistors" title="Pull-up resistors — not included offline">pull-up resistors</a>,<br/>and added an assigned manufacturer ID table. It is only a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Simplex_communication" title="Simplex communication — not included offline">unidirectional</a> bus.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-4_50-0"><a href="#cite_note-i2c-spec-4-50"><span class="cite-bracket">[</span>50<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2012
+</td>
+<td>5
+</td>
+<td>Corrected mistakes.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-5_51-0"><a href="#cite_note-i2c-spec-5-51"><span class="cite-bracket">[</span>51<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2014
+</td>
+<td>6
+</td>
+<td>Corrected two graphs.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec-6_52-0"><a href="#cite_note-i2c-spec-6-52"><span class="cite-bracket">[</span>52<span class="cite-bracket">]</span></a></sup>
+</td></tr>
+<tr>
+<td>2021
+</td>
+<td>7
+</td>
+<td>Changed terms "<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Master/slave_(technology)" title="Master/slave (technology) — not included offline">master/slave</a>" to "controller/target" to align with <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/I3C_bus" title="I3C bus — not included offline">I3C bus</a> specification.<br/>Updated Table 5 assigned manufacturer IDs. Added Section 9 overview of I3C bus. This is the current standard.
+</td>
+<td><sup class="reference" id="cite_ref-i2c-spec_3-6"><a href="#cite_note-i2c-spec-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1266661725">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .portalbox{padding:0;margin:0.5em 0;display:table;box-sizing:border-box;max-width:175px;list-style:none}.mw-parser-output .portalborder{border:1px solid var(--border-color-base,#a2a9b1);padding:0.1em;background:var(--background-color-neutral-subtle,#f8f9fa)}.mw-parser-output .portalbox-entry{display:table-row;font-size:85%;line-height:110%;height:1.9em;font-style:italic;font-weight:bold}.mw-parser-output .portalbox-image{display:table-cell;padding:0.2em;vertical-align:middle;text-align:center}.mw-parser-output .portalbox-link{display:table-cell;padding:0.2em 0.2em 0.2em 0.3em;vertical-align:middle}@media(min-width:720px){.mw-parser-output .portalleft{margin:0.5em 1em 0.5em 0}.mw-parser-output .portalright{clear:right;float:right;margin:0.5em 0 0.5em 1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/List_of_network_buses" title="List of network buses — not included offline">List of network buses</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ACCESS.bus" title="ACCESS.bus — not included offline">ACCESS.bus</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/MIPI_I3C_sensor_interface_standard" title="MIPI I3C sensor interface standard — not included offline">I3C</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Power_Management_Bus" title="Power Management Bus — not included offline">Power Management Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/System_Management_Bus" title="System Management Bus — not included offline">System Management Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/UEXT" title="UEXT — not included offline">UEXT</a> Connector</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/VESA_Display_Data_Channel" title="VESA Display Data Channel — not included offline">VESA Display Data Channel</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-i2c-patent-NL-1"><span class="mw-cite-backlink">^ <a href="#cite_ref-i2c-patent-NL_1-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-i2c-patent-NL_1-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-i2c-patent-NL_1-2"><sup><i><b>c</b></i></sup></a> <a href="#cite_ref-i2c-patent-NL_1-3"><sup><i><b>d</b></i></sup></a></span> <span class="reference-text"><span class="citation patent"><a class="external text online" href="https://patents.google.com/patent/NL8005976A/en" rel="nofollow">NL Patent 8005976A</a>, "Two-Wire Bus-System Comprising A Clock Wire And A Data Wire For Interconnecting A Number Of Stations",  assigned to Philips Electronics Nv</span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Apatent&amp;rft.number=8005976A&amp;rft.cc=NL&amp;rft.title=Two-Wire+Bus-System+Comprising+A+Clock+Wire+And+A+Data+Wire+For+Interconnecting+A+Number+Of+Stations&amp;rft.assignee=Philips+Electronics+Nv&amp;rft.appldate=1980-10-31"><span style="display: none;"> </span></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation web cs1"><a class="external text online" href="https://www.microchip.com/wwwproducts/en/MCP23008" rel="nofollow">"MCP23008"</a>. <i><a class="online" href="https://en.wikipedia.org/wiki/Microchip_Technology" title="Microchip Technology — not included offline">Microchip</a></i>. May 26, 2021. <a class="external text online" href="https://web.archive.org/web/20210526160236/https://www.microchip.com/wwwproducts/en/MCP23008" rel="nofollow">Archived</a> from the original on May 26, 2021.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Microchip&amp;rft.atitle=MCP23008&amp;rft.date=2021-05-26&amp;rft_id=https%3A%2F%2Fwww.microchip.com%2Fwwwproducts%2Fen%2FMCP23008&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-i2c-spec-3"><span class="mw-cite-backlink">^ <a href="#cite_ref-i2c-spec_3-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-2"><sup><i><b>c</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-3"><sup><i><b>d</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-4"><sup><i><b>e</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-5"><sup><i><b>f</b></i></sup></a> <a href="#cite_ref-i2c-spec_3-6"><sup><i><b>g</b></i></sup></a></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20221006073143/http://www.nxp.com/docs/en/user-guide/UM10204.pdf" rel="nofollow">"I<sup>2</sup>C-bus specification Rev 7"</a> <span class="cs1-format">(PDF)</span>. <a class="online" href="https://en.wikipedia.org/wiki/NXP_Semiconductors" title="NXP Semiconductors — not included offline">NXP Semiconductors</a>. October 1, 2021. Archived from <a class="external text online" href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on October 6, 2022.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=I%3Csup%3E2%3C%2Fsup%3EC-bus+specification+Rev+7&amp;rft.pub=NXP+Semiconductors&amp;rft.date=2021-10-01&amp;rft_id=https%3A%2F%2Fwww.nxp.com%2Fdocs%2Fen%2Fuser-guide%2FUM10204.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-mipi-4"><span class="mw-cite-backlink">^ <a href="#cite_ref-mipi_4-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-mipi_4-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.mipi.org/resources/i3c-frequently-asked-questions" rel="nofollow">"What is an I3C 'Controller' Device, and why was the I3C 'Master' Device renamed?"</a>. <i><a class="online" href="https://en.wikipedia.org/wiki/MIPI_Alliance" title="MIPI Alliance — not included offline">MIPI Alliance</a></i>. Introduction to MIPI I3C<span class="reference-accessdate">. Retrieved <span class="nowrap">April 27,</span> 2025</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=MIPI+Alliance&amp;rft.atitle=What+is+an+I3C+%27Controller%27+Device%2C+and+why+was+the+I3C+%27Master%27+Device+renamed%3F&amp;rft_id=https%3A%2F%2Fwww.mipi.org%2Fresources%2Fi3c-frequently-asked-questions&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.totalphase.com/support/articles/200349176/" rel="nofollow">"7-bit, 8-bit, and 10-bit I2C Slave Addressing"</a>. <i>Total Phase</i>. <a class="external text online" href="https://web.archive.org/web/20130601201106/http://www.totalphase.com/support/kb/10039/" rel="nofollow">Archived</a> from the original on 2013-06-01<span class="reference-accessdate">. Retrieved <span class="nowrap">2018-04-29</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Total+Phase&amp;rft.atitle=7-bit%2C+8-bit%2C+and+10-bit+I2C+Slave+Addressing&amp;rft_id=https%3A%2F%2Fwww.totalphase.com%2Fsupport%2Farticles%2F200349176%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.st.com/resource/en/datasheet/m24c08-f.pdf" rel="nofollow">"8-Kbit serial I<sup>2</sup>C bus EEPROM (PDF)"</a> <span class="cs1-format">(PDF)</span>. <i>STMicroelectronics</i>. October 2017. <a class="external text online" href="https://web.archive.org/web/20191018114246/https://www.st.com/resource/en/datasheet/m24c08-f.pdf" rel="nofollow">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2019-10-18<span class="reference-accessdate">. Retrieved <span class="nowrap">19 November</span> 2019</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=STMicroelectronics&amp;rft.atitle=8-Kbit+serial+I%3Csup%3E2%3C%2Fsup%3EC+bus+EEPROM+%28PDF%29&amp;rft.date=2017-10&amp;rft_id=https%3A%2F%2Fwww.st.com%2Fresource%2Fen%2Fdatasheet%2Fm24c08-f.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><cite class="citation techreport cs1"><a class="external text online" href="http://pmbus.org/Assets/PDFS/Public/PMBus_AN001_Rev_1_0_1_20160107.pdf" rel="nofollow"><i>Using The ZONE_READ And ZONE_WRITE Protocols</i></a> <span class="cs1-format">(PDF)</span> (Application Note). Revision 1.0.1. System Management Interface Forum. 2016-01-07. AN001. <a class="external text online" href="https://web.archive.org/web/20170922194245/http://pmbus.org/Assets/PDFS/Public/PMBus_AN001_Rev_1_0_1_20160107.pdf" rel="nofollow">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2017-09-22.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=report&amp;rft.btitle=Using+The+ZONE_READ+And+ZONE_WRITE+Protocols&amp;rft.series=Revision+1.0.1&amp;rft.pub=System+Management+Interface+Forum&amp;rft.date=2016-01-07&amp;rft_id=http%3A%2F%2Fpmbus.org%2FAssets%2FPDFS%2FPublic%2FPMBus_AN001_Rev_1_0_1_20160107.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://electronics.stackexchange.com/a/48343" rel="nofollow">"Is there any definitive I2C pin-out guidance out there? Not looking for a "STANDARD"<span class="cs1-kern-right"></span>"</a>. StackExchange.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Is+there+any+definitive+I2C+pin-out+guidance+out+there%3F+Not+looking+for+a+%22STANDARD%22&amp;rft.pub=StackExchange&amp;rft_id=http%3A%2F%2Felectronics.stackexchange.com%2Fa%2F48343&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text"><cite class="citation cs2"><a class="external text online" href="https://web.archive.org/web/20170816015822/http://www.nxp.com/docs/en/application-note/AN11075.pdf" rel="nofollow"><i>NXP Application note AN11075: Driving I2C-bus signals over twisted pair cables with PCA9605</i></a> <span class="cs1-format">(PDF)</span>, 2017-08-16, archived from <a class="external text online" href="http://www.nxp.com/docs/en/application-note/AN11075.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 2017-08-16</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=NXP+Application+note+AN11075%3A+Driving+I2C-bus+signals+over+twisted+pair+cables+with+PCA9605&amp;rft.date=2017-08-16&amp;rft_id=http%3A%2F%2Fwww.nxp.com%2Fdocs%2Fen%2Fapplication-note%2FAN11075.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFVasquez2017">Vasquez, Joshua (2017-08-16), <a class="external text online" href="https://web.archive.org/web/20170816012615/http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/" rel="nofollow"><i>Taking the leap off board: An introduction to I2C over long wires</i></a>, archived from <a class="external text online" href="http://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/" rel="nofollow">the original</a> on 2017-08-16</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Taking+the+leap+off+board%3A+An+introduction+to+I2C+over+long+wires&amp;rft.date=2017-08-16&amp;rft.aulast=Vasquez&amp;rft.aufirst=Joshua&amp;rft_id=http%3A%2F%2Fhackaday.com%2F2017%2F02%2F08%2Ftaking-the-leap-off-board-an-introduction-to-i2c-over-long-wires%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><cite class="citation cs2"><a class="external text online" href="https://web.archive.org/web/20170819074710/http://www.mcc-us.com/ipack1.htm" rel="nofollow"><i>iPack Stackable Board Format</i></a>, 2017-08-19, archived from <a class="external text online" href="http://www.mcc-us.com/ipack1.htm" rel="nofollow">the original</a> on 2017-08-19</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=iPack+Stackable+Board+Format&amp;rft.date=2017-08-19&amp;rft_id=http%3A%2F%2Fwww.mcc-us.com%2Fipack1.htm&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-12">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFFerrariFerrari2018">Ferrari, Mario; Ferrari, Giulio (2018-04-29). <a class="external text online" href="https://web.archive.org/web/20180429135500/https://books.google.com/books?id=1LizU1nKZO0C" rel="nofollow"><i>Building Robots with LEGO Mindstorms NXT</i></a>. Syngress. pp. <span class="nowrap">63–</span>64. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9780080554334</bdi>. Archived from <a class="external text online" href="https://books.google.com/books?id=1LizU1nKZO0C" rel="nofollow">the original</a> on 2018-04-29.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Building+Robots+with+LEGO+Mindstorms+NXT&amp;rft.pages=63-64&amp;rft.pub=Syngress&amp;rft.date=2018-04-29&amp;rft.isbn=9780080554334&amp;rft.aulast=Ferrari&amp;rft.aufirst=Mario&amp;rft.au=Ferrari%2C+Giulio&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3D1LizU1nKZO0C&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFGasperiHurbain2010">Gasperi, Michael; Hurbain, Philippe (2010), <a class="external text online" href="https://books.google.com/books?id=vtUPNDYSTssC" rel="nofollow">"Chapter 13: I<sup>2</sup>C Bus Communication"</a>, <i>Extreme NXT: Extending the LEGO MINDSTORMS NXT to the Next Level</i>, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9781430224549</bdi></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Extreme+NXT%3A+Extending+the+LEGO+MINDSTORMS+NXT+to+the+Next+Level&amp;rft.atitle=Chapter+13%3A+I%3Csup%3E2%3C%2Fsup%3EC+Bus+Communication&amp;rft.date=2010&amp;rft.isbn=9781430224549&amp;rft.aulast=Gasperi&amp;rft.aufirst=Michael&amp;rft.au=Hurbain%2C+Philippe&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DvtUPNDYSTssC&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span><span class="cs1-maint citation-comment"><code class="cs1-code">{{citation}}</code>:  CS1 maint: work parameter with ISBN (link)</span></span>
+</li>
+<li id="cite_note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text">Philo. <a class="external text online" href="http://www.philohome.com/nxtplug/nxtplug.htm" rel="nofollow">"NXT connector plug"</a> <a class="external text online" href="https://web.archive.org/web/20170820003822/http://www.philohome.com/nxtplug/nxtplug.htm" rel="nofollow">Archived</a> 2017-08-20 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a></span>
+</li>
+<li id="cite_note-15"><span class="mw-cite-backlink"><b><a href="#cite_ref-15">^</a></b></span> <span class="reference-text">Sivan Toledo. <a class="external text online" href="http://www.tau.ac.il/~stoledo/lego/i2c-8574/" rel="nofollow">"I2C Interfacing Part 1: Adding Digital I/O Ports"</a> <a class="external text online" href="https://web.archive.org/web/20170812150214/http://www.tau.ac.il/~stoledo/lego/i2c-8574/" rel="nofollow">Archived</a> 2017-08-12 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a>.
+2006</span>
+</li>
+<li id="cite_note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://electronics.stackexchange.com/questions/107663/sending-i2c-reliabily-over-cat5-cables" rel="nofollow">"Sending I2C reliabily over Cat5 cables"</a> <a class="external text online" href="https://web.archive.org/web/20170818215121/https://electronics.stackexchange.com/questions/107663/sending-i2c-reliabily-over-cat5-cables" rel="nofollow">Archived</a> 2017-08-18 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a></span>
+</li>
+<li id="cite_note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://www.i2cchip.com/i2c_connector.html" rel="nofollow">"I2C Bus Connectors &amp; Cables"</a> <a class="external text online" href="https://web.archive.org/web/20170818022842/http://www.i2cchip.com/i2c_connector.html" rel="nofollow">Archived</a> 2017-08-18 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a></span>
+</li>
+<li id="cite_note-18"><span class="mw-cite-backlink"><b><a href="#cite_ref-18">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://github.com/Testato/SoftwareWire/wiki/Multiple-I2C-buses" rel="nofollow">"Multiple I2C buses · Testato/SoftwareWire Wiki"</a>. <i><a class="online" href="https://en.wikipedia.org/wiki/GitHub" title="GitHub — not included offline">GitHub</a></i>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=GitHub&amp;rft.atitle=Multiple+I2C+buses+%C2%B7+Testato%2FSoftwareWire+Wiki&amp;rft_id=https%3A%2F%2Fgithub.com%2FTestato%2FSoftwareWire%2Fwiki%2FMultiple-I2C-buses&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-19"><span class="mw-cite-backlink"><b><a href="#cite_ref-19">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.microchip.com/forums/m474935.aspx" rel="nofollow">"Sharing I2C bus | Microchip"</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Sharing+I2C+bus+%26%23124%3B+Microchip&amp;rft_id=https%3A%2F%2Fwww.microchip.com%2Fforums%2Fm474935.aspx&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-20"><span class="mw-cite-backlink"><b><a href="#cite_ref-20">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20171016173844/http://simplemachines.it/doc/IC12_97_I2C_ALLOCATION.pdf" rel="nofollow">"I<sup>2</sup>C Address Allocation Table"</a> <span class="cs1-format">(PDF)</span> (Selection Guide). <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Philips_Semiconductors" title="Philips Semiconductors — not included offline">Philips Semiconductors</a>. 1999-08-24. Archived from <a class="external text online" href="http://simplemachines.it/doc/IC12_97_I2C_ALLOCATION.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on 2017-10-16<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-10-01</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=I%3Csup%3E2%3C%2Fsup%3EC+Address+Allocation+Table&amp;rft.pub=Philips+Semiconductors&amp;rft.date=1999-08-24&amp;rft_id=http%3A%2F%2Fsimplemachines.it%2Fdoc%2FIC12_97_I2C_ALLOCATION.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-21"><span class="mw-cite-backlink"><b><a href="#cite_ref-21">^</a></b></span> <span class="reference-text">Data Handbook IC12: I2C Peripherals, Philips ordering code 9397 750 00306</span>
+</li>
+<li id="cite_note-22"><span class="mw-cite-backlink"><b><a href="#cite_ref-22">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.smbus.org/specs/SMBus_3_0_20141220.pdf#page=81" rel="nofollow">"System Management Bus (SMBus) Specification"</a> <span class="cs1-format">(PDF)</span>. Version 3.0. System Management Interface Forum. 2014-12-20. pp. <span class="nowrap">81–</span>82. <a class="external text online" href="https://web.archive.org/web/20160129154849/http://smbus.org/specs/SMBus_3_0_20141220.pdf#page=81" rel="nofollow">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2016-01-29<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-12-01</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=System+Management+Bus+%28SMBus%29+Specification&amp;rft.series=Version+3.0&amp;rft.pages=81-82&amp;rft.pub=System+Management+Interface+Forum&amp;rft.date=2014-12-20&amp;rft_id=http%3A%2F%2Fwww.smbus.org%2Fspecs%2FSMBus_3_0_20141220.pdf%23page%3D81&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-DDC/CI-23"><span class="mw-cite-backlink">^ <a href="#cite_ref-DDC/CI_23-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-DDC/CI_23-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.chrisbot.com/uploads/1/3/8/4/13842915/ddcciv1r1.pdf#page=15" rel="nofollow">"VESA Display Data Channel Command Interface (DDC/CI) Standard"</a> <span class="cs1-format">(PDF)</span>. Version 1.1. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/VESA" title="VESA — not included offline">VESA</a>. 2004-10-29. pp. <span class="nowrap">15–</span>16. <a class="external text online" href="https://web.archive.org/web/20160909200724/http://www.chrisbot.com/uploads/1/3/8/4/13842915/ddcciv1r1.pdf#page=15" rel="nofollow">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2016-09-09<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-12-01</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=VESA+Display+Data+Channel+Command+Interface+%28DDC%2FCI%29+Standard&amp;rft.series=Version+1.1&amp;rft.pages=15-16&amp;rft.pub=VESA&amp;rft.date=2004-10-29&amp;rft_id=http%3A%2F%2Fwww.chrisbot.com%2Fuploads%2F1%2F3%2F8%2F4%2F13842915%2Fddcciv1r1.pdf%23page%3D15&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-24"><span class="mw-cite-backlink"><b><a href="#cite_ref-24">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.intel.com/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=589" rel="nofollow">"Intelligent Platform Management Interface Specification Second Generation V2.0"</a> <span class="cs1-format">(PDF)</span>. Document Revision 1.1. Intel, NEC, Hewlett-Packard &amp; Dell. 2013-10-01. p. 563. <a class="external text online" href="https://web.archive.org/web/20160327190023/http://www.intel.com/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=589" rel="nofollow">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2016-03-27<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-12-01</span></span>. <q>The 7-bit portion of the slave address for the BMC is 0010_000b</q></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Intelligent+Platform+Management+Interface+Specification+Second+Generation+V2.0&amp;rft.series=Document+Revision+1.1&amp;rft.pages=563&amp;rft.pub=Intel%2C+NEC%2C+Hewlett-Packard+%26+Dell&amp;rft.date=2013-10-01&amp;rft_id=https%3A%2F%2Fwww.intel.com%2Fcontent%2Fdam%2Fwww%2Fpublic%2Fus%2Fen%2Fdocuments%2Fproduct-briefs%2Fipmi-second-gen-interface-spec-v2-rev1-1.pdf%23page%3D589&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-25"><span class="mw-cite-backlink"><b><a href="#cite_ref-25">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://www.os4depot.net/?function=showfile&amp;file=driver/misc/i2c.resource.lha" rel="nofollow">i2c.resource component</a> <a class="external text online" href="https://web.archive.org/web/20110724123557/http://www.os4depot.net/?function=showfile&amp;file=driver%2Fmisc%2Fi2c.resource.lha" rel="nofollow">Archived</a> 2011-07-24 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> for AmigaOS 4.x.</span>
+</li>
+<li id="cite_note-i2c_scan-26"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c_scan_26-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFTheo_de_Raadt2015"><a class="online" href="https://en.wikipedia.org/wiki/Theo_de_Raadt" title="Theo de Raadt — not included offline">Theo de Raadt</a> (2015-05-29). <a class="external text online" href="http://bxr.su/o/sys/dev/i2c/i2c_scan.c#probe_val" rel="nofollow">"/sys/dev/i2c/i2c_scan.c#probe_val"</a>. <i>Super User's BSD Cross Reference</i>. <a class="online" href="https://en.wikipedia.org/wiki/OpenBSD" title="OpenBSD — not included offline">OpenBSD</a><span class="reference-accessdate">. Retrieved <span class="nowrap">2019-03-04</span></span>. <q><code>static u_int8_t probe_val[256];</code></q></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Super+User%27s+BSD+Cross+Reference&amp;rft.atitle=%2Fsys%2Fdev%2Fi2c%2Fi2c_scan.c%23probe_val&amp;rft.date=2015-05-29&amp;rft.au=Theo+de+Raadt&amp;rft_id=http%3A%2F%2Fbxr.su%2Fo%2Fsys%2Fdev%2Fi2c%2Fi2c_scan.c%23probe_val&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-mmath-27"><span class="mw-cite-backlink"><b><a href="#cite_ref-mmath_27-0">^</a></b></span> <span class="reference-text"><cite class="citation thesis cs1" id="CITEREFConstantine_A._Murenin2010">Constantine A. Murenin (2010-05-21). "5.2. I<sup>2</sup>C bus scan through i2c_scan.c". <a class="external text online" href="http://cnst.su/MMathCS" rel="nofollow"><i>OpenBSD Hardware Sensors — Environmental Monitoring and Fan Control</i></a> (<a class="online" href="https://en.wikipedia.org/wiki/Master_of_Mathematics#Canada" title="Master of Mathematics — not included offline">MMath</a> thesis). <a class="online" href="https://en.wikipedia.org/wiki/University_of_Waterloo" title="University of Waterloo — not included offline">University of Waterloo</a>: UWSpace. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Hdl_(identifier)" title="Hdl (identifier) — not included offline">hdl</a>:<a class="external text online" href="https://hdl.handle.net/10012%2F5234" rel="nofollow">10012/5234</a>. Document ID: ab71498b6b1a60ff817b29d56997a418.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adissertation&amp;rft.title=OpenBSD+Hardware+Sensors+%E2%80%94+Environmental+Monitoring+and+Fan+Control.&amp;rft.degree=MMath&amp;rft.inst=UWSpace&amp;rft.date=2010-05-21&amp;rft_id=info%3Ahdl%2F10012%2F5234&amp;rft.au=Constantine+A.+Murenin&amp;rft_id=http%3A%2F%2Fcnst.su%2FMMathCS&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-28"><span class="mw-cite-backlink"><b><a href="#cite_ref-28">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://docs.microsoft.com/en-us/windows-hardware/drivers/hid/hid-over-i2c-guide" rel="nofollow">Introduction to HID over I2C</a></span>
+</li>
+<li id="cite_note-29"><span class="mw-cite-backlink"><b><a href="#cite_ref-29">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://docs.zephyrproject.org/latest/hardware/peripherals/i2c.html" rel="nofollow">"Inter-Integrated Circuit (I2C) Bus — Zephyr Project Documentation"</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Inter-Integrated+Circuit+%28I2C%29+Bus+%E2%80%94+Zephyr+Project+Documentation&amp;rft_id=https%3A%2F%2Fdocs.zephyrproject.org%2Flatest%2Fhardware%2Fperipherals%2Fi2c.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-30"><span class="mw-cite-backlink"><b><a href="#cite_ref-30">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://hackaday.com/2022/05/04/the-connector-zoo-i2c-ecosystems/" rel="nofollow">"The Connector Zoo: I2C Ecosystems"</a>. 4 May 2022.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=The+Connector+Zoo%3A+I2C+Ecosystems&amp;rft.date=2022-05-04&amp;rft_id=https%3A%2F%2Fhackaday.com%2F2022%2F05%2F04%2Fthe-connector-zoo-i2c-ecosystems%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-31"><span class="mw-cite-backlink"><b><a href="#cite_ref-31">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.sparkfun.com/qwiic" rel="nofollow">"Qwiic"</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Qwiic&amp;rft_id=https%3A%2F%2Fwww.sparkfun.com%2Fqwiic&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-32"><span class="mw-cite-backlink"><b><a href="#cite_ref-32">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.sparkfun.com/qwiic#faqs" rel="nofollow">"Qwiic Connect System — Frequently Asked Questions"</a>. <i>www.sparkfun.com</i>. SparkFun Electronics<span class="reference-accessdate">. Retrieved <span class="nowrap">2024-12-20</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.sparkfun.com&amp;rft.atitle=Qwiic+Connect+System+%E2%80%94+Frequently+Asked+Questions&amp;rft_id=https%3A%2F%2Fwww.sparkfun.com%2Fqwiic%23faqs&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-33"><span class="mw-cite-backlink"><b><a href="#cite_ref-33">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://learn.adafruit.com/introducing-adafruit-stemma-qt" rel="nofollow">"What is STEMMA? | Adafruit STEMMA &amp; STEMMA QT | Adafruit Learning System"</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=What+is+STEMMA%3F+%26%23124%3B+Adafruit+STEMMA+%26+STEMMA+QT+%26%23124%3B+Adafruit+Learning+System&amp;rft_id=https%3A%2F%2Flearn.adafruit.com%2Fintroducing-adafruit-stemma-qt&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-34"><span class="mw-cite-backlink"><b><a href="#cite_ref-34">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.cable-tester.com/i2c-pin-out-grove-from-seeed-studio/" rel="nofollow">"I2C Pin Out (Grove from Seeed Studio)"</a>. 22 April 2024.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=I2C+Pin+Out+%28Grove+from+Seeed+Studio%29&amp;rft.date=2024-04-22&amp;rft_id=https%3A%2F%2Fwww.cable-tester.com%2Fi2c-pin-out-grove-from-seeed-studio%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-35"><span class="mw-cite-backlink"><b><a href="#cite_ref-35">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.cable-tester.com/i2c-pin-out-from-gravity-dfrobot/" rel="nofollow">"I2C Pin Out (From DFRobot Gravity)"</a>. 22 April 2024.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=I2C+Pin+Out+%28From+DFRobot+Gravity%29&amp;rft.date=2024-04-22&amp;rft_id=https%3A%2F%2Fwww.cable-tester.com%2Fi2c-pin-out-from-gravity-dfrobot%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-LTC4151-36"><span class="mw-cite-backlink"><b><a href="#cite_ref-LTC4151_36-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://cds.linear.com/docs/en/datasheet/4151ff.pdf" rel="nofollow">Linear Technology's LTC4151</a> <a class="external text online" href="https://web.archive.org/web/20170809062230/http://cds.linear.com/docs/en/datasheet/4151ff.pdf" rel="nofollow">Archived</a> 2017-08-09 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> has two pins for address selection, each of which can be tied high or low or left unconnected, offering 9 different addresses.</span>
+</li>
+<li id="cite_note-max7314-37"><span class="mw-cite-backlink"><b><a href="#cite_ref-max7314_37-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://datasheets.maximintegrated.com/en/ds/MAX7314.pdf" rel="nofollow">Maxim's MAX7314</a> <a class="external text online" href="https://web.archive.org/web/20170713011748/http://datasheets.maximintegrated.com/en/ds/MAX7314.pdf" rel="nofollow">Archived</a> 2017-07-13 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> has a single pin for address selection to be tied high or low or connected to SDA or SCL, offering 4 different addresses.</span>
+</li>
+<li id="cite_note-ucd9111-38"><span class="mw-cite-backlink"><b><a href="#cite_ref-ucd9111_38-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://www.ti.com/lit/ds/symlink/ucd9224.pdf" rel="nofollow">TI's UCD9224</a> <a class="external text online" href="https://web.archive.org/web/20171107012229/http://www.ti.com/lit/ds/symlink/ucd9224.pdf" rel="nofollow">Archived</a> 2017-11-07 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a> uses two ADC channels discriminating twelve levels each to select any valid 7-bit address.</span>
+</li>
+<li id="cite_note-39"><span class="mw-cite-backlink"><b><a href="#cite_ref-39">^</a></b></span> <span class="reference-text"><cite class="citation mailinglist cs1" id="CITEREFDelvare2005">Delvare, Jean (2005-08-16). <a class="external text online" href="https://lkml.org/lkml/2005/8/16/156" rel="nofollow">"Re: [PATCH 4/5] add i2c_probe_device and i2c_remove_device"</a>. <i>linux-kernel</i> (Mailing list). <a class="external text online" href="https://web.archive.org/web/20160817223546/https://lkml.org/lkml/2005/8/16/156" rel="nofollow">Archived</a> from the original on 2016-08-17.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Re%3A+%5BPATCH+4%2F5%5D+add+i2c_probe_device+and+i2c_remove_device&amp;rft.date=2005-08-16&amp;rft.aulast=Delvare&amp;rft.aufirst=Jean&amp;rft_id=https%3A%2F%2Flkml.org%2Flkml%2F2005%2F8%2F16%2F156&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-40"><span class="mw-cite-backlink"><b><a href="#cite_ref-40">^</a></b></span> <span class="reference-text"><cite class="citation cs2" id="CITEREFArne_Pahl,_Stefan_Dickmann2022">Arne Pahl, Stefan Dickmann (2022), Garbe, Heyno (ed.), <a class="external text online" href="https://www.repo.uni-hannover.de/handle/123456789/12672" rel="nofollow"><i>Analysis of sensor disturbances caused by IEMI</i></a>, pp. <span class="nowrap">159–</span>165, <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.15488%2F12572" rel="nofollow">10.15488/12572</a><span class="reference-accessdate">, retrieved <span class="nowrap">2025-07-04</span></span></cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Analysis+of+sensor+disturbances+caused+by+IEMI&amp;rft.pages=159-165&amp;rft.date=2022&amp;rft_id=info%3Adoi%2F10.15488%2F12572&amp;rft.au=Arne+Pahl%2C+Stefan+Dickmann&amp;rft_id=https%3A%2F%2Fwww.repo.uni-hannover.de%2Fhandle%2F123456789%2F12672&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-41"><span class="mw-cite-backlink"><b><a href="#cite_ref-41">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://www.nongnu.org/avr-libc/user-manual/group__twi__demo.html" rel="nofollow">avr-libc: Example using the two-wire interface (TWI)</a> <a class="external text online" href="https://web.archive.org/web/20070527183044/http://www.nongnu.org/avr-libc/user-manual/group__twi__demo.html" rel="nofollow">Archived</a> 2007-05-27 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a>.</span>
+</li>
+<li id="cite_note-42"><span class="mw-cite-backlink"><b><a href="#cite_ref-42">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20180224053054/http://tmsearch.uspto.gov/bin/showfield?f=toc&amp;state=4803%3Ank9lwv.1.1&amp;p_search=searchss&amp;p_L=50&amp;BackReference=&amp;p_plural=yes&amp;p_s_PARA1=&amp;p_tagrepl~%3A=PARA1%24LD&amp;expr=PARA1+AND+PARA2&amp;p_s_PARA2=i2c&amp;p_tagrepl~%3A=PARA2%24COMB&amp;p_op_ALL=AND&amp;a_default=search&amp;a_search=Submit+Query&amp;a_search=Submit+Query" rel="nofollow">"TESS -- Error"</a>. <i>tmsearch.uspto.gov</i>. Archived from <a class="external text online" href="http://tmsearch.uspto.gov/bin/showfield?f=toc&amp;state=4803:nk9lwv.1.1&amp;p_search=searchss&amp;p_L=50&amp;BackReference=&amp;p_plural=yes&amp;p_s_PARA1=&amp;p_tagrepl~:=PARA1$LD&amp;expr=PARA1+AND+PARA2&amp;p_s_PARA2=i2c&amp;p_tagrepl~:=PARA2$COMB&amp;p_op_ALL=AND&amp;a_default=search&amp;a_search=Submit+Query&amp;a_search=Submit+Query" rel="nofollow">the original</a> on 2018-02-24<span class="reference-accessdate">. Retrieved <span class="nowrap">2018-04-29</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=tmsearch.uspto.gov&amp;rft.atitle=TESS+--+Error&amp;rft_id=http%3A%2F%2Ftmsearch.uspto.gov%2Fbin%2Fshowfield%3Ff%3Dtoc%26state%3D4803%3Ank9lwv.1.1%26p_search%3Dsearchss%26p_L%3D50%26BackReference%3D%26p_plural%3Dyes%26p_s_PARA1%3D%26p_tagrepl~%3A%3DPARA1%24LD%26expr%3DPARA1%2BAND%2BPARA2%26p_s_PARA2%3Di2c%26p_tagrepl~%3A%3DPARA2%24COMB%26p_op_ALL%3DAND%26a_default%3Dsearch%26a_search%3DSubmit%2BQuery%26a_search%3DSubmit%2BQuery&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-TB3181-43"><span class="mw-cite-backlink"><b><a href="#cite_ref-TB3181_43-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://ww1.microchip.com/downloads/en/DeviceDoc/90003181A.pdf" rel="nofollow">"What is TWI? How to Configure the TWI for I2C Communication"</a> <span class="cs1-format">(PDF)</span>. Microchip Technology. 2018.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=What+is+TWI%3F+How+to+Configure+the+TWI+for+I2C+Communication&amp;rft.pub=Microchip+Technology&amp;rft.date=2018&amp;rft_id=http%3A%2F%2Fww1.microchip.com%2Fdownloads%2Fen%2FDeviceDoc%2F90003181A.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-44"><span class="mw-cite-backlink"><b><a href="#cite_ref-44">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFThornton2017">Thornton, Scott (2017-11-29). <a class="external text online" href="https://www.microcontrollertips.com/improved-inter-integrated-circuit-i3c/" rel="nofollow">"The improved inter-integrated circuit (I3C)"</a>. <i>Microcontroller Tips</i>. <a class="external text online" href="https://web.archive.org/web/20180203235738/https://www.microcontrollertips.com/improved-inter-integrated-circuit-i3c/" rel="nofollow">Archived</a> from the original on 2018-02-03.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Microcontroller+Tips&amp;rft.atitle=The+improved+inter-integrated+circuit+%28I3C%29&amp;rft.date=2017-11-29&amp;rft.aulast=Thornton&amp;rft.aufirst=Scott&amp;rft_id=https%3A%2F%2Fwww.microcontrollertips.com%2Fimproved-inter-integrated-circuit-i3c%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-i2c-patent-US-45"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-patent-US_45-0">^</a></b></span> <span class="reference-text"><span class="citation patent"><a class="external text online" href="https://patents.google.com/patent/US4689740A/en" rel="nofollow">US Patent 4689740</a>, "Two-Wire Bus-System Comprising A Clock Wire And A Data Wire For Interconnecting A Number Of Stations", issued 1987-08-25,  assigned to U.S. Philips Corporation</span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Apatent&amp;rft.number=4689740&amp;rft.cc=US&amp;rft.title=Two-Wire+Bus-System+Comprising+A+Clock+Wire+And+A+Data+Wire+For+Interconnecting+A+Number+Of+Stations&amp;rft.assignee=U.S.+Philips+Corporation&amp;rft.date=1987-08-25&amp;rft.appldate=1981-11-02"><span style="display: none;"> </span></span></span>
+</li>
+<li id="cite_note-EETimes-20011017-46"><span class="mw-cite-backlink"><b><a href="#cite_ref-EETimes-20011017_46-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.eetimes.com/philips-sues-eight-more-companies-for-infringement-of-i2c-bus-patent/" rel="nofollow">"Philips sues eight more companies for infringement of I2C bus patent"</a>. <a class="online" href="https://en.wikipedia.org/wiki/EE_Times" title="EE Times — not included offline">EE Times</a>. October 17, 2001. <a class="external text online" href="https://web.archive.org/web/20210402162144/https://www.eetimes.com/philips-sues-eight-more-companies-for-infringement-of-i2c-bus-patent/" rel="nofollow">Archived</a> from the original on April 2, 2021.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Philips+sues+eight+more+companies+for+infringement+of+I2C+bus+patent&amp;rft.pub=EE+Times&amp;rft.date=2001-10-17&amp;rft_id=https%3A%2F%2Fwww.eetimes.com%2Fphilips-sues-eight-more-companies-for-infringement-of-i2c-bus-patent%2F&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+<li id="cite_note-i2c-spec-2.0-47"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-2.0_47-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20200528003930/http://esd.cs.ucr.edu/webres/i2c20.pdf" rel="nofollow">I<sup>2</sup>C-bus specification Rev 2.0; Philips Semiconductors; December 1998; Archived.</a></span>
+</li>
+<li id="cite_note-i2c-spec-2.1-48"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-2.1_48-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20070212223025/http://www.nxp.com/acrobat_download/literature/9398/39340011.pdf" rel="nofollow">I<sup>2</sup>C-bus specification Rev 2.1; Philips Semiconductors; January 2000; Archived.</a></span>
+</li>
+<li id="cite_note-i2c-spec-3-49"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-3_49-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20120207003629/http://www.nxp.com/documents/user_manual/UM10204.pdf" rel="nofollow">I<sup>2</sup>C-bus specification Rev 3; NXP Semiconductors; June 19, 2007; Archived.</a></span>
+</li>
+<li id="cite_note-i2c-spec-4-50"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-4_50-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20120502134707/http://www.nxp.com/documents/user_manual/UM10204.pdf" rel="nofollow">I<sup>2</sup>C-bus specification Rev 4; NXP Semiconductors; February 13, 2012; Archived.</a></span>
+</li>
+<li id="cite_note-i2c-spec-5-51"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-5_51-0">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://web.archive.org/web/20121017153327/http://www.nxp.com/documents/user_manual/UM10204.pdf" rel="nofollow">I<sup>2</sup>C-bus specification Rev 5; NXP Semiconductors; October 9, 2012; Archived.</a></span>
+</li>
+<li id="cite_note-i2c-spec-6-52"><span class="mw-cite-backlink"><b><a href="#cite_ref-i2c-spec-6_52-0">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://web.archive.org/web/20210426060837/https://www.nxp.com/docs/en/user-guide/UM10204.pdf" rel="nofollow">"I<sup>2</sup>C-bus specification Rev 6"</a> <span class="cs1-format">(PDF)</span>. <a class="online" href="https://en.wikipedia.org/wiki/NXP_Semiconductors" title="NXP Semiconductors — not included offline">NXP Semiconductors</a>. April 4, 2014. Archived from <a class="external text online" href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf" rel="nofollow">the original</a> <span class="cs1-format">(PDF)</span> on April 26, 2021.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=I%3Csup%3E2%3C%2Fsup%3EC-bus+specification+Rev+6&amp;rft.pub=NXP+Semiconductors&amp;rft.date=2014-04-04&amp;rft_id=https%3A%2F%2Fwww.nxp.com%2Fdocs%2Fen%2Fuser-guide%2FUM10204.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span></span>
+</li>
+</ol></div></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation book cs1" id="CITEREFHimpe2011">Himpe, Vincent (2011). <i>Mastering the I<sup>2</sup>C Bus</i>. Elektor International Media. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-905705-98-9</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Mastering+the+I%3Csup%3E2%3C%2Fsup%3EC+Bus&amp;rft.pub=Elektor+International+Media&amp;rft.date=2011&amp;rft.isbn=978-0-905705-98-9&amp;rft.aulast=Himpe&amp;rft.aufirst=Vincent&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span> (248 pages)</li>
+<li><cite class="citation book cs1" id="CITEREFParet1997">Paret, Dominique (1997). <i>The I2C Bus: From Theory to Practice</i>. Wiley. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>978-0-471-96268-7</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+I2C+Bus%3A+From+Theory+to+Practice&amp;rft.pub=Wiley&amp;rft.date=1997&amp;rft.isbn=978-0-471-96268-7&amp;rft.aulast=Paret&amp;rft.aufirst=Dominique&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3AI2C"></span> (314 pages)</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1314755338">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .side-box{margin:4px 0;box-sizing:border-box;border:1px solid #aaa;font-size:88%;line-height:1.25em;background-color:var(--background-color-interactive-subtle,#f8f9fa);color:inherit;display:flow-root}.mw-parser-output .infobox .side-box{font-size:100%}.mw-parser-output .side-box-abovebelow,.mw-parser-output .side-box-text{padding:0.25em 0.9em}.mw-parser-output .side-box-image{padding:2px 0 2px 0.9em;text-align:center}.mw-parser-output .side-box-imageright{padding:2px 0.9em 2px 0;text-align:center}@media(min-width:500px){.mw-parser-output .side-box-flex{display:flex;align-items:center}.mw-parser-output .side-box-text{flex:1;min-width:0}}@media(min-width:640px){.mw-parser-output .side-box{width:238px}.mw-parser-output .side-box-right{clear:right;float:right;margin-left:1em}.mw-parser-output .side-box-left{margin-right:1em}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1311551236">
+/* start https://en.wikipedia.org/ */
+
+
+@media print{body.ns-0 .mw-parser-output .sistersitebox{display:none!important}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sistersitebox img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="side-box side-box-right sistersitebox"><style data-mw-deduplicate="TemplateStyles:r1126788409">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0}
+
+
+/* end   https://en.wikipedia.org/ */
+</style>
+<div class="side-box-flex">
+<div class="side-box-image"><span class="noviewer" typeof="mw:File"></span></div>
+<div class="side-box-text plainlist">Wikimedia Commons has media related to <span style="font-weight: bold; font-style: italic;"><a class="extiw external online" href="https://commons.wikimedia.org/wiki/Category:I2C" title="commons:Category:I2C">I2C</a></span>.</div></div>
+</div>
+<ul><li><a class="external text online" href="https://web.archive.org/web/20210813122132/https://www.nxp.com/docs/en/user-guide/UM10204.pdf" rel="nofollow">Official I<sup>2</sup>C Specification Rev 6 (free)</a> - NXP</li>
+<li><a class="external text online" href="https://www.i2c-bus.org" rel="nofollow">Detailed I<sup>2</sup>C Introduction &amp; Primer</a></li>
+<li><a class="external text online" href="https://www.ti.com/lit/an/slva689/slva689.pdf" rel="nofollow">I<sup>2</sup>C Pullup Resistor Calculation</a> - TI</li>
+<li><a class="external text online" href="https://web.archive.org/web/20170730190053/http://dsscircuits.com/articles/effects-of-varying-i2c-pull-up-resistors" rel="nofollow">Effects of Varying I<sup>2</sup>C Pullup Resistors (Scope Captures of 5V I<sup>2</sup>C with 9 Different Pullup Resistances)</a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Technical_and_de_facto_standards_for_wired_computer_buses3870" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div id="Technical_and_de_facto_standards_for_wired_computer_buses3870" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Technical_standard" title="Technical standard — not included offline">Technical</a> and <a class="online" href="https://en.wikipedia.org/wiki/De_facto_standard" title="De facto standard — not included offline"><i>de facto</i> standards</a> for <a class="online" href="https://en.wikipedia.org/wiki/Wired_communication" title="Wired communication — not included offline">wired</a> <a class="online" href="https://en.wikipedia.org/wiki/Bus_(computing)" title="Bus (computing) — not included offline">computer buses</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">General</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/System_bus" title="System bus — not included offline">System bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Front-side_bus" title="Front-side bus — not included offline">Front-side bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Back-side_bus" title="Back-side bus — not included offline">Back-side bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)" title="Daisy chain (electrical engineering) — not included offline">Daisy chain</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Control_bus" title="Control bus — not included offline">Control bus</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Address_bus" title="Address bus — not included offline">Address bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bus_contention" title="Bus contention — not included offline">Bus contention</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bus_mastering" title="Bus mastering — not included offline">Bus mastering</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Network_on_a_chip" title="Network on a chip — not included offline">Network on a chip</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Plug_and_play" title="Plug and play — not included offline">Plug and play</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Double_data_rate" title="Double data rate — not included offline">Double data rate</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quad_data_rate" title="Quad data rate — not included offline">Quad data rate</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/List_of_interface_bit_rates#Computer_buses" title="List of interface bit rates — not included offline">List of bus bandwidths</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Standards</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/SS-50_bus" title="SS-50 bus — not included offline">SS-50 bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/S-100_bus" title="S-100 bus — not included offline">S-100 bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multibus" title="Multibus — not included offline">Multibus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Unibus" title="Unibus — not included offline">Unibus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VAXBI" title="VAXBI — not included offline">VAXBI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MBus_(SPARC)" title="MBus (SPARC) — not included offline">MBus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/STD_Bus" title="STD Bus — not included offline">STD Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/System_Management_Bus" title="System Management Bus — not included offline">SMBus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Q-Bus" title="Q-Bus — not included offline">Q-Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Europe_Card_Bus" title="Europe Card Bus — not included offline">Europe Card Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Industry_Standard_Architecture" title="Industry Standard Architecture — not included offline">ISA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/STEbus" title="STEbus — not included offline">STEbus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zorro_II" title="Zorro II — not included offline">Zorro II</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zorro_III" title="Zorro III — not included offline">Zorro III</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Computer_Automated_Measurement_and_Control" title="Computer Automated Measurement and Control — not included offline">CAMAC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/FASTBUS" title="FASTBUS — not included offline">FASTBUS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Low_Pin_Count" title="Low Pin Count — not included offline">LPC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HP_Precision_Bus" title="HP Precision Bus — not included offline">HP Precision Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Extended_Industry_Standard_Architecture" title="Extended Industry Standard Architecture — not included offline">EISA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VMEbus" title="VMEbus — not included offline">VME</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VME_eXtensions_for_Instrumentation" title="VME eXtensions for Instrumentation — not included offline">VXI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VXS" title="VXS — not included offline">VXS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VPX" title="VPX — not included offline">VPX</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NuBus" title="NuBus — not included offline">NuBus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TURBOchannel" title="TURBOchannel — not included offline">TURBOchannel</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Micro_Channel_architecture" title="Micro Channel architecture — not included offline">MCA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SBus" title="SBus — not included offline">SBus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VESA_Local_Bus" title="VESA Local Bus — not included offline">VLB</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/GSC_bus" title="GSC bus — not included offline">HP GSC bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/InfiniBand" title="InfiniBand — not included offline">InfiniBand</a></li>
+<li><a href="Ethernet.html" title="Ethernet">Ethernet</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ultra_Port_Architecture" title="Ultra Port Architecture — not included offline">UPA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Peripheral_Component_Interconnect" title="Peripheral Component Interconnect — not included offline">PCI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PCI-X" title="PCI-X — not included offline">PCI Extended (PCI-X)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PCI_eXtensions_for_Instrumentation" title="PCI eXtensions for Instrumentation — not included offline">PXI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PCI_Express" title="PCI Express — not included offline">PCI Express (PCIe)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Accelerated_Graphics_Port" title="Accelerated Graphics Port — not included offline">AGP</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Compute_Express_Link" title="Compute Express Link — not included offline">Compute Express Link (CXL)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Direct_Media_Interface" title="Direct Media Interface — not included offline">Direct Media Interface (DMI)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RapidIO" title="RapidIO — not included offline">RapidIO</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intel_QuickPath_Interconnect" title="Intel QuickPath Interconnect — not included offline">Intel QuickPath Interconnect</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NVLink" title="NVLink — not included offline">NVLink</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HyperTransport" title="HyperTransport — not included offline">HyperTransport</a>
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Infinity_Fabric" title="Infinity Fabric — not included offline">Infinity Fabric</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intel_Ultra_Path_Interconnect" title="Intel Ultra Path Interconnect — not included offline">Intel Ultra Path Interconnect</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Coherent_Accelerator_Processor_Interface" title="Coherent Accelerator Processor Interface — not included offline">Coherent Accelerator Processor Interface (CAPI)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SpaceWire" title="SpaceWire — not included offline">SpaceWire</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Storage</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/ST-506/ST-412" title="ST-506/ST-412 — not included offline">ST-506</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Enhanced_Small_Disk_Interface" title="Enhanced Small Disk Interface — not included offline">ESDI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Standard_Disk_Interconnect" title="Standard Disk Interconnect — not included offline">SDI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intelligent_Peripheral_Interface" title="Intelligent Peripheral Interface — not included offline">IPI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Storage_Module_Device" title="Storage Module Device — not included offline">SMD</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Floppy_disk_drive_interface" title="Floppy disk drive interface — not included offline">Floppy connector</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Parallel_ATA" title="Parallel ATA — not included offline">Parallel ATA (PATA)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Bus_and_Tag" title="Bus and Tag — not included offline">Bus and Tag</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Storage_Systems_Interconnect" title="Digital Storage Systems Interconnect — not included offline">DSSI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HIPPI" title="HIPPI — not included offline">HIPPI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SATA" title="SATA — not included offline">Serial ATA (SATA)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SCSI" title="SCSI — not included offline">SCSI</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Parallel_SCSI" title="Parallel SCSI — not included offline">Parallel</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Serial_Attached_SCSI" title="Serial Attached SCSI — not included offline">SAS</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ESCON" title="ESCON — not included offline">ESCON</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Fibre_Channel" title="Fibre Channel — not included offline">Fibre Channel</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Serial_Storage_Architecture" title="Serial Storage Architecture — not included offline">SSA</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SATA_Express" title="SATA Express — not included offline">SATAe</a></li>
+<li>PCI Express (via <a class="online" href="https://en.wikipedia.org/wiki/Advanced_Host_Controller_Interface" title="Advanced Host Controller Interface — not included offline">AHCI</a> or <a class="online" href="https://en.wikipedia.org/wiki/NVM_Express" title="NVM Express — not included offline">NVMe</a> logical device interface)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Peripheral</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Apple_Desktop_Bus" title="Apple Desktop Bus — not included offline">Apple Desktop Bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Atari_SIO" title="Atari SIO — not included offline">Atari SIO</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_Control_Bus" title="Digital Control Bus — not included offline">DCB</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Commodore_bus" title="Commodore bus — not included offline">Commodore bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HP-IL" title="HP-IL — not included offline">HP-IL</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/HIL_bus" title="HIL bus — not included offline">HIL</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MIDI" title="MIDI — not included offline">MIDI</a></li>
+<li><a href="RS-232.html" title="RS-232">RS-232</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RS-422" title="RS-422 — not included offline">RS-422</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RS-423" title="RS-423 — not included offline">RS-423</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/RS-485" title="RS-485 — not included offline">RS-485</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Lightning_(connector)" title="Lightning (connector) — not included offline">Lightning</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/DMX512#DMX512-A" title="DMX512 — not included offline">DMX512-A</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/IEEE-488" title="IEEE-488 — not included offline">IEEE-488 (GPIB)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IEEE_1284" title="IEEE 1284 — not included offline">IEEE-1284 (parallel port)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IEEE_1394" title="IEEE 1394 — not included offline">IEEE-1394 (FireWire)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/UNI/O" title="UNI/O — not included offline">UNI/O</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/1-Wire" title="1-Wire — not included offline">1-Wire</a></li>
+<li><a class="mw-redirect" href="I2C.html" title="I²C">I²C</a> (<a class="online" href="https://en.wikipedia.org/wiki/ACCESS.bus" title="ACCESS.bus — not included offline">ACCESS.bus</a>, <a class="online" href="https://en.wikipedia.org/wiki/Power_Management_Bus" title="Power Management Bus — not included offline">PMBus</a>, <a class="online" href="https://en.wikipedia.org/wiki/System_Management_Bus" title="System Management Bus — not included offline">SMBus</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/I3C_(bus)" title="I3C (bus) — not included offline">I3C</a></li>
+<li><a href="Serial_Peripheral_Interface.html" title="Serial Peripheral Interface">SPI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/IEC_61030" title="IEC 61030 — not included offline">D²B</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Parallel_SCSI" title="Parallel SCSI — not included offline">Parallel SCSI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Profibus" title="Profibus — not included offline">Profibus</a></li>
+<li><a href="USB.html" title="USB">USB</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Camera_Link" title="Camera Link — not included offline">Camera Link</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PCI_Express#PCI_Express_External_Cabling" title="PCI Express — not included offline">External PCIe</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Thunderbolt_(interface)" title="Thunderbolt (interface) — not included offline">Thunderbolt</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CAN_bus" title="CAN bus — not included offline">CAN bus</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Audio</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/ADAT_Lightpipe" title="ADAT Lightpipe — not included offline">ADAT Lightpipe</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/AES3" title="AES3 — not included offline">AES3</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intel_High_Definition_Audio" title="Intel High Definition Audio — not included offline">Intel HD Audio</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/I2S" title="I2S — not included offline">I<sup>2</sup>S</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/MADI" title="MADI — not included offline">MADI</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/McASP" title="McASP — not included offline">McASP</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/S/PDIF" title="S/PDIF — not included offline">S/PDIF</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TOSLINK" title="TOSLINK — not included offline">TOSLINK</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Portable</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/PC_Card" title="PC Card — not included offline">PC Card</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/ExpressCard" title="ExpressCard — not included offline">ExpressCard</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Embedded</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Multidrop_bus" title="Multidrop bus — not included offline">Multidrop bus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/CoreConnect" title="CoreConnect — not included offline">CoreConnect</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture" title="Advanced Microcontroller Bus Architecture — not included offline">AMBA</a> (<a class="online" href="https://en.wikipedia.org/wiki/Advanced_eXtensible_Interface" title="Advanced eXtensible Interface — not included offline">AXI</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wishbone_(computer_bus)" title="Wishbone (computer bus) — not included offline">Wishbone</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SLIMbus" title="SLIMbus — not included offline">SLIMbus</a></li></ul>
+</div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>Interfaces are listed by their speed in the (roughly) ascending order, so the interface at the end of each section should be the fastest.<br/><span class="noviewer" typeof="mw:File"><span title="Category"></span></span> Category</div></td></tr></tbody></table></div>
+<div class="navbox-styles"></div><div aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q750469#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata737" class="navbox authority-control" role="navigation" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q750469#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata737" style="font-size:114%;margin:0 4em">Authority control databases </div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://d-nb.info/gnd/4373106-5" rel="nofollow">GND</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://id.loc.gov/authorities/sh96010719" rel="nofollow">United States</a></span></li><li><span class="uid"><a class="external text online" href="https://www.nli.org.il/en/authorities/987007534719505171" rel="nofollow">Israel</a></span></li></ul></div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a class="external text online" href="https://lux.collections.yale.edu/view/concept/bdb11f61-1957-4c3f-9622-9340c56a0e05" rel="nofollow">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=I2C&amp;oldid=1356545613" title="Last edited on 2026-05-28">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>

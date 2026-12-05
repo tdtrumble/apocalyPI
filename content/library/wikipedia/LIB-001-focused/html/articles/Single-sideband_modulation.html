@@ -1,0 +1,1926 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Single-sideband modulation</title><link rel="stylesheet" href="../style.css"></head><body><p><a href="../index.html">Topic index and search</a> · <a href="../LICENSE.html">License and attribution</a></p><h1>Single-sideband modulation</h1><p class="notice">June 2026 Wikipedia reference. Full article text from the no-picture edition; identification images are absent. Dotted links marked ↗ require internet access. Medical articles explain concepts; use the clinical manuals for care guidance.</p><div class="mw-content-ltr mw-parser-output" dir="ltr" lang="en">
+<style data-mw-deduplicate="TemplateStyles:r1333133064">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><style data-mw-deduplicate="TemplateStyles:r1246091330">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .sidebar{width:22em;float:right;clear:right;margin:0.5em 0 1em 1em;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;border-collapse:collapse;display:table}body.skin-minerva .mw-parser-output .sidebar{display:table!important;float:right!important;margin:0.5em 0 1em 1em!important}.mw-parser-output .sidebar-subgroup{width:100%;margin:0;border-spacing:0}.mw-parser-output .sidebar-left{float:left;clear:left;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-none{float:none;clear:both;margin:0.5em 1em 1em 0}.mw-parser-output .sidebar-outer-title{padding:0 0.4em 0.2em;font-size:125%;line-height:1.2em;font-weight:bold}.mw-parser-output .sidebar-top-image{padding:0.4em}.mw-parser-output .sidebar-top-caption,.mw-parser-output .sidebar-pretitle-with-top-image,.mw-parser-output .sidebar-caption{padding:0.2em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-pretitle{padding:0.4em 0.4em 0;line-height:1.2em}.mw-parser-output .sidebar-title,.mw-parser-output .sidebar-title-with-pretitle{padding:0.2em 0.8em;font-size:145%;line-height:1.2em}.mw-parser-output .sidebar-title-with-pretitle{padding:0.1em 0.4em}.mw-parser-output .sidebar-image{padding:0.2em 0.4em 0.4em}.mw-parser-output .sidebar-heading{padding:0.1em 0.4em}.mw-parser-output .sidebar-content{padding:0 0.5em 0.4em}.mw-parser-output .sidebar-content-with-subgroup{padding:0.1em 0.4em 0.2em}.mw-parser-output .sidebar-above,.mw-parser-output .sidebar-below{padding:0.3em 0.8em;font-weight:bold}.mw-parser-output .sidebar-collapse .sidebar-above,.mw-parser-output .sidebar-collapse .sidebar-below{border-top:1px solid #aaa;border-bottom:1px solid #aaa}.mw-parser-output .sidebar-navbar{text-align:right;font-size:115%;padding:0 0.4em 0.4em}.mw-parser-output .sidebar-list-title{padding:0 0.4em;text-align:left;font-weight:bold;line-height:1.6em;font-size:105%}.mw-parser-output .sidebar-list-title-c{padding:0 0.4em;text-align:center;margin:0 3.3em}@media(max-width:640px){body.mediawiki .mw-parser-output .sidebar{width:100%!important;clear:both;float:none!important;margin-left:0!important;margin-right:0!important}}body.skin--responsive .mw-parser-output .sidebar a>img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-night .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-list-title,html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle{background:transparent!important}html.skin-theme-clientpref-os .mw-parser-output .sidebar:not(.notheme) .sidebar-title-with-pretitle a{color:var(--color-progressive)!important}}@media print{body.ns-0 .mw-parser-output .sidebar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="sidebar nomobile nowraplinks skin-invert" role="navigation"><tbody><tr><th class="sidebar-title" style="background-color: #bdb"><a class="online" href="https://en.wikipedia.org/wiki/Passband" title="Passband — not included offline">Passband</a> <a href="Signal_modulation.html" title="Signal modulation">modulation</a></th></tr><tr><td class="sidebar-image"><span typeof="mw:File"></span></td></tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a href="Signal_modulation.html#Analog_modulation_methods" title="Signal modulation">Analog modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a href="Amplitude_modulation.html" title="Amplitude modulation">AM</a>
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Space_modulation" title="Space modulation — not included offline">SM</a></li>
+<li><a class="mw-selflink selflink">SSB</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Angle_modulation" title="Angle modulation — not included offline">Angle modulation</a>
+<ul><li><a href="Frequency_modulation.html" title="Frequency modulation">FM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase_modulation" title="Phase modulation — not included offline">PM</a></li></ul></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a href="Signal_modulation.html#Digital_modulation_methods" title="Signal modulation">Digital modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude-shift_keying" title="Amplitude-shift keying — not included offline">ASK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Amplitude_and_phase-shift_keying" title="Amplitude and phase-shift keying — not included offline">APSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Continuous_phase_modulation" title="Continuous phase modulation — not included offline">CPM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-shift_keying" title="Frequency-shift keying — not included offline">FSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multiple_frequency-shift_keying" title="Multiple frequency-shift keying — not included offline">MFSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Minimum-shift_keying" title="Minimum-shift keying — not included offline">MSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/On%E2%80%93off_keying" title="On–off keying — not included offline">OOK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-position_modulation" title="Pulse-position modulation — not included offline">PPM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Phase-shift_keying" title="Phase-shift keying — not included offline">PSK</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Single-carrier_FDMA" title="Single-carrier FDMA — not included offline">SC-FDE</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Trellis_coded_modulation" title="Trellis coded modulation — not included offline">TCM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/TC-PAM" title="TC-PAM — not included offline">TC-PAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wavelet_modulation" title="Wavelet modulation — not included offline">WDM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="online" href="https://en.wikipedia.org/wiki/Hierarchical_modulation" title="Hierarchical modulation — not included offline">Hierarchical modulation</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">QAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Wavelet_modulation" title="Wavelet modulation — not included offline">WDM</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+<a class="online" href="https://en.wikipedia.org/wiki/Spread_spectrum" title="Spread spectrum — not included offline">Spread spectrum</a></th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Chirp_spread_spectrum" title="Chirp spread spectrum — not included offline">CSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Direct-sequence_spread_spectrum" title="Direct-sequence spread spectrum — not included offline">DSSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum" title="Frequency-hopping spread spectrum — not included offline">FHSS</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Time-hopping" title="Time-hopping — not included offline">THSS</a></li></ul></td>
+</tr><tr><th class="sidebar-heading" style="background-color: #cfc;">
+See also</th></tr><tr><td class="sidebar-content hlist" style="color: black;">
+<ul><li>Capacity-approaching codes</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">Demodulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Line_code" title="Line code — not included offline">Line coding</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Modem" title="Modem — not included offline">Modem</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Angle_modulation" title="Angle modulation — not included offline">AnM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Polar_modulation" title="Polar modulation — not included offline">PoM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-amplitude_modulation" title="Pulse-amplitude modulation — not included offline">PAM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-code_modulation" title="Pulse-code modulation — not included offline">PCM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-density_modulation" title="Pulse-density modulation — not included offline">PDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Pulse-width_modulation" title="Pulse-width modulation — not included offline">PWM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation" title="Delta-sigma modulation — not included offline">ΔΣM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing" title="Orthogonal frequency-division multiplexing — not included offline">OFDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">FDM</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Multiplexing" title="Multiplexing — not included offline">Multiplexing</a></li></ul></td>
+</tr><tr><td class="sidebar-navbar"><style data-mw-deduplicate="TemplateStyles:r1239400231">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></td></tr></tbody></table>
+<p>In <a href="Radio.html" title="Radio">radio</a> communications, <b>single-sideband modulation</b> (<b>SSB</b>) or <b>single-sideband suppressed-carrier modulation</b> (<b>SSB-SC</b>) is a type of <a href="Signal_modulation.html" title="Signal modulation">signal modulation</a> used to transmit information, such as an <a class="online" href="https://en.wikipedia.org/wiki/Audio_signal" title="Audio signal — not included offline">audio signal</a>, by <a class="online" href="https://en.wikipedia.org/wiki/Radio_wave" title="Radio wave — not included offline">radio waves</a>. A refinement of <a href="Amplitude_modulation.html" title="Amplitude modulation">amplitude modulation</a>, it uses <a class="online" href="https://en.wikipedia.org/wiki/Transmitter" title="Transmitter — not included offline">transmitter</a> <a href="Electric_power.html" title="Electric power">power</a> and <a class="online" href="https://en.wikipedia.org/wiki/Bandwidth_(signal_processing)" title="Bandwidth (signal processing) — not included offline">bandwidth</a> more efficiently. Amplitude modulation produces an output signal the bandwidth of which is twice the maximum frequency of the original <a class="online" href="https://en.wikipedia.org/wiki/Baseband" title="Baseband — not included offline">baseband</a> signal. Single-sideband modulation avoids this bandwidth increase, and the power wasted on a carrier, at the cost of increased device complexity and more difficult tuning at the receiver.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Basic_concept">Basic concept</h2></div>
+<p>In conventional amplitude modulation (AM), an audio signal controls the amplitude of a radio-frequency carrier, producing a carrier plus two mirror-image sidebands. Each sideband contains a complete copy of the original information, while the carrier itself conveys none. Consequently, an AM signal occupies a bandwidth equal to twice the highest audio frequency and expends a large fraction of the transmitted power on the carrier and redundant sideband. This spectral structure of AM is described in classic radio texts, including Everitt's treatments of modulation theory.<sup class="reference" id="cite_ref-1"><a href="#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>
+</p><p>Single-sideband modulation (SSB) is derived directly from AM by removing this redundancy. Since either sideband alone contains the entire modulating signal, SSB transmits only one sideband and usually suppresses the carrier. Compared with AM, SSB requires approximately half the bandwidth and uses transmitter power more efficiently. SSB signals are typically generated at low power using filtering or phase-cancellation techniques and then amplified linearly.
+</p><p>Because the carrier is suppressed, SSB reception requires reinsertion of a locally generated carrier and greater frequency stability than AM. AM can be generated and received with relatively simple equipment, while SSB is used primarily where efficiency and range are important. In amateur radio, prior to widespread digital voice, most HF voice operation moved from AM to SSB.<sup class="reference" id="cite_ref-2"><a href="#cite_note-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="History">History</h2></div>
+<p>The first U.S. patent application for SSB modulation was filed on December 1, 1915, by <a class="online" href="https://en.wikipedia.org/wiki/John_Renshaw_Carson" title="John Renshaw Carson — not included offline">John Renshaw Carson</a>.<sup class="reference" id="cite_ref-3"><a href="#cite_note-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup> The U.S. Navy experimented with SSB over its radio circuits before <a class="online" href="https://en.wikipedia.org/wiki/World_War_I" title="World War I — not included offline">World War I</a>.<sup class="reference" id="cite_ref-4"><a href="#cite_note-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-5"><a href="#cite_note-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup> SSB first entered commercial service on January 7, 1927, on the <a class="online" href="https://en.wikipedia.org/wiki/Longwave" title="Longwave — not included offline">longwave</a> transatlantic public radiotelephone circuit between New York and London. The high power SSB transmitters were located at <a class="online" href="https://en.wikipedia.org/wiki/Rocky_Point,_New_York" title="Rocky Point, New York — not included offline">Rocky Point, New York</a>, and <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Rugby_transmitting_station" title="Rugby transmitting station — not included offline">Rugby, England</a>. The receivers were in very quiet locations in <a class="online" href="https://en.wikipedia.org/wiki/Houlton,_Maine" title="Houlton, Maine — not included offline">Houlton, Maine</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Cupar" title="Cupar — not included offline">Cupar</a>, Scotland.<sup class="reference" id="cite_ref-6"><a href="#cite_note-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup>
+</p><p>SSB was also used over in <a class="online" href="https://en.wikipedia.org/wiki/Carrier_telephony" title="Carrier telephony — not included offline">carrier telephony</a> over <a class="online" href="https://en.wikipedia.org/wiki/Long-distance_calling" title="Long-distance calling — not included offline">long-distance</a> <a class="online" href="https://en.wikipedia.org/wiki/Telephone_line" title="Telephone line — not included offline">telephone lines</a>, using a technique known as <a class="online" href="https://en.wikipedia.org/wiki/Frequency-division_multiplexing" title="Frequency-division multiplexing — not included offline">frequency-division multiplexing</a> (FDM). FDM was pioneered by telephone companies in the 1930s. With this technology, many simultaneous voice channels could be transmitted on a single physical circuit, for example in <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/L-carrier" title="L-carrier — not included offline">L-carrier</a>. With SSB, channels could be spaced (usually) only 4,000 <a class="online" href="https://en.wikipedia.org/wiki/Hertz" title="Hertz — not included offline">Hz</a> apart, while offering a speech bandwidth of nominally 300 Hz to 3,400 Hz.<sup class="reference" id="cite_ref-pn_7-0"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p><p><a class="online" href="https://en.wikipedia.org/wiki/Amateur_radio_operator" title="Amateur radio operator — not included offline">Amateur radio operators</a> began serious experimentation with SSB after <a class="online" href="https://en.wikipedia.org/wiki/World_War_II" title="World War II — not included offline">World War II</a>.<sup class="reference" id="cite_ref-8"><a href="#cite_note-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup> The <a class="online" href="https://en.wikipedia.org/wiki/Strategic_Air_Command" title="Strategic Air Command — not included offline">Strategic Air Command</a> established SSB as the radio standard for its aircraft in 1957.<sup class="reference" id="cite_ref-9"><a href="#cite_note-9"><span class="cite-bracket">[</span>9<span class="cite-bracket">]</span></a></sup> It has become a de facto standard for long-distance voice radio transmissions since then.
+</p><p>In December 1956, the <i>Proceedings of the IRE</i> devoted a full issue to single-sideband transmission, covering its history, theory, and practical implementation across spectrum management, transmitters, receivers, filtering, power amplifiers, and military, commercial, and amateur applications, including Oswald's historical review and Weaver's third method of SSB generation and detection.<sup class="reference" id="cite_ref-10"><a href="#cite_note-10"><span class="cite-bracket">[</span>10<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Mathematical_formulation">Mathematical formulation</h2></div>
+<p>Single-sideband has the mathematical form of <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/IQ_Modulation" title="IQ Modulation — not included offline">quadrature amplitude modulation</a> (QAM) in the special case where one of the <a class="online" href="https://en.wikipedia.org/wiki/Baseband" title="Baseband — not included offline">baseband</a> waveforms is derived from the other, instead of being independent messages<b>:</b>
+</p>
+<style data-mw-deduplicate="TemplateStyles:r1266403038">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output table.numblk{border-collapse:collapse;border:none;margin-top:0;margin-right:0;margin-bottom:0}.mw-parser-output table.numblk>tbody>tr>td{vertical-align:middle;padding:0}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2){width:99%}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table{border-collapse:collapse;margin:0;border:none;width:100%}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:first-child>td:first-child,.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:first-child>td:last-child{padding:0 0.4ex}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:first-child>td:nth-child(2){width:100%;padding:0}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:last-child>td{padding:0}.mw-parser-output table.numblk>tbody>tr>td:last-child{font-weight:bold}.mw-parser-output table.numblk.numblk-raw-n>tbody>tr>td:last-child{font-weight:unset}.mw-parser-output table.numblk>tbody>tr>td:last-child::before{content:"("}.mw-parser-output table.numblk>tbody>tr>td:last-child::after{content:")"}.mw-parser-output table.numblk.numblk-raw-n>tbody>tr>td:last-child::before,.mw-parser-output table.numblk.numblk-raw-n>tbody>tr>td:last-child::after{content:none}.mw-parser-output table.numblk>tbody>tr>td{border:none}.mw-parser-output table.numblk.numblk-border>tbody>tr>td{border:thin solid}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:first-child>td{border:none}.mw-parser-output table.numblk.numblk-border>tbody>tr>td:nth-child(2)>table>tbody>tr:first-child>td{border:thin solid}.mw-parser-output table.numblk>tbody>tr>td:nth-child(2)>table>tbody>tr:last-child>td{border-left:none;border-right:none;border-bottom:none}.mw-parser-output table.numblk.numblk-border>tbody>tr>td:nth-child(2)>table>tbody>tr:last-child>td{border-left:thin solid;border-right:thin solid;border-bottom:thin solid}.mw-parser-output table.numblk:target{color:var(--color-base,#202122);background-color:#cfe8fd}@media screen{html.skin-theme-clientpref-night .mw-parser-output table.numblk:target{color:var(--color-base,#eaecf0);background-color:#301702}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output table.numblk:target{color:var(--color-base,#eaecf0);background-color:#301702}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><table class="numblk" role="presentation" style="margin-left: 1.6em;"><tbody><tr><td class="nowrap"><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\text{usb}}(t)=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right),\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>usb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>=</mo>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>−<!-- − --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>sin</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>,</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\text{usb}}(t)=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right),\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\text{usb}}(t)=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right),\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/46198c948f1c055416fc5c7b.svg" style="vertical-align: -0.838ex; width:45.099ex; height:2.843ex;"/></span></td> <td></td> <td class="nowrap"><span class="reference nourlexpansion" id="math_Eq.1" style="font-weight:bold;">Eq.1</span></td></tr></tbody></table>
+<p>where <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/f2218667fc7c14ee0beb9375.svg" style="vertical-align: -0.838ex; width:4.126ex; height:2.843ex;"/></span> is the message (real-valued), <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\widehat {s}}(t)\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\widehat {s}}(t)\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\widehat {s}}(t)\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/3620459709f4f14ae0d80992.svg" style="vertical-align: -0.838ex; width:4.328ex; height:2.843ex;"/></span> is its <a class="online" href="https://en.wikipedia.org/wiki/Hilbert_transform" title="Hilbert transform — not included offline">Hilbert transform</a>, and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle f_{0}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle f_{0}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle f_{0}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/0de36b740e432e89f537d495.svg" style="vertical-align: -0.671ex; width:2.581ex; height:2.509ex;"/></span> is the radio <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Carrier_frequency" title="Carrier frequency — not included offline">carrier frequency</a>.<sup class="reference" id="cite_ref-11"><a href="#cite_note-11"><span class="cite-bracket">[</span>11<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-pn_7-1"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p><p>To understand this formula, we may express <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a9092093256ba8135511a048.svg" style="vertical-align: -0.838ex; width:3.739ex; height:2.843ex;"/></span> as the real part of a complex-valued function, with no loss of information:
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\right\}=\operatorname {Re} \left\{s(t)+j\cdot {\widehat {s}}(t)\right\},}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>=</mo>
+<mi>Re</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>{</mo>
+<mrow>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mrow>
+<mo>}</mo>
+</mrow>
+<mo>=</mo>
+<mi>Re</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>{</mo>
+<mrow>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>+</mo>
+<mi>j</mi>
+<mo>⋅<!-- ⋅ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mrow>
+<mo>}</mo>
+</mrow>
+<mo>,</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\right\}=\operatorname {Re} \left\{s(t)+j\cdot {\widehat {s}}(t)\right\},}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\right\}=\operatorname {Re} \left\{s(t)+j\cdot {\widehat {s}}(t)\right\},}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/2b61978ef7f58d0a64167e6c.svg" style="vertical-align: -0.838ex; width:38.67ex; height:2.843ex;"/></span></dd></dl>
+<p>where <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle j}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>j</mi>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle j}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle j}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/787a90cefce96c4cc7ca2b10.svg" style="vertical-align: -0.671ex; margin-left: -0.027ex; width:0.985ex; height:2.509ex;"/></span> represents the <a class="online" href="https://en.wikipedia.org/wiki/Imaginary_unit" title="Imaginary unit — not included offline">imaginary unit</a>. <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\mathrm {a} }(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\mathrm {a} }(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\mathrm {a} }(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/0635bdacc14d0673c996b537.svg" style="vertical-align: -0.838ex; width:4.794ex; height:2.843ex;"/></span> is the <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Analytic_representation" title="Analytic representation — not included offline">analytic representation</a> of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t),}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>,</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t),}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t),}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/98a66d662e9fd2dbbe813fe8.svg" style="vertical-align: -0.838ex; width:4.386ex; height:2.843ex;"/></span>  which means that it comprises only the positive-frequency components of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a9092093256ba8135511a048.svg" style="vertical-align: -0.838ex; width:3.739ex; height:2.843ex;"/></span>:
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\frac {1}{2}}S_{\mathrm {a} }(f)={\begin{cases}S(f),&amp;{\text{for}}\ f&gt;0,\\0,&amp;{\text{for}}\ f&lt;0,\end{cases}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mrow>
+<msub>
+<mi>S</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+<mo>=</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow>
+<mo>{</mo>
+<mtable columnalign="left left" columnspacing="1em" displaystyle="false" rowspacing=".2em">
+<mtr>
+<mtd>
+<mi>S</mi>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+<mo>,</mo>
+</mtd>
+<mtd>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>for</mtext>
+</mrow>
+<mtext> </mtext>
+<mi>f</mi>
+<mo>&gt;</mo>
+<mn>0</mn>
+<mo>,</mo>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>0</mn>
+<mo>,</mo>
+</mtd>
+<mtd>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>for</mtext>
+</mrow>
+<mtext> </mtext>
+<mi>f</mi>
+<mo>&lt;</mo>
+<mn>0</mn>
+<mo>,</mo>
+</mtd>
+</mtr>
+</mtable>
+<mo fence="true" stretchy="true" symmetric="true"></mo>
+</mrow>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\frac {1}{2}}S_{\mathrm {a} }(f)={\begin{cases}S(f),&amp;{\text{for}}\ f&gt;0,\\0,&amp;{\text{for}}\ f&lt;0,\end{cases}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\frac {1}{2}}S_{\mathrm {a} }(f)={\begin{cases}S(f),&amp;{\text{for}}\ f&gt;0,\\0,&amp;{\text{for}}\ f&lt;0,\end{cases}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/bf0a038d45a17dbe3c734a0d.svg" style="vertical-align: -2.505ex; width:30.268ex; height:6.176ex;"/></span></dd></dl>
+<p>where <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S_{\mathrm {a} }(f)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>S</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S_{\mathrm {a} }(f)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S_{\mathrm {a} }(f)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/46fe405d6846bb7155c8f304.svg" style="vertical-align: -0.838ex; width:5.567ex; height:2.843ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S(f)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>S</mi>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S(f)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S(f)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/3be559c84fbaa04509c6e8f3.svg" style="vertical-align: -0.838ex; width:4.587ex; height:2.843ex;"/></span> are the respective <a class="online" href="https://en.wikipedia.org/wiki/Fourier_transform" title="Fourier transform — not included offline">Fourier transforms</a> of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\mathrm {a} }(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\mathrm {a} }(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\mathrm {a} }(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/0635bdacc14d0673c996b537.svg" style="vertical-align: -0.838ex; width:4.794ex; height:2.843ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t).}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t).}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t).}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a74aecf6fc2398cb3ae00dd9.svg" style="vertical-align: -0.838ex; width:4.386ex; height:2.843ex;"/></span>  Therefore, the frequency-translated function <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S_{\mathrm {a} }\left(f-f_{0}\right)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>S</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mi>f</mi>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S_{\mathrm {a} }\left(f-f_{0}\right)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S_{\mathrm {a} }\left(f-f_{0}\right)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/bb1ed1343abb97a3fd5632dc.svg" style="vertical-align: -0.838ex; width:10.988ex; height:2.843ex;"/></span> contains only one side of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S(f).}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>S</mi>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S(f).}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S(f).}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d2aff836aaf26a7a38b93d28.svg" style="vertical-align: -0.838ex; width:5.234ex; height:2.843ex;"/></span>   Since it also has only positive-frequency components, its inverse Fourier transform is the analytic representation of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\text{usb}}(t):}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>usb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>:</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\text{usb}}(t):}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\text{usb}}(t):}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/4d0cc193bfd0ab14a675d244.svg" style="vertical-align: -0.838ex; width:7.739ex; height:2.843ex;"/></span>
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\text{usb}}(t)+j\cdot {\widehat {s}}_{\text{ssb}}(t)={\mathcal {F}}^{-1}\{S_{\mathrm {a} }\left(f-f_{0}\right)\}=s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t},\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>usb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>+</mo>
+<mi>j</mi>
+<mo>⋅<!-- ⋅ --></mo>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>ssb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>=</mo>
+<msup>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi class="MJX-tex-caligraphic" mathvariant="script">F</mi>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>−<!-- − --></mo>
+<mn>1</mn>
+</mrow>
+</msup>
+<mo fence="false" stretchy="false">{</mo>
+<msub>
+<mi>S</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mi>f</mi>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo fence="false" stretchy="false">}</mo>
+<mo>=</mo>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+<mo>,</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\text{usb}}(t)+j\cdot {\widehat {s}}_{\text{ssb}}(t)={\mathcal {F}}^{-1}\{S_{\mathrm {a} }\left(f-f_{0}\right)\}=s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t},\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\text{usb}}(t)+j\cdot {\widehat {s}}_{\text{ssb}}(t)={\mathcal {F}}^{-1}\{S_{\mathrm {a} }\left(f-f_{0}\right)\}=s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t},\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/8c1801b5780dd84084e871e7.svg" style="vertical-align: -0.838ex; width:55.648ex; height:3.176ex;"/></span></dd></dl>
+<p>and again the real part of this expression causes no loss of information. With <a class="online" href="https://en.wikipedia.org/wiki/Euler%27s_formula" title="Euler's formula — not included offline">Euler's formula</a> to expand  <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle e^{j2\pi f_{0}t},\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+<mo>,</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle e^{j2\pi f_{0}t},\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle e^{j2\pi f_{0}t},\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/f25d09857e194c22444154fe.svg" style="vertical-align: -0.671ex; width:7.022ex; height:3.009ex;"/></span>  we obtain <b><a href="#math_Eq.1">Eq.1</a></b>:
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\begin{aligned}s_{\text{usb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=\operatorname {Re} \left\{\,\left[s(t)+j\cdot {\widehat {s}}(t)\right]\cdot \left[\cos \left(2\pi f_{0}t\right)+j\cdot \sin \left(2\pi f_{0}t\right)\right]\,\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mtable columnalign="right left right left right left right left right left right left" columnspacing="0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em" displaystyle="true" rowspacing="3pt">
+<mtr>
+<mtd>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>usb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>Re</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>{</mo>
+<mrow>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+</mrow>
+<mo>}</mo>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd></mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>Re</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>{</mo>
+<mrow>
+<mspace width="thinmathspace"></mspace>
+<mrow>
+<mo>[</mo>
+<mrow>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>+</mo>
+<mi>j</mi>
+<mo>⋅<!-- ⋅ --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mrow>
+<mo>]</mo>
+</mrow>
+<mo>⋅<!-- ⋅ --></mo>
+<mrow>
+<mo>[</mo>
+<mrow>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>+</mo>
+<mi>j</mi>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>sin</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mrow>
+<mo>]</mo>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+</mrow>
+<mo>}</mo>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd></mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>−<!-- − --></mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>sin</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>.</mo>
+</mtd>
+</mtr>
+</mtable>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\begin{aligned}s_{\text{usb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=\operatorname {Re} \left\{\,\left[s(t)+j\cdot {\widehat {s}}(t)\right]\cdot \left[\cos \left(2\pi f_{0}t\right)+j\cdot \sin \left(2\pi f_{0}t\right)\right]\,\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\begin{aligned}s_{\text{usb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=\operatorname {Re} \left\{\,\left[s(t)+j\cdot {\widehat {s}}(t)\right]\cdot \left[\cos \left(2\pi f_{0}t\right)+j\cdot \sin \left(2\pi f_{0}t\right)\right]\,\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)-{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/2e0635b211064e07e4c8706f.svg" style="vertical-align: -4.338ex; width:59.681ex; height:9.843ex;"/></span></dd></dl>
+<p>Coherent demodulation of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\text{ssb}}(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>ssb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\text{ssb}}(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\text{ssb}}(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/0f41f5e185469727867009b7.svg" style="vertical-align: -0.838ex; width:6.181ex; height:2.843ex;"/></span> to recover <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a9092093256ba8135511a048.svg" style="vertical-align: -0.838ex; width:3.739ex; height:2.843ex;"/></span> is the same as AM: multiply by <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \cos \left(2\pi f_{0}t\right),}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>,</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \cos \left(2\pi f_{0}t\right),}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \cos \left(2\pi f_{0}t\right),}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/16c6f497a66dc3ac1bf57b41.svg" style="vertical-align: -0.838ex; width:11.095ex; height:2.843ex;"/></span>  and lowpass to remove the "double-frequency" components around frequency <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle 2f_{0}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mn>2</mn>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle 2f_{0}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle 2f_{0}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/85934a272062e018b30fc4c6.svg" style="vertical-align: -0.671ex; width:3.356ex; height:2.509ex;"/></span>.  If the demodulating carrier is not in the correct phase (cosine phase here), then the demodulated signal will be some linear combination of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a9092093256ba8135511a048.svg" style="vertical-align: -0.838ex; width:3.739ex; height:2.843ex;"/></span> and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\widehat {s}}(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\widehat {s}}(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\widehat {s}}(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/574f2e2f85ade1fd1f8c2500.svg" style="vertical-align: -0.838ex; width:3.941ex; height:2.843ex;"/></span>, which is usually acceptable in voice communications (if the demodulation carrier frequency is not quite right, the phase will be drifting cyclically, which again is usually acceptable in voice communications if the frequency error is small enough, and amateur radio operators are sometimes tolerant of even larger frequency errors that cause unnatural-sounding pitch shifting effects).<sup class="reference" id="cite_ref-pn_7-2"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Lower_sideband">Lower sideband</h3></div>
+<p><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s(t)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s(t)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s(t)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/a9092093256ba8135511a048.svg" style="vertical-align: -0.838ex; width:3.739ex; height:2.843ex;"/></span> can also be recovered as the real part of the complex-conjugate, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\mathrm {a} }^{*}(t),}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msubsup>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>∗<!-- ∗ --></mo>
+</mrow>
+</msubsup>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>,</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\mathrm {a} }^{*}(t),}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\mathrm {a} }^{*}(t),}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/6a007f0c212ebcea863b6786.svg" style="vertical-align: -0.838ex; width:5.44ex; height:2.843ex;"/></span> which represents the negative frequency portion of <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S(f).}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>S</mi>
+<mo stretchy="false">(</mo>
+<mi>f</mi>
+<mo stretchy="false">)</mo>
+<mo>.</mo>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S(f).}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S(f).}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d2aff836aaf26a7a38b93d28.svg" style="vertical-align: -0.838ex; width:5.234ex; height:2.843ex;"/></span> When <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle f_{0}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle f_{0}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle f_{0}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/0de36b740e432e89f537d495.svg" style="vertical-align: -0.671ex; width:2.581ex; height:2.509ex;"/></span> is large enough that <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle S\left(f-f_{0}\right)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>S</mi>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mi>f</mi>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle S\left(f-f_{0}\right)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle S\left(f-f_{0}\right)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/793691441462d71fffcbe846.svg" style="vertical-align: -0.838ex; width:10.008ex; height:2.843ex;"/></span> has no negative frequencies, the product <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msubsup>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>∗<!-- ∗ --></mo>
+</mrow>
+</msubsup>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/8ea8cbdb6994ea74530f0efd.svg" style="vertical-align: -0.838ex; width:12.461ex; height:3.176ex;"/></span> is another analytic signal, whose real part is the actual <i>lower-sideband</i> transmission<b>:</b><sup class="reference" id="cite_ref-pn_7-3"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle {\begin{aligned}s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}&amp;=s_{\text{lsb}}(t)+j\cdot {\widehat {s}}_{\text{lsb}}(t)\\\Rightarrow s_{\text{lsb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)+{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow class="MJX-TeXAtom-ORD">
+<mtable columnalign="right left right left right left right left right left right left" columnspacing="0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em" displaystyle="true" rowspacing="3pt">
+<mtr>
+<mtd>
+<msubsup>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>∗<!-- ∗ --></mo>
+</mrow>
+</msubsup>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>lsb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>+</mo>
+<mi>j</mi>
+<mo>⋅<!-- ⋅ --></mo>
+<msub>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>lsb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mo stretchy="false">⇒<!-- ⇒ --></mo>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>lsb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+</mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>Re</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>{</mo>
+<mrow>
+<msubsup>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mi mathvariant="normal">a</mi>
+</mrow>
+</mrow>
+<mrow class="MJX-TeXAtom-ORD">
+<mo>∗<!-- ∗ --></mo>
+</mrow>
+</msubsup>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<msup>
+<mi>e</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>j</mi>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+</msup>
+</mrow>
+<mo>}</mo>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd></mtd>
+<mtd>
+<mi></mi>
+<mo>=</mo>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>+</mo>
+<mrow class="MJX-TeXAtom-ORD">
+<mrow class="MJX-TeXAtom-ORD">
+<mover>
+<mi>s</mi>
+<mo>^<!-- ^ --></mo>
+</mover>
+</mrow>
+</mrow>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>sin</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>.</mo>
+</mtd>
+</mtr>
+</mtable>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle {\begin{aligned}s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}&amp;=s_{\text{lsb}}(t)+j\cdot {\widehat {s}}_{\text{lsb}}(t)\\\Rightarrow s_{\text{lsb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)+{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle {\begin{aligned}s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}&amp;=s_{\text{lsb}}(t)+j\cdot {\widehat {s}}_{\text{lsb}}(t)\\\Rightarrow s_{\text{lsb}}(t)&amp;=\operatorname {Re} \left\{s_{\mathrm {a} }^{*}(t)\cdot e^{j2\pi f_{0}t}\right\}\\&amp;=s(t)\cdot \cos \left(2\pi f_{0}t\right)+{\widehat {s}}(t)\cdot \sin \left(2\pi f_{0}t\right).\end{aligned}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/ec4fb2777f1e3e732dc1fe2c.svg" style="vertical-align: -4.338ex; width:51.476ex; height:9.843ex;"/></span></dd></dl>
+<p>The sum of the two sideband signals is:<sup class="reference" id="cite_ref-pn_7-4"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<dl><dd><span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle s_{\text{usb}}(t)+s_{\text{lsb}}(t)=2s(t)\cdot \cos \left(2\pi f_{0}t\right),\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>usb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>+</mo>
+<msub>
+<mi>s</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>lsb</mtext>
+</mrow>
+</msub>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>=</mo>
+<mn>2</mn>
+<mi>s</mi>
+<mo stretchy="false">(</mo>
+<mi>t</mi>
+<mo stretchy="false">)</mo>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<msub>
+<mi>f</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mn>0</mn>
+</mrow>
+</msub>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mo>,</mo>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle s_{\text{usb}}(t)+s_{\text{lsb}}(t)=2s(t)\cdot \cos \left(2\pi f_{0}t\right),\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle s_{\text{usb}}(t)+s_{\text{lsb}}(t)=2s(t)\cdot \cos \left(2\pi f_{0}t\right),\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/888925726ace991a0b88bd92.svg" style="vertical-align: -0.838ex; width:36.44ex; height:2.843ex;"/></span></dd></dl>
+<p>which is the classic model of suppressed-carrier <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Double_sideband" title="Double sideband — not included offline">double sideband</a> AM.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Practical_implementations_and_considerations">Practical implementations and considerations</h2></div>
+<div class="mw-heading mw-heading3"><h3 id="Bandpass_filtering">Bandpass filtering</h3></div>
+<p>One method of producing an SSB signal is to remove one of the sidebands via <a class="online" href="https://en.wikipedia.org/wiki/Filter_(signal_processing)" title="Filter (signal processing) — not included offline">filtering</a>, leaving only either the <b>upper sideband</b> (<b>USB</b>), the sideband with the higher frequency, or less commonly the <b>lower sideband</b> (<b>LSB</b>), the sideband with the lower frequency.<sup class="reference" id="cite_ref-pn_7-5"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> Most often, the carrier is reduced or removed entirely (suppressed), being referred to in full as <b>single sideband suppressed carrier</b> (<b>SSBSC</b>). Assuming both sidebands are symmetric, which is the case for a normal <a href="Amplitude_modulation.html" title="Amplitude modulation">AM</a> signal, no information is lost in the process. Since the final RF amplification is now concentrated in a single sideband, the effective power output is greater than in normal AM (the carrier and redundant sideband account for well over half of the power output of an AM transmitter). Though SSB uses substantially less bandwidth and power, it cannot be demodulated by a simple <a class="online" href="https://en.wikipedia.org/wiki/Envelope_detector" title="Envelope detector — not included offline">envelope detector</a> like standard AM.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Hartley_modulator">Hartley modulator</h3></div>
+<p>In addition to filter-based approaches, single-sideband signals can be generated by the <b>phasing method</b>, which uses phase relationships to cancel one sideband. The approach was described in Ralph V. L. Hartley's 1928 patent,<sup class="reference" id="cite_ref-12"><a href="#cite_note-12"><span class="cite-bracket">[</span>12<span class="cite-bracket">]</span></a></sup> which outlined generating single-sideband suppressed-carrier (SSBSC) signals by combining two paths of the modulating signal with a 90° phase difference and carrier signals in quadrature, so that one sideband reinforces and the other cancels. In practice, the audio is split into two channels with a 90° phase difference, each channel driving a balanced modulator fed by one of two quadrature carrier signals. When the two modulator outputs are summed or differenced, the unwanted sideband is cancelled, producing a single-sideband signal without the need for sharp RF filtering.<sup class="reference" id="cite_ref-pn_7-6"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup> The method was popular in the days of <a class="online" href="https://en.wikipedia.org/wiki/Vacuum_tube" title="Vacuum tube — not included offline">vacuum tube</a> radios,<sup class="reference" id="cite_ref-13"><a href="#cite_note-13"><span class="cite-bracket">[</span>13<span class="cite-bracket">]</span></a></sup> but later gained a bad reputation due to poorly adjusted commercial implementations.  Modulation using this method is again gaining popularity in the <a class="online" href="https://en.wikipedia.org/wiki/Amateur_radio_homebrew" title="Amateur radio homebrew — not included offline">homebrew</a> and <a class="online" href="https://en.wikipedia.org/wiki/Digital_signal_processor" title="Digital signal processor — not included offline">DSP</a> fields.
+</p><p>In 1946, R. B. Dome published low-component-count all-pass RC phase-shift networks in <i>Electronics</i> magazine, including a six-resistor, six-capacitor circuit suitable for voice communications using the Hartley phasing method.<sup class="reference" id="cite_ref-14"><a href="#cite_note-14"><span class="cite-bracket">[</span>14<span class="cite-bracket">]</span></a></sup> Experimental amateur implementations soon followed, with <i>QST</i> reporting phasing-based SSB transmitters and receivers in the late 1940s.<sup class="reference" id="cite_ref-15"><a href="#cite_note-15"><span class="cite-bracket">[</span>15<span class="cite-bracket">]</span></a></sup> In 1954, Stanford University student Donald K. Weaver published in <i>IRE Transactions</i> network-synthesis techniques for designing arbitrary all-pass phase-shift networks, including Chebyshev-optimized realizations.<sup class="reference" id="cite_ref-16"><a href="#cite_note-16"><span class="cite-bracket">[</span>16<span class="cite-bracket">]</span></a></sup> He presented a mathematical derivation of the 6R–6C network and showed that the approach could be extended to wider bandwidths, including full audio bandwidth if desired. This work formalized the design of audio phase networks; Weaver's later modulation method, which avoids audio quadrature networks entirely, is described separately.
+</p><p>This method, utilizing the <a class="online" href="https://en.wikipedia.org/wiki/Hilbert_transform" title="Hilbert transform — not included offline">Hilbert transform</a> to phase shift the baseband audio, can be done at low cost with digital circuitry.<sup class="reference" id="cite_ref-pn_7-7"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Weaver_modulator">Weaver modulator</h3></div>
+<p>Another variation, the Weaver modulator, uses low-pass filtering combined with two stages of quadrature frequency translation. Weaver described this approach in “A Third Method of Generation and Detection of Single-Sideband Signals” (<i>Proceedings of the IRE</i>, December 1956), published two years after his early phasing paper.<sup class="reference" id="cite_ref-17"><a href="#cite_note-17"><span class="cite-bracket">[</span>17<span class="cite-bracket">]</span></a></sup>
+</p><p>In Weaver's method, the band of interest is prefiltered, removing low frequencies (for speech, typically below about 300 Hz). The signal is then translated upward by quadrature modulation at a convenient offset (for speech, commonly around 2 kHz). This produces a complex signal in which the desired sideband appears at lower frequencies while the unwanted sideband appears at higher frequency.
+</p><p>This initial translation creates a spectral gap (in the speech example, from 1.7 kHz to 2.3 kHz), which simplifies low-pass filter design. A matched pair of low-pass filters (one in each quadrature path) removes the undesired sideband. Finally, the resulting single-sideband signal is translated a second time, using another pair of quadrature mixers, to the desired radio-frequency.<sup class="reference" id="cite_ref-pn_7-8"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-18"><a href="#cite_note-18"><span class="cite-bracket">[</span>18<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="SSB_tuning">SSB tuning</h3></div>
+<p>Since SSB-SC has no carrier for the receiver to reference, receivers must use BFOs for demodulation. Therefore, both the transmitter and receiver must have very accurate tuning (with a tolerance of approximately ±125Hz for voice). If either part of the system isn't inside this tight range, voice can either sound metallic and robotic if the receiver is below the transmitter frequency in USB and vice versa on LSB, or what can be better described as if the speaker had inhaled helium if the receiver is above/below the transmitter using the same logic. The narrow latitude also causes frequency drifts affect considerably the quality, requiring periodic retuning in some cases.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Demodulation">Demodulation</h2></div>
+<style data-mw-deduplicate="TemplateStyles:r1353705441">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+span.mw-empty-elt+.hatnote,.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><div class="hatnote navigation-not-searchable" role="note">Main article: <a class="online" href="https://en.wikipedia.org/wiki/Demodulation" title="Demodulation — not included offline">Demodulation</a></div>
+<p>The front end of an SSB receiver is similar to that of an <a href="Amplitude_modulation.html" title="Amplitude modulation">AM</a> or <a href="Frequency_modulation.html" title="Frequency modulation">FM</a> receiver, consisting of a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Superheterodyne" title="Superheterodyne — not included offline">superheterodyne</a> <a class="online" href="https://en.wikipedia.org/wiki/Radio_frequency" title="Radio frequency — not included offline">RF</a> front end that produces a frequency-shifted version of the radio frequency (RF) signal within a standard <a class="online" href="https://en.wikipedia.org/wiki/Intermediate_frequency" title="Intermediate frequency — not included offline">intermediate frequency</a> (IF) band.
+</p><p>To recover the original signal from the IF SSB signal, the single sideband must be frequency-shifted down to its original range of <a class="online" href="https://en.wikipedia.org/wiki/Baseband" title="Baseband — not included offline">baseband</a> frequencies, by using a <a class="online" href="https://en.wikipedia.org/wiki/Product_detector" title="Product detector — not included offline">product detector</a> which mixes it with the output of a <a class="online" href="https://en.wikipedia.org/wiki/Beat_frequency_oscillator" title="Beat frequency oscillator — not included offline">beat frequency oscillator</a> (BFO). In other words, it is just another stage of heterodyning. For this to work, the BFO frequency must be exactly adjusted. 
+If the BFO frequency is off by more than 30 Hz, the output signal will be frequency-shifted (up or down), making speech sound strange and "<a class="online" href="https://en.wikipedia.org/wiki/Donald_Duck" title="Donald Duck — not included offline">Donald Duck</a>"-like.<sup class="reference" id="cite_ref-pn_7-9"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p><p>As an example, consider an IF SSB signal centered at frequency <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle F_{\text{if}}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>if</mtext>
+</mrow>
+</msub>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle F_{\text{if}}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle F_{\text{if}}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/bac182beff66cce542164dfb.svg" style="vertical-align: -0.671ex; width:3.075ex; height:2.509ex;"/></span> = 45000 Hz. The baseband frequency it needs to be shifted to is <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle F_{b}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle F_{b}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle F_{b}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/3997adb1873847a598a39421.svg" style="vertical-align: -0.671ex; width:2.819ex; height:2.509ex;"/></span> = 2000 Hz. The BFO output waveform is <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \cos \left(2\pi \cdot F_{\text{bfo}}\cdot t\right)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mi>cos</mi>
+<mo>⁡<!-- ⁡ --></mo>
+<mrow>
+<mo>(</mo>
+<mrow>
+<mn>2</mn>
+<mi>π<!-- π --></mi>
+<mo>⋅<!-- ⋅ --></mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+<mo>⋅<!-- ⋅ --></mo>
+<mi>t</mi>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \cos \left(2\pi \cdot F_{\text{bfo}}\cdot t\right)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \cos \left(2\pi \cdot F_{\text{bfo}}\cdot t\right)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/7607e6ca1d09973d399d6e6b.svg" style="vertical-align: -0.838ex; width:15.579ex; height:2.843ex;"/></span>. When the signal is multiplied by (aka <i><a class="online" href="https://en.wikipedia.org/wiki/Heterodyne" title="Heterodyne — not included offline">heterodyned</a> with</i>) the BFO waveform, it shifts the signal to  <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>if</mtext>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/372dbc13fdc8c83e8d3dc4b5.svg" style="vertical-align: -0.838ex; width:11.303ex; height:2.843ex;"/></span>, <i>and</i> to <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow>
+<mo>|</mo>
+<mrow>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>if</mtext>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mrow>
+<mo>|</mo>
+</mrow>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/d894859b6033877d8c01237e.svg" style="vertical-align: -0.838ex; width:10.788ex; height:2.843ex;"/></span>, which is known as the <i>beat frequency</i> or <i>image frequency</i>. The objective is to choose an <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle F_{\text{bfo}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle F_{\text{bfo}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle F_{\text{bfo}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/fee3fc8bc71b42c4bc95abc3.svg" style="vertical-align: -0.671ex; width:3.966ex; height:2.509ex;"/></span> that results in  <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|=F_{b}\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow>
+<mo>|</mo>
+<mrow>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>if</mtext>
+</mrow>
+</msub>
+<mo>−<!-- − --></mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mrow>
+<mo>|</mo>
+</mrow>
+<mo>=</mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mi>b</mi>
+</mrow>
+</msub>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|=F_{b}\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \left|F_{\text{if}}-F_{\text{bfo}}\right|=F_{b}\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/7372dc97182b7149921bcfe8.svg" style="vertical-align: -0.838ex; width:16.706ex; height:2.843ex;"/></span> = 2000 Hz. (The unwanted components at <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)\,}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<mrow>
+<mo>(</mo>
+<mrow>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>if</mtext>
+</mrow>
+</msub>
+<mo>+</mo>
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mrow>
+<mo>)</mo>
+</mrow>
+<mspace width="thinmathspace"></mspace>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)\,}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle \left(F_{\text{if}}+F_{\text{bfo}}\right)\,}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/c57a9b6b2bb12858a71c604b.svg" style="vertical-align: -0.838ex; width:11.691ex; height:2.843ex;"/></span> can be removed by a <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Lowpass_filter" title="Lowpass filter — not included offline">lowpass filter</a>; for which an output transducer or the human <a class="online" href="https://en.wikipedia.org/wiki/Ear" title="Ear — not included offline">ear</a> may serve).
+</p><p>There are two choices for <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math alttext="{\displaystyle F_{\text{bfo}}}" xmlns="http://www.w3.org/1998/Math/MathML">
+<semantics>
+<mrow class="MJX-TeXAtom-ORD">
+<mstyle displaystyle="true" scriptlevel="0">
+<msub>
+<mi>F</mi>
+<mrow class="MJX-TeXAtom-ORD">
+<mtext>bfo</mtext>
+</mrow>
+</msub>
+</mstyle>
+</mrow>
+<annotation encoding="application/x-tex">{\displaystyle F_{\text{bfo}}}</annotation>
+</semantics>
+</math></span><img alt="{\displaystyle F_{\text{bfo}}}" aria-hidden="true" class="mwe-math-fallback-image-inline mw-invert skin-invert" loading="lazy" src="../assets/fee3fc8bc71b42c4bc95abc3.svg" style="vertical-align: -0.671ex; width:3.966ex; height:2.509ex;"/></span>: 43000 Hz and 47000 Hz, called  <i>low-side</i> and <i>high-side</i> injection. With high-side injection, the spectral components that were distributed around 45000 Hz will be distributed around 2000 Hz in the reverse order, also known as an inverted spectrum. That is in fact desirable when the IF spectrum is also inverted, because the BFO inversion restores the proper relationships. One reason for that is when the IF spectrum is the output of an inverting stage in the receiver. Another reason is when the SSB signal is actually a lower sideband, instead of an upper sideband. But if both reasons are true, then the IF spectrum is not inverted, and the non-inverting BFO (43000 Hz) should be used.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="SSB_as_a_speech-scrambling_technique">SSB as a speech-scrambling technique</h2></div>
+<p>During <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/WWII" title="WWII — not included offline">WWII</a>, SSB was the technique behind the radio/telephone link between <a class="online" href="https://en.wikipedia.org/wiki/Franklin_D._Roosevelt" title="Franklin D. Roosevelt — not included offline">Franklin D. Roosevelt</a>, later <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Harry_Truman" title="Harry Truman — not included offline">Harry Truman</a>, and <a class="online" href="https://en.wikipedia.org/wiki/Winston_Churchill" title="Winston Churchill — not included offline">Winston Churchill</a>. Code name <a class="online" href="https://en.wikipedia.org/wiki/SIGSALY" title="SIGSALY — not included offline">SIGSALY</a>, it was developed by <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bell_Telephone_Laboratories" title="Bell Telephone Laboratories — not included offline">Bell Telephone Laboratories</a>.<sup class="reference" id="cite_ref-pn_7-10"><a href="#cite_note-pn-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Suppressed_carrier_(SSB-SC),_double-sideband_suppressed_carrier_(DSB-SC),_and_vestigial_sideband_(VSB)"><span id="Suppressed_carrier_.28SSB-SC.29.2C_double-sideband_suppressed_carrier_.28DSB-SC.29.2C_and_vestigial_sideband_.28VSB.29"></span>Suppressed carrier (SSB-SC), double-sideband suppressed carrier (DSB-SC), and vestigial sideband (VSB)</h2></div>
+<p>Single sideband is also referred to as single sideband <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Suppressed_carrier" title="Suppressed carrier — not included offline">suppressed carrier</a>, in which the carrier and one sideband are suppressed by frequency or phase (Hilbert Transform) discrimination. Though more complex and costly, it is used for two-point dedicated communications requiring less bandwidth and power. In double sideband suppressed carrier, only the carrier is suppressed, generating one hundred percent modulation efficiency, but with additional cost and complexity. It is used for television and FM stereo broadcasts. A vestigial sideband has been only partly suppressed, with only 25 to 30 percent of one bandwidth being used. It is used for television.<sup class="reference" id="cite_ref-19"><a href="#cite_note-19"><span class="cite-bracket">[</span>19<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-sh_20-0"><a href="#cite_note-sh-20"><span class="cite-bracket">[</span>20<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Compatible_single_side-band">Compatible single side-band</h2></div>
+<p>A compatible transmission refers to one in which the receiver is capable of instantaneous amplitude demodulation. This could be a double sideband or a single sideband transmission.<sup class="reference" id="cite_ref-21"><a href="#cite_note-21"><span class="cite-bracket">[</span>21<span class="cite-bracket">]</span></a></sup> As an example, <a class="online" href="https://en.wikipedia.org/wiki/Leonard_R._Kahn" title="Leonard R. Kahn — not included offline">Leonard R. Kahn</a> introduced an independent sideband (ISB) stereo scheme, in which the lower sideband transmitted the left channel, and the upper sideband the right. Kahn commercialized this AM stereo as the STR-77 and STR-84.<sup class="reference" id="cite_ref-22"><a href="#cite_note-22"><span class="cite-bracket">[</span>22<span class="cite-bracket">]</span></a></sup><sup class="reference" id="cite_ref-23"><a href="#cite_note-23"><span class="cite-bracket">[</span>23<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Frequencies_for_LSB_and_USB_in_amateur_radio_voice_communication">Frequencies for LSB and USB in amateur radio voice communication</h2></div>
+<p>When single-sideband is used in amateur radio voice communications, it is common practice that for frequencies below 10 MHz, lower sideband (LSB) is used and for frequencies of 10 MHz and above, upper sideband (USB) is used.<sup class="reference" id="cite_ref-24"><a href="#cite_note-24"><span class="cite-bracket">[</span>24<span class="cite-bracket">]</span></a></sup> For example, on the 40 m band, voice communications often take place around 7.100 MHz using LSB mode. On the 20 m band at 14.200 MHz, USB mode would be used.
+</p><p>An exception to this rule applies to the five discrete amateur channels on the 60-meter band (near 5.3 MHz) where FCC rules specifically require USB.<sup class="reference" id="cite_ref-25"><a href="#cite_note-25"><span class="cite-bracket">[</span>25<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Extended_single_sideband_(eSSB)"><span id="Extended_single_sideband_.28eSSB.29"></span>Extended single sideband (eSSB)</h2></div>
+<p>Extended single sideband is any <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/J3E" title="J3E — not included offline">J3E</a> (SSB-SC) mode that exceeds the audio bandwidth of standard or traditional 2.9 kHz SSB J3E modes (ITU 2K90J3E) to support higher-quality sound. 
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>Extended SSB modes</th>
+<th>Bandwidth</th>
+<th>Frequency response</th>
+<th>ITU Designator
+</th></tr>
+<tr>
+<td>eSSB (Narrow-1a)</td>
+<td>3 kHz</td>
+<td>100 Hz ~ 3.10 kHz</td>
+<td>3K00J3E
+</td></tr>
+<tr>
+<td>eSSB (Narrow-1b)</td>
+<td>3 kHz</td>
+<td>50 Hz ~ 3.05 kHz</td>
+<td>3K00J3E
+</td></tr>
+<tr>
+<td>eSSB (Narrow-2)</td>
+<td>3.5 kHz</td>
+<td>50 Hz ~ 3.55 kHz</td>
+<td>3K50J3E
+</td></tr>
+<tr>
+<td>eSSB (Medium-1)</td>
+<td>4 kHz</td>
+<td>50 Hz ~ 4.05 kHz</td>
+<td>4K00J3E
+</td></tr>
+<tr>
+<td>eSSB (Medium-2)</td>
+<td>4.5 kHz</td>
+<td>50 Hz ~ 4.55 kHz</td>
+<td>4K50J3E
+</td></tr>
+<tr>
+<td>eSSB (Wide-1)</td>
+<td>5 kHz</td>
+<td>50 Hz ~ 5.05 kHz</td>
+<td>5K00J3E
+</td></tr>
+<tr>
+<td>eSSB (Wide-2)</td>
+<td>6 kHz</td>
+<td>50 Hz ~ 6.05 kHz</td>
+<td>6K00J3E
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading2"><h2 id="Amplitude-companded_single-sideband_modulation_(ACSSB)"><span id="Amplitude-companded_single-sideband_modulation_.28ACSSB.29"></span>Amplitude-companded single-sideband modulation (ACSSB)</h2></div>
+<div class="hatnote navigation-not-searchable" role="note">See also: <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ACSSB" title="ACSSB — not included offline">ACSSB</a></div>
+<p>Amplitude-companded single sideband (<a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ACSSB" title="ACSSB — not included offline">ACSSB</a>) is a narrowband modulation method using a single sideband with a pilot tone, allowing an expander in the receiver to restore the amplitude that was severely compressed by the transmitter. It offers improved effective range over standard SSB modulation while simultaneously retaining backwards compatibility with standard SSB radios. ACSSB also offers reduced bandwidth and improved range for a given power level compared with narrow band FM modulation.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Controlled-envelope_single-sideband_modulation_(CESSB)"><span id="Controlled-envelope_single-sideband_modulation_.28CESSB.29"></span>Controlled-envelope single-sideband modulation (CESSB)</h2></div>
+<p>The generation of standard SSB modulation results in large envelope overshoots well above the average envelope level for a sinusoidal tone (even when the audio signal is peak-limited). The standard SSB envelope peaks are due to truncation of the spectrum and nonlinear phase distortion from the approximation errors of the practical implementation of the required Hilbert transform. It was recently shown that suitable overshoot compensation (so-called <a class="online" href="https://en.wikipedia.org/wiki/Controlled-envelope_single-sideband_modulation" title="Controlled-envelope single-sideband modulation — not included offline">controlled-envelope single-sideband modulation</a> or <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/CESSB" title="CESSB — not included offline">CESSB</a>) achieves about 3.8 dB of peak reduction for speech transmission. This results in an effective average power increase of about 140%.<sup class="reference" id="cite_ref-26"><a href="#cite_note-26"><span class="cite-bracket">[</span>26<span class="cite-bracket">]</span></a></sup> Although the generation of the CESSB signal can be integrated into the SSB modulator, it is feasible to separate the generation of the CESSB signal (e.g. in form of an external speech preprocessor) from a standard SSB radio. This requires that the standard SSB radio's modulator be linear-phase and have a sufficient bandwidth to pass the CESSB signal. If a standard SSB modulator meets these requirements, then the envelope control by the CESSB process is preserved.<sup class="reference" id="cite_ref-27"><a href="#cite_note-27"><span class="cite-bracket">[</span>27<span class="cite-bracket">]</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="ITU_designations">ITU designations</h2></div>
+<p>In 1982, the <a class="online" href="https://en.wikipedia.org/wiki/International_Telecommunication_Union" title="International Telecommunication Union — not included offline">International Telecommunication Union</a> (ITU) designated the types of amplitude modulation:
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>Designation
+</th>
+<th>Description
+</th></tr>
+<tr>
+<td>A3E</td>
+<td><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Double_sideband" title="Double sideband — not included offline">Double-sideband</a> full-carrier – the basic amplitude-modulation scheme
+</td></tr>
+<tr>
+<td>R3E</td>
+<td>Single-sideband <a class="online" href="https://en.wikipedia.org/wiki/Reduced-carrier_transmission" title="Reduced-carrier transmission — not included offline">reduced-carrier</a>
+</td></tr>
+<tr>
+<td>H3E</td>
+<td>Single-sideband full-carrier
+</td></tr>
+<tr>
+<td>J3E</td>
+<td><a class="mw-redirect" href="Single-sideband_modulation.html" title="Single-sideband suppressed-carrier transmission">Single-sideband suppressed-carrier</a>
+</td></tr>
+<tr>
+<td>B8E</td>
+<td><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Independent_sideband" title="Independent sideband — not included offline">Independent-sideband</a> emission
+</td></tr>
+<tr>
+<td>C3F</td>
+<td><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Vestigal_sideband" title="Vestigal sideband — not included offline">Vestigial-sideband</a>
+</td></tr>
+<tr>
+<td>Lincompex</td>
+<td>Linked <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Compander" title="Compander — not included offline">compressor and expander</a>
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading2"><h2 id="SSB_bandwidth_reduction">SSB bandwidth reduction</h2></div>
+<p>The occupied bandwidth of single-sideband (SSB) and other AM-derived modulation techniques can be reduced by compressing the transmitted audio spectrum prior to modulation. One approach investigated in the 1970s was narrow-band voice modulation (NBVM). In NBVM, consonant energy from higher audio frequencies is shifted downward and electronically folded into spectral regions less occupied by vowels during speech, allowing a reduction in transmitted audio bandwidth while maintaining intelligibility.
+</p><p>NBVM was reported in the amateur radio literature in the late 1970s and evaluated experimentally on HF SSB links, with intelligible speech reported at audio bandwidths on the order of 1–1.5 kHz under favorable conditions.<sup class="reference" id="cite_ref-28"><a href="#cite_note-28"><span class="cite-bracket">[</span>28<span class="cite-bracket">]</span></a></sup> Related techniques were also described in the professional literature, including results presented at ICASSP in 1977.<sup class="reference" id="cite_ref-29"><a href="#cite_note-29"><span class="cite-bracket">[</span>29<span class="cite-bracket">]</span></a></sup> Unlike later low-bit-rate digital speech codecs, NBVM operated entirely within an analog SSB framework.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ACSSB" title="ACSSB — not included offline">ACSSB</a>,  amplitude-companded single sideband</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Independent_sideband" title="Independent sideband — not included offline">Independent sideband</a></li>
+<li><a class="mw-redirect" href="Signal_modulation.html" title="Modulation">Modulation</a> for other examples of modulation techniques</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sideband" title="Sideband — not included offline">Sideband</a> for more general information about a sideband</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<div class="mw-references-wrap mw-references-columns"><ol class="references">
+<li id="cite_note-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-1">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("./_mw_/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("./_mw_/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("./_mw_/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("./_mw_/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><cite class="citation book cs1" id="CITEREFEveritt1956">Everitt, W.L. (1956). <a class="external text online" href="https://ia801900.us.archive.org/16/items/in.ernet.dli.2015.19294/2015.19294.Communication-Engineering.pdf" rel="nofollow"><i>Communications Engineering</i></a> <span class="cs1-format">(PDF)</span> (3rd ed.). McGraw-Hill. pp. <span class="nowrap">19–</span>28.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Communications+Engineering&amp;rft.pages=19-28&amp;rft.edition=3rd&amp;rft.pub=McGraw-Hill&amp;rft.date=1956&amp;rft.aulast=Everitt&amp;rft.aufirst=W.L.&amp;rft_id=https%3A%2F%2Fia801900.us.archive.org%2F16%2Fitems%2Fin.ernet.dli.2015.19294%2F2015.19294.Communication-Engineering.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.arrl.org/voice-modes" rel="nofollow">"Voice Modes"</a>. <i>www.arrl.org</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2026-01-25</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.arrl.org&amp;rft.atitle=Voice+Modes&amp;rft_id=https%3A%2F%2Fwww.arrl.org%2Fvoice-modes&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1041539562">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .citation{word-wrap:break-word}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}
+
+
+/* end   https://en.wikipedia.org/ */
+</style><span class="citation patent"><a class="external text online" href="https://worldwide.espacenet.com/textdoc?DB=EPODOC&amp;IDX=US1449382" rel="nofollow">US 1449382</a></span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Apatent&amp;rft.number=1449382&amp;rft.cc=US&amp;rft.title="><span style="display: none;"> </span></span> John Carson/AT&amp;T: "Method and Means for Signaling with High Frequency Waves" filed on December 1, 1915; granted on March 27, 1923</span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://dj4br.home.t-link.de/ssb1e.htm" rel="nofollow">The History of Single Sideband Modulation</a> <a class="external text online" href="https://web.archive.org/web/20040103032350/http://dj4br.home.t-link.de/ssb1e.htm" rel="nofollow">Archived</a> 2004-01-03 at the <a class="online" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine — not included offline">Wayback Machine</a>, <i>Ing. Peter Weber</i></span>
+</li>
+<li id="cite_note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><a class="external text online" href="https://ieeexplore.ieee.org/document/4051940/;jsessionid=61752BAF0A216895EE329FDD9513CDAD?arnumber=4051940" rel="nofollow">IEEE, Early History of Single-Sideband Transmission</a>, <i>Oswald, A.A.</i></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text"><a class="external text online" href="http://massis.lcs.mit.edu/archives/history/underseas.cables" rel="nofollow">History Of Undersea Cables</a>, (1927)</span>
+</li>
+<li id="cite_note-pn-7"><span class="mw-cite-backlink">^ <a href="#cite_ref-pn_7-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-pn_7-1"><sup><i><b>b</b></i></sup></a> <a href="#cite_ref-pn_7-2"><sup><i><b>c</b></i></sup></a> <a href="#cite_ref-pn_7-3"><sup><i><b>d</b></i></sup></a> <a href="#cite_ref-pn_7-4"><sup><i><b>e</b></i></sup></a> <a href="#cite_ref-pn_7-5"><sup><i><b>f</b></i></sup></a> <a href="#cite_ref-pn_7-6"><sup><i><b>g</b></i></sup></a> <a href="#cite_ref-pn_7-7"><sup><i><b>h</b></i></sup></a> <a href="#cite_ref-pn_7-8"><sup><i><b>i</b></i></sup></a> <a href="#cite_ref-pn_7-9"><sup><i><b>j</b></i></sup></a> <a href="#cite_ref-pn_7-10"><sup><i><b>k</b></i></sup></a></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFNahin2024">Nahin, Paul (2024). <i>The Mathematical Radio: Inside the Magic of AM, FM, and Single-Sideband</i>. Princeton: Princeton University Press. pp. <span class="nowrap">166–</span>202. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9780691235318</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Mathematical+Radio%3A+Inside+the+Magic+of+AM%2C+FM%2C+and+Single-Sideband&amp;rft.place=Princeton&amp;rft.pages=166-202&amp;rft.pub=Princeton+University+Press&amp;rft.date=2024&amp;rft.isbn=9780691235318&amp;rft.aulast=Nahin&amp;rft.aufirst=Paul&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.hamradiostore.co.uk/blog/the-evolution-of-single-side-band-ssb-in-amateur-radio#:~:text=Transition%20to%20SSB%20Transmitters,AM%20until%20the%20late%201950s." rel="nofollow">"The Evolution of Single Side Band (SSB) in Amateur Radio"</a>. <i>Waters &amp; Stanton</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2024-11-23</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Waters+%26+Stanton&amp;rft.atitle=The+Evolution+of+Single+Side+Band+%28SSB%29+in+Amateur+Radio&amp;rft_id=https%3A%2F%2Fwww.hamradiostore.co.uk%2Fblog%2Fthe-evolution-of-single-side-band-ssb-in-amateur-radio%23%3A~%3Atext%3DTransition%2520to%2520SSB%2520Transmitters%2CAM%2520until%2520the%2520late%25201950s.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text">
+<cite class="citation web cs1"><a class="external text online" href="http://www.arrl.org/files/file/Technology/pdf/McElroy.pdf" rel="nofollow">"Amateur Radio and the Rise of SSB"</a> <span class="cs1-format">(PDF)</span>. National Association for Amateur Radio.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Amateur+Radio+and+the+Rise+of+SSB&amp;rft.pub=National+Association+for+Amateur+Radio&amp;rft_id=http%3A%2F%2Fwww.arrl.org%2Ffiles%2Ffile%2FTechnology%2Fpdf%2FMcElroy.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFOswald1956">Oswald, Arthur (December 1956). <a class="external text online" href="https://www.worldradiohistory.com/Archive-IRE/50s/IRE-1956-12-R.pdf" rel="nofollow">"Early History of Single-Sideband Transmission"</a> <span class="cs1-format">(PDF)</span>. <i>Proceedings of the IRE</i>. <b>44</b> (12): <span class="nowrap">1676–</span>1679. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/1956PIRE...44.1676O" rel="nofollow">1956PIRE...44.1676O</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FJRPROC.1956.275033" rel="nofollow">10.1109/JRPROC.1956.275033</a> – via world radio history.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Proceedings+of+the+IRE&amp;rft.atitle=Early+History+of+Single-Sideband+Transmission&amp;rft.volume=44&amp;rft.issue=12&amp;rft.pages=1676-1679&amp;rft.date=1956-12&amp;rft_id=info%3Adoi%2F10.1109%2FJRPROC.1956.275033&amp;rft_id=info%3Abibcode%2F1956PIRE...44.1676O&amp;rft.aulast=Oswald&amp;rft.aufirst=Arthur&amp;rft_id=https%3A%2F%2Fwww.worldradiohistory.com%2FArchive-IRE%2F50s%2FIRE-1956-12-R.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFTretter1995">Tretter, Steven A. (1995). "Chapter 7, Eq 7.9". In Lucky, R.W. (ed.). <i>Communication System Design Using DSP Algorithms</i>. New York: Springer. p. 80. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>0306450321</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Chapter+7%2C+Eq+7.9&amp;rft.btitle=Communication+System+Design+Using+DSP+Algorithms&amp;rft.place=New+York&amp;rft.pages=80&amp;rft.pub=Springer&amp;rft.date=1995&amp;rft.isbn=0306450321&amp;rft.aulast=Tretter&amp;rft.aufirst=Steven+A.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-12"><span class="mw-cite-backlink"><b><a href="#cite_ref-12">^</a></b></span> <span class="reference-text"><span class="citation patent" id="CITEREFHartley1928"><a class="external text online" href="https://patents.google.com/patent/US1666206A/en" rel="nofollow">US1666206A</a>, Hartley, Ralph V. L., "Modulation system", issued 1928-04-17</span><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Apatent&amp;rft.number=US1666206A&amp;rft.cc=&amp;rft.title=Modulation+system&amp;rft.inventor=Hartley&amp;rft.date=1928-04-17"><span style="display: none;"> </span></span></span>
+</li>
+<li id="cite_note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFNorgaard1948">Norgaard, Donald (June 1948). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://webpubs.arrl.org/pubs_archive/28966" rel="nofollow">"A New Approach to Single Sideband"</a></span>. <i>QST</i>. <b>XXXII</b> (6): <span class="nowrap">36–</span>42 – via ARRL.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=QST&amp;rft.atitle=A+New+Approach+to+Single+Sideband&amp;rft.volume=XXXII&amp;rft.issue=6&amp;rft.pages=36-42&amp;rft.date=1948-06&amp;rft.aulast=Norgaard&amp;rft.aufirst=Donald&amp;rft_id=https%3A%2F%2Fwebpubs.arrl.org%2Fpubs_archive%2F28966&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFDome1946">Dome, R.B. (December 1946). "Wideband phase shift networks". <i>Electronics</i>. <b>19</b>: <span class="nowrap">112–</span>115.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Electronics&amp;rft.atitle=Wideband+phase+shift+networks&amp;rft.volume=19&amp;rft.pages=112-115&amp;rft.date=1946-12&amp;rft.aulast=Dome&amp;rft.aufirst=R.B.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-15"><span class="mw-cite-backlink"><b><a href="#cite_ref-15">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFVillard1948">Villard, Oswald (June 1948). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://webpubs.arrl.org/pubs_archive/28894" rel="nofollow">"A Detector for Single-Sideband Reception"</a></span>. <i>QST</i>. <b>XXXII</b> (6): <span class="nowrap">11–</span>18.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=QST&amp;rft.atitle=A+Detector+for+Single-Sideband+Reception&amp;rft.volume=XXXII&amp;rft.issue=6&amp;rft.pages=11-18&amp;rft.date=1948-06&amp;rft.aulast=Villard&amp;rft.aufirst=Oswald&amp;rft_id=https%3A%2F%2Fwebpubs.arrl.org%2Fpubs_archive%2F28894&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFWeaver1954">Weaver, Donald K. (April 1954). "Design of RC Wide-Band 90-Degree Phase-Difference Network". <i>Proceedings of the IRE</i>. <b>42</b> (4): <span class="nowrap">671–</span>676. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/1954PIRE...42..671W" rel="nofollow">1954PIRE...42..671W</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FJRPROC.1954.274702" rel="nofollow">10.1109/JRPROC.1954.274702</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISSN_(identifier)" title="ISSN (identifier) — not included offline">ISSN</a> <a class="external text online" href="https://search.worldcat.org/issn/2162-6634" rel="nofollow">2162-6634</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Proceedings+of+the+IRE&amp;rft.atitle=Design+of+RC+Wide-Band+90-Degree+Phase-Difference+Network&amp;rft.volume=42&amp;rft.issue=4&amp;rft.pages=671-676&amp;rft.date=1954-04&amp;rft.issn=2162-6634&amp;rft_id=info%3Adoi%2F10.1109%2FJRPROC.1954.274702&amp;rft_id=info%3Abibcode%2F1954PIRE...42..671W&amp;rft.aulast=Weaver&amp;rft.aufirst=Donald+K.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFWeaver1956">Weaver, Donald K. (December 1956). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://ieeexplore.ieee.org/document/4051946/;jsessionid=206DF933803AD1F5B85A1AB80AA4E488" rel="nofollow">"A Third Method of Generation and Detection of Single-Sideband Signals"</a></span>. <i>Proceedings of the IRE</i>. <b>44</b> (12): <span class="nowrap">1703–</span>1705. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Bibcode_(identifier)" title="Bibcode (identifier) — not included offline">Bibcode</a>:<a class="external text online" href="https://ui.adsabs.harvard.edu/abs/1956PIRE...44.1703W" rel="nofollow">1956PIRE...44.1703W</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FJRPROC.1956.275061" rel="nofollow">10.1109/JRPROC.1956.275061</a>. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISSN_(identifier)" title="ISSN (identifier) — not included offline">ISSN</a> <a class="external text online" href="https://search.worldcat.org/issn/2162-6634" rel="nofollow">2162-6634</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Proceedings+of+the+IRE&amp;rft.atitle=A+Third+Method+of+Generation+and+Detection+of+Single-Sideband+Signals&amp;rft.volume=44&amp;rft.issue=12&amp;rft.pages=1703-1705&amp;rft.date=1956-12&amp;rft.issn=2162-6634&amp;rft_id=info%3Adoi%2F10.1109%2FJRPROC.1956.275061&amp;rft_id=info%3Abibcode%2F1956PIRE...44.1703W&amp;rft.aulast=Weaver&amp;rft.aufirst=Donald+K.&amp;rft_id=https%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F4051946%2F%3Bjsessionid%3D206DF933803AD1F5B85A1AB80AA4E488&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-18"><span class="mw-cite-backlink"><b><a href="#cite_ref-18">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFWright1957">Wright, Howard (September 1957). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://webpubs.arrl.org/pubs_archive/39460" rel="nofollow">"The Third Method of S.S.B."</a></span>. <i>QST</i>: <span class="nowrap">11–</span>15 – via ARRL.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=QST&amp;rft.atitle=The+Third+Method+of+S.S.B.&amp;rft.pages=11-15&amp;rft.date=1957-09&amp;rft.aulast=Wright&amp;rft.aufirst=Howard&amp;rft_id=https%3A%2F%2Fwebpubs.arrl.org%2Fpubs_archive%2F39460&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-19"><span class="mw-cite-backlink"><b><a href="#cite_ref-19">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFMa2023">Ma, Yueqi (2023). <a class="external text online" href="https://www.researchgate.net/publication/373765067" rel="nofollow">"Single-sideband Suppressed-carrier Modulation and Demodulation: Principles, Analysis, Circuits, and Applications"</a>. <i>Academic Journal of Science and Technology</i>. <b>6</b> (3): <span class="nowrap">147–</span>156. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<span class="id-lock-free" title="Freely accessible"><a class="external text online" href="https://doi.org/10.54097%2Fajst.v6i3.10658" rel="nofollow">10.54097/ajst.v6i3.10658</a></span><span class="reference-accessdate">. Retrieved <span class="nowrap">21 December</span> 2025</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Academic+Journal+of+Science+and+Technology&amp;rft.atitle=Single-sideband+Suppressed-carrier+Modulation+and+Demodulation%3A+Principles%2C+Analysis%2C+Circuits%2C+and+Applications&amp;rft.volume=6&amp;rft.issue=3&amp;rft.pages=147-156&amp;rft.date=2023&amp;rft_id=info%3Adoi%2F10.54097%2Fajst.v6i3.10658&amp;rft.aulast=Ma&amp;rft.aufirst=Yueqi&amp;rft_id=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F373765067&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-sh-20"><span class="mw-cite-backlink"><b><a href="#cite_ref-sh_20-0">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFHaykinMoher2010">Haykin, Simon; Moher, Michael (2010). <i>Communication Systems</i>. John Wiley &amp; Sons, Inc. pp. <span class="nowrap">82–</span>93. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier) — not included offline">ISBN</a> <bdi>9788126521517</bdi>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Communication+Systems&amp;rft.pages=82-93&amp;rft.pub=John+Wiley+%26+Sons%2C+Inc.&amp;rft.date=2010&amp;rft.isbn=9788126521517&amp;rft.aulast=Haykin&amp;rft.aufirst=Simon&amp;rft.au=Moher%2C+Michael&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-21"><span class="mw-cite-backlink"><b><a href="#cite_ref-21">^</a></b></span> <span class="reference-text"><cite class="citation web cs1" id="CITEREFKessel1963">Kessel, T.J. (1963). <a class="external text online" href="https://pearl-hifi.com/06_Lit_Archive/02_PEARL_Arch/Vol_16/Sec_53/Philips_Tech_Review/PTechReview-25-1963_64-311.pdf" rel="nofollow">"Compatible single-sideband modulation"</a> <span class="cs1-format">(PDF)</span>. Philips. pp. <span class="nowrap">311–</span>319<span class="reference-accessdate">. Retrieved <span class="nowrap">22 December</span> 2025</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Compatible+single-sideband+modulation&amp;rft.pages=311-319&amp;rft.pub=Philips&amp;rft.date=1963&amp;rft.aulast=Kessel&amp;rft.aufirst=T.J.&amp;rft_id=https%3A%2F%2Fpearl-hifi.com%2F06_Lit_Archive%2F02_PEARL_Arch%2FVol_16%2FSec_53%2FPhilips_Tech_Review%2FPTechReview-25-1963_64-311.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-22"><span class="mw-cite-backlink"><b><a href="#cite_ref-22">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFDaikoku2025">Daikoku, Kazuhiro (2025). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://www.tandfonline.com/doi/pdf/10.1080/02564602.2025.2485908" rel="nofollow">"Hilbert transform application to asynchronous demodulation method for truly ISB-based MF-AM stereo signals"</a></span>. <i>IETE Technical Review</i>. <b>42</b> (2): <span class="nowrap">259–</span>269. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1080%2F02564602.2025.2485908" rel="nofollow">10.1080/02564602.2025.2485908</a><span class="reference-accessdate">. Retrieved <span class="nowrap">22 December</span> 2025</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IETE+Technical+Review&amp;rft.atitle=Hilbert+transform+application+to+asynchronous+demodulation+method+for+truly+ISB-based+MF-AM+stereo+signals&amp;rft.volume=42&amp;rft.issue=2&amp;rft.pages=259-269&amp;rft.date=2025&amp;rft_id=info%3Adoi%2F10.1080%2F02564602.2025.2485908&amp;rft.aulast=Daikoku&amp;rft.aufirst=Kazuhiro&amp;rft_id=https%3A%2F%2Fwww.tandfonline.com%2Fdoi%2Fpdf%2F10.1080%2F02564602.2025.2485908&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-23"><span class="mw-cite-backlink"><b><a href="#cite_ref-23">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="https://www.worldradiohistory.com/Archive-Catalogs/Miscellaneous-Manufacturers/Kahn-Papers.pdf" rel="nofollow">"Stereophonic Transmitter Adapter"</a> <span class="cs1-format">(PDF)</span>. <i>worldradiohistory.com</i>. Kahn Communications<span class="reference-accessdate">. Retrieved <span class="nowrap">22 December</span> 2025</span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=worldradiohistory.com&amp;rft.atitle=Stereophonic+Transmitter+Adapter&amp;rft_id=https%3A%2F%2Fwww.worldradiohistory.com%2FArchive-Catalogs%2FMiscellaneous-Manufacturers%2FKahn-Papers.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-24"><span class="mw-cite-backlink"><b><a href="#cite_ref-24">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.brats-qth.org/training/advanced/operate5.htm" rel="nofollow">"BRATS – Advanced Amateur Radio Tuition Course"</a>. Brats-qth.org<span class="reference-accessdate">. Retrieved <span class="nowrap">2013-01-29</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=BRATS+%E2%80%93+Advanced+Amateur+Radio+Tuition+Course&amp;rft.pub=Brats-qth.org&amp;rft_id=http%3A%2F%2Fwww.brats-qth.org%2Ftraining%2Fadvanced%2Foperate5.htm&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-25"><span class="mw-cite-backlink"><b><a href="#cite_ref-25">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.arrl.org/files/file/FCC%20Documents/47%20CFR%20Part%2097%20-%20September%2023%202014.pdf" rel="nofollow">"FCC Part 97 - Amateur Service rules"</a> <span class="cs1-format">(PDF)</span>. www.fcc.gov.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=FCC+Part+97+-+Amateur+Service+rules&amp;rft.pub=www.fcc.gov&amp;rft_id=http%3A%2F%2Fwww.arrl.org%2Ffiles%2Ffile%2FFCC%2520Documents%2F47%2520CFR%2520Part%252097%2520-%2520September%252023%25202014.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-26"><span class="mw-cite-backlink"><b><a href="#cite_ref-26">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.arrl.org/files/file/QEX_Next_Issue/2014/Nov-Dec_2014/Hershberger_QEX_11_14.pdf" rel="nofollow">"Controlled Envelope Single Sideband"</a> <span class="cs1-format">(PDF)</span>. www.arrl.org. 2014-11-01<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-01-15</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Controlled+Envelope+Single+Sideband&amp;rft.pub=www.arrl.org&amp;rft.date=2014-11-01&amp;rft_id=http%3A%2F%2Fwww.arrl.org%2Ffiles%2Ffile%2FQEX_Next_Issue%2F2014%2FNov-Dec_2014%2FHershberger_QEX_11_14.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span> by David L. Hershberger, W9GR, QEX, issue Nov./Dec. 2014, pp. 3–13.</span>
+</li>
+<li id="cite_note-27"><span class="mw-cite-backlink"><b><a href="#cite_ref-27">^</a></b></span> <span class="reference-text"><cite class="citation web cs1"><a class="external text online" href="http://www.arrl.org/files/file/QEX_Next_Issue/2016/January_February_2016/Hershberger_QEX_1_16.pdf" rel="nofollow">"External Processing for Controlled Envelope Single Sideband"</a> <span class="cs1-format">(PDF)</span>. www.arrl.org. 2016-01-01<span class="reference-accessdate">. Retrieved <span class="nowrap">2017-01-15</span></span>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=External+Processing+for+Controlled+Envelope+Single+Sideband&amp;rft.pub=www.arrl.org&amp;rft.date=2016-01-01&amp;rft_id=http%3A%2F%2Fwww.arrl.org%2Ffiles%2Ffile%2FQEX_Next_Issue%2F2016%2FJanuary_February_2016%2FHershberger_QEX_1_16.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span> by David L. Hershberger, W9GR, QEX, issue Jan./Feb. 2016, pp. 9–12.</span>
+</li>
+<li id="cite_note-28"><span class="mw-cite-backlink"><b><a href="#cite_ref-28">^</a></b></span> <span class="reference-text"><cite class="citation journal cs1" id="CITEREFHarris1977">Harris, R. W. (December 1977). <span class="id-lock-subscription" title="Paid subscription required"><a class="external text online" href="https://webpubs.arrl.org/pubs_archive/70747" rel="nofollow">"A New Era in Voice Communications"</a></span>. <i>QST</i>: <span class="nowrap">24–</span>26.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=QST&amp;rft.atitle=A+New+Era+in+Voice+Communications&amp;rft.pages=24-26&amp;rft.date=1977-12&amp;rft.aulast=Harris&amp;rft.aufirst=R.+W.&amp;rft_id=https%3A%2F%2Fwebpubs.arrl.org%2Fpubs_archive%2F70747&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+<li id="cite_note-29"><span class="mw-cite-backlink"><b><a href="#cite_ref-29">^</a></b></span> <span class="reference-text"><cite class="citation book cs1" id="CITEREFHarrisClevelandHowland1977">Harris, R.; Cleveland, J.; Howland, M. (May 1977). "A unique narrow band voice modulation system". <i>ICASSP '77. IEEE International Conference on Acoustics, Speech, and Signal Processing</i>. Vol. 2. pp. <span class="nowrap">440–</span>443. <a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Doi_(identifier)" title="Doi (identifier) — not included offline">doi</a>:<a class="external text online" href="https://doi.org/10.1109%2FICASSP.1977.1170197" rel="nofollow">10.1109/ICASSP.1977.1170197</a>.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=A+unique+narrow+band+voice+modulation+system&amp;rft.btitle=ICASSP+%2777.+IEEE+International+Conference+on+Acoustics%2C+Speech%2C+and+Signal+Processing&amp;rft.pages=440-443&amp;rft.date=1977-05&amp;rft_id=info%3Adoi%2F10.1109%2FICASSP.1977.1170197&amp;rft.aulast=Harris&amp;rft.aufirst=R.&amp;rft.au=Cleveland%2C+J.&amp;rft.au=Howland%2C+M.&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></span>
+</li>
+</ol></div>
+<div class="mw-heading mw-heading2"><h2 id="Sources">Sources</h2></div>
+<ul><li>Partly from <a class="online" href="https://en.wikipedia.org/wiki/Federal_Standard_1037C" title="Federal Standard 1037C — not included offline">Federal Standard 1037C</a> in support of <a class="online" href="https://en.wikipedia.org/wiki/MIL-STD-188" title="MIL-STD-188 — not included offline">MIL-STD-188</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2></div>
+<ul><li><cite class="citation journal cs1"><a class="external text online" href="https://www.worldradiohistory.com/Archive-IRE/50s/IRE-1956-12-R.pdf" rel="nofollow">"Single-sideband transmission (special issue)"</a> <span class="cs1-format">(PDF)</span>. <i>Proceedings of the IRE</i>. <b>44</b> (12). December 1956.</cite><span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Proceedings+of+the+IRE&amp;rft.atitle=Single-sideband+transmission+%28special+issue%29&amp;rft.volume=44&amp;rft.issue=12&amp;rft.date=1956-12&amp;rft_id=https%3A%2F%2Fwww.worldradiohistory.com%2FArchive-IRE%2F50s%2FIRE-1956-12-R.pdf&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ASingle-sideband+modulation"></span></li>
+<li>Sgrignoli, G., W. Bretl, R. and Citta. (1995). "VSB modulation used for terrestrial and cable broadcasts." <i>IEEE Transactions on Consumer Electronics.</i> v. 41, issue 3, p. 367 - 382.</li>
+<li>J. Brittain, (1992). "Scanning the past: Ralph V.L. Hartley", <i>Proc. IEEE</i>, vol.80, p. 463.</li>
+<li><a class="external text online" href="http://www.nu9n.com/essb.html" rel="nofollow">eSSB - Extended Single Sideband</a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1353707246">
+/* start https://en.wikipedia.org/ */
+
+
+.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}
+
+
+/* end   https://en.wikipedia.org/ */
+</style></div><div aria-labelledby="Analog_television_broadcasting_topics3343" class="navbox" role="navigation" style="padding:3px"><table class="nowraplinks mw-collapsible mw-collapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th class="navbox-title" colspan="2" scope="col"><div id="Analog_television_broadcasting_topics3343" style="font-size:114%;margin:0 4em"><a class="online" href="https://en.wikipedia.org/wiki/Analog_television" title="Analog television — not included offline">Analog television</a> <a class="online" href="https://en.wikipedia.org/wiki/Outline_of_television_broadcasting" title="Outline of television broadcasting — not included offline">broadcasting topics</a></div></th></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Broadcast_television_systems" title="Broadcast television systems — not included offline">Systems</a></th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/180-line_television_system" title="180-line television system — not included offline">180-line</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/343-line_television_system" title="343-line television system — not included offline">343-line</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/375-line_television_system" title="375-line television system — not included offline">375-line</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/405-line_television_system" title="405-line television system — not included offline">405-line</a> (<a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_A" title="CCIR System A — not included offline">System A</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/441-line_television_system" title="441-line television system — not included offline">441-line</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/455-line_television_system" title="455-line television system — not included offline">455-line</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/525-line_television_system" title="525-line television system — not included offline">525-line</a> (<a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_M" title="CCIR System M — not included offline">System M</a>)</li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/625-line_television_system" title="625-line television system — not included offline">625-line</a> (<a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_B" title="CCIR System B — not included offline">System B</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_C" title="CCIR System C — not included offline">System C</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_D" title="CCIR System D — not included offline">System D</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_G" title="CCIR System G — not included offline">System G</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_H" title="CCIR System H — not included offline">System H</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_I" title="CCIR System I — not included offline">System I</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_K" title="CCIR System K — not included offline">System K</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_L" title="CCIR System L — not included offline">System L</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_N" title="CCIR System N — not included offline">System N</a>)</li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/819_line" title="819 line — not included offline">819-line</a> (<a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_E" title="CCIR System E — not included offline">System E</a>, <a class="online" href="https://en.wikipedia.org/wiki/CCIR_System_F" title="CCIR System F — not included offline">System F</a>)</li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Color systems</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/NTSC" title="NTSC — not included offline">NTSC</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NTSC-J" title="NTSC-J — not included offline">NTSC-J</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Clear-Vision" title="Clear-Vision — not included offline">Clear-Vision</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PAL" title="PAL — not included offline">PAL</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PAL-M" title="PAL-M — not included offline">PAL-M</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PAL-S" title="PAL-S — not included offline">PAL-S</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/PALplus" title="PALplus — not included offline">PALplus</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/SECAM" title="SECAM — not included offline">SECAM</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Video</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Analog_television#Structure_of_a_video_signal" title="Analog television — not included offline">Back porch</a> and <a class="online" href="https://en.wikipedia.org/wiki/Analog_television#Structure_of_a_video_signal" title="Analog television — not included offline">front porch</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Black_level" title="Black level — not included offline">Black level</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Blanking_level" title="Blanking level — not included offline">Blanking level</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Chrominance" title="Chrominance — not included offline">Chrominance</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Chrominance_subcarrier" title="Chrominance subcarrier — not included offline">Chrominance subcarrier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Color_burst" title="Color burst — not included offline">Color burst</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Color_frame_sequence" title="Color frame sequence — not included offline">Color frame sequence</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Color_killer" title="Color killer — not included offline">Color killer</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Color_television" title="Color television — not included offline">Color TV</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Composite_video" title="Composite video — not included offline">Composite video</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Frame_(video)" title="Frame (video) — not included offline">Frame (video)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Horizontal_scan_rate" title="Horizontal scan rate — not included offline">Horizontal scan rate</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Horizontal_blanking_interval" title="Horizontal blanking interval — not included offline">Horizontal blanking interval</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Luma_(video)" title="Luma (video) — not included offline">Luma</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Nominal_analogue_blanking" title="Nominal analogue blanking — not included offline">Nominal analogue blanking</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Overscan" title="Overscan — not included offline">Overscan</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Raster_scan" title="Raster scan — not included offline">Raster scan</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Safe_area_(television)" title="Safe area (television) — not included offline">Safe area</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Teletext" title="Teletext — not included offline">Teletext</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Television_lines" title="Television lines — not included offline">Television lines</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vertical_blanking_interval" title="Vertical blanking interval — not included offline">Vertical blanking interval</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vertical_interval_timecode" title="Vertical interval timecode — not included offline">Vertical interval timecode</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/White_clipper" title="White clipper — not included offline">White clipper</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Sound</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Multichannel_Television_Sound" title="Multichannel Television Sound — not included offline">Multichannel Television Sound</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/NICAM" title="NICAM — not included offline">NICAM</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Sound-in-Syncs" title="Sound-in-Syncs — not included offline">Sound-in-Syncs</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zweikanalton" title="Zweikanalton — not included offline">Zweikanalton</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Modulation</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="Frequency_modulation.html" title="Frequency modulation">Frequency modulation</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Quadrature_amplitude_modulation" title="Quadrature amplitude modulation — not included offline">Quadrature amplitude modulation</a></li>
+<li><a class="mw-selflink-fragment" href="#Vestigial_sideband_(VSB)">Vestigial sideband modulation (VSB)</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Transmission</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Amplifier#Electronic_amplifiers" title="Amplifier — not included offline">Amplifiers</a></li>
+<li><a href="Antenna_%2528radio%2529.html" title="Antenna (radio)">Antenna (radio)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Broadcast_transmitter" title="Broadcast transmitter — not included offline">Broadcast transmitter</a>/<a class="online" href="https://en.wikipedia.org/wiki/Transmitter_station" title="Transmitter station — not included offline">Transmitter station</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Resonator#Electromagnetic" title="Resonator — not included offline">Cavity amplifier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential_gain" title="Differential gain — not included offline">Differential gain</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Differential_phase" title="Differential phase — not included offline">Differential phase</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Diplexer" title="Diplexer — not included offline">Diplexer</a></li>
+<li><a href="Dipole_antenna.html" title="Dipole antenna">Dipole antenna</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Dummy_load" title="Dummy load — not included offline">Dummy load</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Frequency_mixer" title="Frequency mixer — not included offline">Frequency mixer</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intercarrier_method" title="Intercarrier method — not included offline">Intercarrier method</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Intermediate_frequency" title="Intermediate frequency — not included offline">Intermediate frequency</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Output_power_of_an_analog_TV_transmitter" title="Output power of an analog TV transmitter — not included offline">Output power of an analog TV transmitter</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Pre-emphasis" title="Pre-emphasis — not included offline">Pre-emphasis</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Residual_carrier" title="Residual carrier — not included offline">Residual carrier</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Split_sound_system" title="Split sound system — not included offline">Split sound system</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Superheterodyne_transmitter" title="Superheterodyne transmitter — not included offline">Superheterodyne transmitter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Synchronization_of_TV_transmitter_and_receiver" title="Synchronization of TV transmitter and receiver — not included offline">Synchronization of TV transmitter and receiver</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Television_receive-only" title="Television receive-only — not included offline">Television receive-only</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Direct-broadcast_satellite_television" title="Direct-broadcast satellite television — not included offline">Direct-broadcast satellite television</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Television_transmitter" title="Television transmitter — not included offline">Television transmitter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Terrestrial_television" title="Terrestrial television — not included offline">Terrestrial television</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Transposer" title="Transposer — not included offline">Transposer</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Digital_television_transition" title="Digital television transition — not included offline">Digital television transition</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a class="online" href="https://en.wikipedia.org/wiki/Radio_frequency" title="Radio frequency — not included offline">Frequencies</a> &amp; bands</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Frequency_offset" title="Frequency offset — not included offline">Frequency offset</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Microwave_transmission" title="Microwave transmission — not included offline">Microwave transmission</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Television_channel_frequencies" title="Television channel frequencies — not included offline">Television channel frequencies</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ultra_high_frequency" title="Ultra high frequency — not included offline">UHF</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Very_high_frequency" title="Very high frequency — not included offline">VHF</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%"><a href="Radio_propagation.html" title="Radio propagation">Propagation</a></th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Beam_tilt" title="Beam tilt — not included offline">Beam tilt</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Distortion" title="Distortion — not included offline">Distortion</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Earth_bulge" title="Earth bulge — not included offline">Earth bulge</a></li>
+<li><a class="mw-redirect online" href="https://en.wikipedia.org/wiki/Field_strength_in_free_space" title="Field strength in free space — not included offline">Field strength in free space</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Noise_(electronics)" title="Noise (electronics) — not included offline">Noise (electronics)</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Null_fill" title="Null fill — not included offline">Null fill</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Path_loss" title="Path loss — not included offline">Path loss</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Radiation_pattern" title="Radiation pattern — not included offline">Radiation pattern</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Skew_(antenna)" title="Skew (antenna) — not included offline">Skew</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Television_interference" title="Television interference — not included offline">Television interference</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Testing</th><td class="navbox-list-with-group navbox-list navbox-odd hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Distortionmeter" title="Distortionmeter — not included offline">Distortionmeter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Field_strength_meter" title="Field strength meter — not included offline">Field strength meter</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Vectorscope" title="Vectorscope — not included offline">Vectorscope</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/VIT_signals" title="VIT signals — not included offline">VIT signals</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Zero_reference_pulse" title="Zero reference pulse — not included offline">Zero reference pulse</a></li></ul>
+</div></td></tr><tr><th class="navbox-group" scope="row" style="width:1%">Artifacts</th><td class="navbox-list-with-group navbox-list navbox-even hlist" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a class="online" href="https://en.wikipedia.org/wiki/Dot_crawl" title="Dot crawl — not included offline">Dot crawl</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Ghosting_(television)" title="Ghosting (television) — not included offline">Ghosting</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Hanover_bars" title="Hanover bars — not included offline">Hanover bars</a></li>
+<li><a class="online" href="https://en.wikipedia.org/wiki/Sparklies" title="Sparklies — not included offline">Sparklies</a></li></ul>
+</div></td></tr></tbody></table></div></div><footer><div class="zim-footer">
+    This article is issued from <a class="external text" href="https://en.wikipedia.org/wiki/?title=Single-sideband_modulation&amp;oldid=1359535415" title="Last edited on 2026-06-15">Wikipedia</a>. The text is available under <a class="external text" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">Creative Commons Attribution-Share Alike 4.0</a> unless otherwise noted. Additional terms may apply for the media files.
+</div><p>Wikipedia contributors; original revision linked above. Curated for apocalyPI: navigation and links adapted, article text retained. <a href="../LICENSE.html">CC BY-SA 4.0 license</a>.</p></footer></body></html>
