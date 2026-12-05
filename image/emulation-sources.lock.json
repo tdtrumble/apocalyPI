@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "purpose": "Source cache, not an offline binary package set",
+  "projects": [
+    {
+      "id": "retropie-setup",
+      "repo": "RetroPie/RetroPie-Setup",
+      "requested_ref": "master",
+      "commit": "427e76216633591861791cfb28807ac1039c5ea8"
+    },
+    {
+      "id": "emulationstation",
+      "repo": "RetroPie/EmulationStation",
+      "requested_ref": "stable",
+      "commit": "a31c36a77b385a6ea3f6667e75ef468ff79678a6"
+    },
+    {
+      "id": "retroarch",
+      "repo": "RetroPie/RetroArch",
+      "requested_ref": "retropie-v1.19.0",
+      "commit": "0832a8d18b90ebdfd3948748d5615a74b667828b"
+    },
+    {
+      "id": "lr-gambatte",
+      "repo": "libretro/gambatte-libretro",
+      "requested_ref": "master",
+      "commit": "138bcbbf311300a271896bf93a76370c72cab339"
+    },
+    {
+      "id": "es-theme-carbon",
+      "repo": "RetroPie/es-theme-carbon",
+      "requested_ref": "master",
+      "commit": "b09973e0b0c589cb11fe772c169a6ff5d588b390"
+    },
+    {
+      "id": "lr-quicknes",
+      "repo": "libretro/QuickNES_Core",
+      "requested_ref": "master",
+      "commit": "26bb785c9deddb66a17717b21bb4e328f03ade32"
+    },
+    {
+      "id": "lr-genesis-plus-gx",
+      "repo": "libretro/Genesis-Plus-GX",
+      "requested_ref": "master",
+      "commit": "51348f65738b0c75f4b8b4488fbc67645e3769af"
+    },
+    {
+      "id": "lr-beetle-pce-fast",
+      "repo": "libretro/beetle-pce-fast-libretro",
+      "requested_ref": "master",
+      "commit": "2e08e70fdb558ad865b738d48ffab5b03c4716e7"
+    }
+  ],
+  "archives": [
+    {
+      "id": "retropie-setup",
+      "repo": "RetroPie/RetroPie-Setup",
+      "commit": "427e76216633591861791cfb28807ac1039c5ea8",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/RetroPie/RetroPie-Setup/tar.gz/427e76216633591861791cfb28807ac1039c5ea8",
+      "path": "downloads/software/emulation/RetroPie--RetroPie-Setup-427e76216633591861791cfb28807ac1039c5ea8.tar.gz",
+      "bytes": 1796807,
+      "sha256": "fe56d0d81857edac94b6779ce2a421ebe8910eaeddc6df5525b3a10ee32f00b4"
+    },
+    {
+      "id": "emulationstation",
+      "repo": "RetroPie/EmulationStation",
+      "commit": "a31c36a77b385a6ea3f6667e75ef468ff79678a6",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/RetroPie/EmulationStation/tar.gz/a31c36a77b385a6ea3f6667e75ef468ff79678a6",
+      "path": "downloads/software/emulation/RetroPie--EmulationStation-a31c36a77b385a6ea3f6667e75ef468ff79678a6.tar.gz",
+      "bytes": 1025224,
+      "sha256": "149e94f951e8cad2e49e1b0dbd21c6f8460b234ef5760fe6fbaeadaae9348bb9"
+    },
+    {
+      "id": "emulationstation/external/pugixml",
+      "repo": "zeux/pugixml",
+      "commit": "ee86beb30e4973f5feffe3ce63bfa4fbadf72f38",
+      "parent": "RetroPie/EmulationStation@a31c36a77b385a6ea3f6667e75ef468ff79678a6",
+      "module_path": "external/pugixml",
+      "url": "https://codeload.github.com/zeux/pugixml/tar.gz/ee86beb30e4973f5feffe3ce63bfa4fbadf72f38",
+      "path": "downloads/software/emulation/zeux--pugixml-ee86beb30e4973f5feffe3ce63bfa4fbadf72f38.tar.gz",
+      "bytes": 583144,
+      "sha256": "51c102d4187fac99daa38af281b0772c5e6c586f65004cdc63f8f2e011a21492"
+    },
+    {
+      "id": "retroarch",
+      "repo": "RetroPie/RetroArch",
+      "commit": "0832a8d18b90ebdfd3948748d5615a74b667828b",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/RetroPie/RetroArch/tar.gz/0832a8d18b90ebdfd3948748d5615a74b667828b",
+      "path": "downloads/software/emulation/RetroPie--RetroArch-0832a8d18b90ebdfd3948748d5615a74b667828b.tar.gz",
+      "bytes": 63311214,
+      "sha256": "8522c052f5aed347707353395d767b4bc837771139cddec9212bdef05bf077cb"
+    },
+    {
+      "id": "lr-gambatte",
+      "repo": "libretro/gambatte-libretro",
+      "commit": "138bcbbf311300a271896bf93a76370c72cab339",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/libretro/gambatte-libretro/tar.gz/138bcbbf311300a271896bf93a76370c72cab339",
+      "path": "downloads/software/emulation/libretro--gambatte-libretro-138bcbbf311300a271896bf93a76370c72cab339.tar.gz",
+      "bytes": 1068000,
+      "sha256": "01810705ababe48a22fc190039eff5d9785f74ebf7fbd08b0c10d2312c55e99b"
+    },
+    {
+      "id": "es-theme-carbon",
+      "repo": "RetroPie/es-theme-carbon",
+      "commit": "b09973e0b0c589cb11fe772c169a6ff5d588b390",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/RetroPie/es-theme-carbon/tar.gz/b09973e0b0c589cb11fe772c169a6ff5d588b390",
+      "path": "downloads/software/emulation/RetroPie--es-theme-carbon-b09973e0b0c589cb11fe772c169a6ff5d588b390.tar.gz",
+      "bytes": 1667672,
+      "sha256": "d100082afdfb32bbcd130b6236cbcbb544ed6e2ded7982144329672f54ab0f55"
+    },
+    {
+      "id": "lr-quicknes",
+      "repo": "libretro/QuickNES_Core",
+      "commit": "26bb785c9deddb66a17717b21bb4e328f03ade32",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/libretro/QuickNES_Core/tar.gz/26bb785c9deddb66a17717b21bb4e328f03ade32",
+      "path": "downloads/software/emulation/libretro--QuickNES_Core-26bb785c9deddb66a17717b21bb4e328f03ade32.tar.gz",
+      "bytes": 367957,
+      "sha256": "2e19edc678f1606c9eb4a6807bbc9d71caa519fd917c953d4082929ad56b7795"
+    },
+    {
+      "id": "lr-genesis-plus-gx",
+      "repo": "libretro/Genesis-Plus-GX",
+      "commit": "51348f65738b0c75f4b8b4488fbc67645e3769af",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/libretro/Genesis-Plus-GX/tar.gz/51348f65738b0c75f4b8b4488fbc67645e3769af",
+      "path": "downloads/software/emulation/libretro--Genesis-Plus-GX-51348f65738b0c75f4b8b4488fbc67645e3769af.tar.gz",
+      "bytes": 16990614,
+      "sha256": "b7714f7956e36403f4c064af7c78b903c975e6fb5f2e373c14389b92c2f49848"
+    },
+    {
+      "id": "lr-beetle-pce-fast",
+      "repo": "libretro/beetle-pce-fast-libretro",
+      "commit": "2e08e70fdb558ad865b738d48ffab5b03c4716e7",
+      "parent": null,
+      "module_path": null,
+      "url": "https://codeload.github.com/libretro/beetle-pce-fast-libretro/tar.gz/2e08e70fdb558ad865b738d48ffab5b03c4716e7",
+      "path": "downloads/software/emulation/libretro--beetle-pce-fast-libretro-2e08e70fdb558ad865b738d48ffab5b03c4716e7.tar.gz",
+      "bytes": 1192809,
+      "sha256": "38d761d9fc71d87bbfe21d4599365910d34f9556fe836b3590418aba38e908ef"
+    }
+  ],
+  "collected_at": "2026-11-30T17:11:38.476Z",
+  "limitations": [
+    "ARMv6 binaries and Debian dependencies must still be installed on the selected OS.",
+    "RetroPie may fetch additional build dependencies; this cache is not a complete offline build environment."
+  ]
+}

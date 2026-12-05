@@ -1,0 +1,6 @@
+{
+  "pi1": {"label": "Pi 1 / original Zero / Zero W", "kernel": "kernel.img", "module_suffix": "+", "cma_mib": 64, "default_mode": "800x600", "max_mode": "1024x768"},
+  "pi2": {"label": "Pi 2", "kernel": "kernel7.img", "module_suffix": "-v7+", "cma_mib": 128, "default_mode": "1280x720", "max_mode": "1920x1080"},
+  "pi3": {"label": "Pi 3 / Zero 2 W", "kernel": "kernel7.img", "module_suffix": "-v7+", "cma_mib": 128, "default_mode": "1920x1080", "max_mode": "1920x1080"},
+  "pi4": {"label": "Pi 4 / 400", "kernel": "kernel7l.img", "module_suffix": "-v7l+", "cma_mib": 256, "default_mode": "1920x1080", "max_mode": "3840x2160"}
+}

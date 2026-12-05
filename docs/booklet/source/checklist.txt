@@ -1,0 +1,5 @@
+Verify Pi 1 boot, gamepad labels, desktop, readers, save paths and safe shutdown.
+Test missing/corrupt writable storage, absent SD swap, RAM limits and abrupt power loss on a disposable test image.
+Confirm packed accessories, tested power sources and emergency guidance with qualified reviewers.
+Review individual manual titles and editions; compare index and hashes to the mounted release image. Confirm redistribution rights.
+Test 100% print size, long-edge front/back alignment, folding order and staple capacity on the actual printer.

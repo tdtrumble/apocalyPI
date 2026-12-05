@@ -1,0 +1,14 @@
+#!/bin/bash
+# Read-only diagnostics for hardware acceptance; no repairs or reformatting.
+for command in 'uname -a' 'lsblk -f' 'cat /proc/cmdline' 'cat /etc/fstab' \
+    'cat /run/apocalypi-storage-mode' 'findmnt /data' 'findmnt /var/lib/apocalypi' \
+    'cat /proc/swaps' 'systemctl --failed --no-pager' \
+    'journalctl -b -u data.mount --no-pager -n 50'; do
+    printf '\n--- %s ---\n' "$command"
+    bash -c "$command" 2>&1
+done
+for file in "$HOME/.local/state/apocalypi/"{session,emulationstation,library}.log; do
+    [[ -f $file ]] || continue
+    printf '\n--- %s ---\n' "$file"
+    tail -60 "$file"
+done

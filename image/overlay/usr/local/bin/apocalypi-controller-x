@@ -1,0 +1,7 @@
+#!/bin/bash
+export SDL_VIDEODRIVER=x11
+export SDL_AUDIODRIVER=dummy
+export PYTHONUNBUFFERED=1
+xset s off -dpms 2>/dev/null || true
+/usr/local/bin/apocalypi-input-defaults >>"$HOME/.local/state/apocalypi/input-defaults.log" 2>&1 || true
+exec /usr/bin/python3 /opt/apocalypi/launcher.py --controller

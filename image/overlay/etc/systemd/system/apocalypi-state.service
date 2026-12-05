@@ -1,0 +1,13 @@
+[Unit]
+Description=apocalyPI persistent state with RAM fallback
+Wants=data.mount
+After=local-fs.target data.mount
+Before=getty@tty1.service display-manager.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/apocalypi-state
+
+[Install]
+WantedBy=multi-user.target

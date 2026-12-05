@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/mdqinc/SDL_GameControllerDB",
+  "revision": "01af257a606ebec9b932f274129c383873bbda67",
+  "upstream_sha256": "70215ee73f266b91e863fe42bd798bd5a1cee471932748c6660d9c9b97b96c7c",
+  "selected_sha256": "584abaadda7b1cff0413a1c94297a166fc334d348d062ea32174bd362be0b5f7",
+  "platforms": [
+    "Linux"
+  ],
+  "transport": "USB",
+  "profiles": 25,
+  "families": [
+    "Xbox 360",
+    "Xbox One",
+    "Xbox Series",
+    "DualShock 4",
+    "DualSense"
+  ],
+  "hardware_validation": "Common model hardware pending; supplied USB Gamepad tested separately.",
+  "wireless": "Not enabled by these profiles. Bluetooth and USB wireless receivers require separate validation."
+}

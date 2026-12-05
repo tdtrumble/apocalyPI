@@ -1,0 +1,13 @@
+[Unit]
+Description=Optional apocalyPI compressed RAM swap
+After=systemd-modules-load.service
+Before=getty@tty1.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/apocalypi-zram start
+ExecStop=/usr/local/bin/apocalypi-zram stop
+
+[Install]
+WantedBy=multi-user.target

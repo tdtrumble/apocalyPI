@@ -1,0 +1,6 @@
+#!/bin/bash
+if ! /usr/local/bin/apocalypi-display --startup; then
+    /usr/local/bin/apocalypi-message --timeout 15 "Library could not select a safe display mode (maximum 1024 x 768)."
+    exit 1
+fi
+exec /usr/bin/python3 /opt/apocalypi/launcher.py

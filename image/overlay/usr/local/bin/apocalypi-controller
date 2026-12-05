@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+if [[ -n "${DISPLAY:-}" ]]; then
+    mkdir -p "$HOME/.local/state/apocalypi"
+    /usr/local/bin/apocalypi-controller-x >>"$HOME/.local/state/apocalypi/library.log" 2>&1
+    status=$?
+    if [[ $status != 0 ]]; then
+        /usr/local/bin/apocalypi-message "Library could not open ($status). See ~/.local/state/apocalypi/library.log" || true
+    fi
+    exit "$status"
+fi
+# RetroPie's XINIT launcher handles VT ownership while ES releases its display.
+exec /opt/retropie/supplementary/runcommand/runcommand.sh 0 \
+    'XINIT-WMC:/usr/local/bin/apocalypi-controller-x' apocalypi

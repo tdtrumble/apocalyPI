@@ -1,0 +1,25 @@
+#!/usr/bin/python3
+"""Small keyboard/mouse-accessible alert using the library's existing toolkit."""
+import argparse
+import tkinter as tk
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--timeout', type=float, default=20)
+parser.add_argument('message')
+args = parser.parse_args()
+root = tk.Tk()
+root.title('apocalyPI')
+root.attributes('-topmost', True)
+width = max(260, min(660, root.winfo_screenwidth()-60))
+tk.Label(root, text=args.message, wraplength=width-40, justify='left', padx=20, pady=20).pack()
+button = tk.Button(root, text='Continue', command=root.destroy)
+button.pack(pady=(0, 16)); button.focus_set()
+root.bind('<Return>', lambda event: root.destroy())
+root.bind('<Escape>', lambda event: root.destroy())
+root.update_idletasks()
+x = max(0, (root.winfo_screenwidth()-root.winfo_width())//2)
+y = max(0, (root.winfo_screenheight()-root.winfo_height())//2)
+root.geometry(f'+{x}+{y}')
+if args.timeout > 0:
+    root.after(int(args.timeout*1000), root.destroy)
+root.mainloop()

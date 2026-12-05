@@ -1,0 +1,16 @@
+#!/bin/sh
+# Optional compressed RAM swap; failure must not block boot or SD swap.
+set -eu
+case "${1:-start}" in
+  stop) swapoff /dev/zram0 2>/dev/null || true; exit 0 ;;
+esac
+modprobe zram num_devices=1 || exit 0
+[ -e /sys/block/zram0/disksize ] || exit 0
+if grep -q '^/dev/zram0 ' /proc/swaps; then exit 0; fi
+if grep -qw lz4 /sys/block/zram0/comp_algorithm; then
+    echo lz4 > /sys/block/zram0/comp_algorithm
+fi
+kb=$(awk '/^MemTotal:/ {print $2}' /proc/meminfo)
+echo $((kb * 1024 / 2)) > /sys/block/zram0/disksize
+mkswap /dev/zram0
+swapon -p 100 /dev/zram0

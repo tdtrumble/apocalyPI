@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "profile_id": "pi1b",
+  "status": "emulation-and-catalog-preparation; hardware-validation-pending",
+  "target": {
+    "model": "Raspberry Pi 1 Model B",
+    "cpu_isa": "armv6",
+    "bits": 32,
+    "memory_baseline_mib": 256,
+    "boot_media": "full-size SD card"
+  },
+  "base_os": {
+    "candidate": "Raspberry Pi OS Lite 32-bit Bullseye, plus lightweight Raspberry Pi desktop",
+    "selection": "Pinned build input; physical-board compatibility pending",
+    "download_url": "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-lite.img.xz",
+    "sha256": "b5e3a1d984a7eaa402a6e078d707b506b962f6804d331dcc0daa61debae3a19a"
+  },
+  "content": {
+    "catalog": "catalog/materials.md",
+    "manifest": "content/metadata/manifest.json",
+    "library_source": "content/library",
+    "target_path": "/opt/apocalypi/content/library",
+    "staging_plan": "content/metadata/image-content-plan.json",
+    "staging_layout": "Preserve content/source and content/library relative paths under /opt/apocalypi; selected files and linked dependencies only",
+    "include_personal": false,
+    "wikipedia_variant": "focused_full_articles_nopic",
+    "include_full_wikipedia": false,
+    "additional_kiwix_catalog_ids": [
+      "LIB-112",
+      "LIB-113",
+      "LIB-114",
+      "LIB-115",
+      "LIB-116",
+      "LIB-117",
+      "LIB-118",
+      "LIB-119",
+      "LIB-120",
+      "LIB-121",
+      "LIB-122",
+      "LIB-123"
+    ],
+    "additional_kiwix_acquisition": "authorized; see acquisition-status.json for results",
+    "map_coverage": "91 viewer-ready Americas street maps; 423 North American NOAA ETOPO 15-arcsecond contour sheets plus 47 regional overviews, including Greenland, Central America, Caribbean, Bermuda and Aleutians; 50 U.S./Puerto Rico highway PDFs. Terrain resolution is regional (~460m), not local street/trail topo.",
+    "wikipedia_selection_review": "catalog/wikipedia-topics-review.md",
+    "wikipedia_pruning": "Non-destructive extraction authorized 2026-11-25; acquired full source retained",
+    "include_focused_wikipedia": true,
+    "include_focused_wikipedia_html": false,
+    "focused_wikipedia_path": "content/library/wikipedia/LIB-001-focused/apocalypi-wikipedia-focused_en_2026-06.zim",
+    "wikipedia_selection_manifest": "content/metadata/wikipedia-selection.json",
+    "map_geographic_boundary": {
+      "approved_on": "2026-11-25",
+      "include": [
+        "North America",
+        "Central America",
+        "South America",
+        "Caribbean",
+        "Greenland",
+        "Bermuda",
+        "Aleutian Islands",
+        "nearby coastal islands, including Galapagos and Falkland Islands"
+      ],
+      "exclude": [
+        "Europe",
+        "Africa",
+        "Asia",
+        "Antarctica",
+        "Oceania",
+        "Hawaii and other remote Pacific islands"
+      ],
+      "selection_rule": "Retain maps inside this boundary; omit duplicate raw inputs from the installed image when viewer-ready maps suffice. Continental scope is approved; detailed coverage and source acquisition remain pending."
+    }
+  },
+  "storage": {
+    "target_card_gb_decimal": 64,
+    "max_installed_payload_gb_decimal": null,
+    "minimum_free_after_overhead_gb_decimal": null,
+    "focused_wikipedia_budget_gb_decimal": 10,
+    "status": "Prepared library remeasured 2026-11-29: NOAA regional contour atlas and five expensive-scan PDF companions selected; source-to-image 52 GB layout passes with filesystem allowance, 1 GB library headroom and over 2 GB writable data. Existing exported images are unchanged; physical-board verification of these reader changes remains pending.",
+    "additional_kiwix_budget_gb_decimal": 13,
+    "documents_budget_gb_decimal": 7,
+    "measured_selected_library_bytes": 36328171906,
+    "os_and_applications_reservation_gb_decimal": 6,
+    "partition_table": "dos/MBR: primary boot, root, library; extended containing logical swap and data",
+    "size_units": "decimal bytes, rounded up to 1 MiB alignment",
+    "partitions": [
+      {
+        "number": 1,
+        "label": "APOBOOT",
+        "filesystem": "fat32",
+        "bytes": 512000000,
+        "mount": "/boot",
+        "mode": "ro"
+      },
+      {
+        "number": 2,
+        "label": "APOROOT",
+        "filesystem": "ext4",
+        "bytes": 8000000000,
+        "mount": "/",
+        "mode": "ro with RAM overlay"
+      },
+      {
+        "number": 3,
+        "label": "APOLIB",
+        "filesystem": "ext4",
+        "bytes": 40000000000,
+        "mount": "/opt/apocalypi/content",
+        "mode": "ro,noload"
+      },
+      {
+        "number": 4,
+        "type": "extended"
+      },
+      {
+        "number": 5,
+        "label": "APOSWAP",
+        "filesystem": "linux-swap",
+        "bytes": 2000000000,
+        "priority": 10,
+        "optional": true
+      },
+      {
+        "number": 6,
+        "label": "APODATA",
+        "filesystem": "ext4",
+        "bytes": "remaining",
+        "mount": "/data",
+        "mode": "rw journaled; nofail; RAM fallback"
+      }
+    ],
+    "zram": {
+      "ram_fraction": 0.5,
+      "preferred_compression": "lz4",
+      "priority": 100
+    },
+    "disk_swap_files": false,
+    "measured_staged_library_bytes": 35156218396,
+    "measured_rom_bytes": 58392576,
+    "measured_library_and_rom_bytes": 35214610972,
+    "library_filesystem_overhead_allowance_bytes": 1000000000,
+    "library_minimum_free_bytes": 1000000000,
+    "capacity_measurement_date": "2026-11-26",
+    "capacity_measurement_sources": [
+      "content/metadata/image-content-plan.json (content/ destinations only)",
+      "content/metadata/rom-inventory.json"
+    ],
+    "image_bytes": 52000000000,
+    "image_size_reason": "52 decimal GB target requested after card-fit testing; data takes remaining image capacity (approximately 1.48 GB before filesystem overhead)."
+  },
+  "interface": {
+    "local_display": "EmulationStation on tty1 at login; exit starts X11 Raspberry Pi desktop",
+    "controller_catalog": "/usr/local/bin/apocalypi-controller",
+    "desktop_catalog": "/usr/local/bin/apocalypi-desktop",
+    "initial_network": "ethernet",
+    "wifi_hotspot": "optional USB adapter; unverified"
+  },
+  "artifacts": {
+    "format": "img.xz",
+    "output_directory": "output/images"
+  },
+  "hardware_validation": "pending",
+  "emulation": {
+    "frontend": "RetroPie EmulationStation",
+    "source_lock": "image/emulation-sources.lock.json",
+    "cores": {
+      "gb": "lr-gambatte",
+      "gbc": "lr-gambatte",
+      "nes": "lr-quicknes",
+      "gamegear": "lr-genesis-plus-gx",
+      "pcengine": "lr-beetle-pce-fast"
+    },
+    "rom_source": "content/roms",
+    "rom_target": "/opt/apocalypi/content/roms (home RetroPie/roms symlink after storage finalization)",
+    "games_list": "catalog/classic-games.json",
+    "commercial_roms_included": false,
+    "runtime_validation": "pending: compiled ARMv6 packages, display transitions and board performance"
+  }
+}

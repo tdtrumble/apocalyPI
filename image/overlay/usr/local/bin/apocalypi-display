@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Choose advertised progressive display modes, remembered per attached monitor."""
+import argparse
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import re
+import subprocess
+import time
+
+def display_policy(path=Path('/etc/apocalypi/hardware.json')):
+    try:
+        policy = json.loads(path.read_text())
+        maximum = tuple(map(int, policy['max_mode'].split('x')))
+        default = policy['default_mode']
+        match = re.fullmatch(r'(\d+)x(\d+)', default)
+        if len(maximum) != 2 or not (0 < maximum[0] <= 3840 and 0 < maximum[1] <= 2160):
+            raise ValueError('Invalid maximum')
+        if not match or not (0 < int(match[1]) <= maximum[0] and 0 < int(match[2]) <= maximum[1]):
+            raise ValueError('Invalid default')
+        return (*maximum, default)
+    except (OSError, ValueError, KeyError, TypeError):
+        return (1024, 768, '800x600')
+
+
+MAX_WIDTH, MAX_HEIGHT, DEFAULT_MODE = display_policy()
+
+
+def mode_allowed(mode):
+    """Target performance cap, restricted further by the monitor's modes."""
+    match = re.fullmatch(r'(\d+)x(\d+)', mode) if isinstance(mode, str) else None
+    return bool(match and 0 < int(match[1]) <= MAX_WIDTH and 0 < int(match[2]) <= MAX_HEIGHT)
+
+
+def parse_display(text):
+    maximum = re.search(r'maximum (\d+) x (\d+)', text)
+    limit = tuple(map(int, maximum.groups())) if maximum else (1920, 1080)
+    for block in re.split(r'(?=^\S+ connected)', text, flags=re.M)[1:]:
+        block = re.split(r'\n(?=\S+ (?:disconnected|connected))', block, maxsplit=1)[0]
+        first = block.splitlines()[0]
+        name = first.split()[0]
+        modes, preferred, current = [], None, None
+        for match in re.finditer(r'^\s+(\d+)x(\d+)(i?)\s+([^\n]+)', block, re.M):
+            width, height = int(match[1]), int(match[2])
+            mode = f'{width}x{height}{match[3]}'
+            if '*' in match[4]: current = mode
+            if match[3] or width > limit[0] or height > limit[1] or not mode_allowed(mode):
+                continue
+            if mode not in modes:
+                modes.append(mode)
+            if '+' in match[4]: preferred = mode
+        if not modes:
+            continue
+        edid = re.search(r'\bEDID:\s*\n((?:\s+[0-9a-fA-F]{32}\s*\n)+)', block)
+        physical = re.search(r'(\d+)mm x (\d+)mm', first)
+        identity = re.sub(r'\s+', '', edid[1]) if edid else name + ':' + (physical[0] if physical else 'unknown')
+        monitor = hashlib.sha256(identity.encode()).hexdigest()[:16]
+        ratio = int(physical[1]) / int(physical[2]) if physical and int(physical[2]) else None
+        area = lambda m: int(m.split('x')[0]) * int(m.split('x')[1])
+        dw, dh = map(int, DEFAULT_MODE.split('x'))
+        defaults = [m for m in modes if int(m.split('x')[0]) <= dw and int(m.split('x')[1]) <= dh]
+        best = DEFAULT_MODE if DEFAULT_MODE in modes else (max(defaults, key=area) if defaults else min(modes, key=area))
+        return dict(output=name, modes=modes, current=current or modes[0], best=best,
+                    preferred=preferred, monitor=monitor, ratio=ratio)
+    raise ValueError(f'This monitor offers no progressive mode within {MAX_WIDTH} x {MAX_HEIGHT}.')
+
+
+def apply(info, mode):
+    if not mode_allowed(mode):
+        raise ValueError(f'Resolution exceeds this device\'s {MAX_WIDTH} x {MAX_HEIGHT} cap.')
+    if mode not in info['modes']:
+        raise ValueError('Resolution is not advertised by this monitor.')
+    subprocess.run(['xrandr', '--output', info['output'], '--mode', mode], check=True, timeout=8)
+
+
+def preferences():
+    path = Path.home() / '.config/apocalypi/display.json'
+    try: saved = json.loads(path.read_text())
+    except (OSError, ValueError): saved = {}
+    return path, saved
+
+
+def selector(info, path, saved):
+    import tkinter as tk
+    from tkinter import ttk
+    root = tk.Tk()
+    root.title('apocalyPI - Screen setup')
+    root.geometry('600x440+10+10')
+    root.attributes('-topmost', True)
+    phase, timer = ['choose'], [None]
+    poll_timer = [None]
+    original = info['current'] if mode_allowed(info['current']) and info['current'] in info['modes'] else info['best']
+    if original != info['current']:
+        apply(info, original)
+    desired = [original]
+    pref = ['auto']
+    label = ttk.Label(root, padding=12, wraplength=560, text=
+        f'Choose a screen resolution. This device is capped at {MAX_WIDTH} x {MAX_HEIGHT} for stable operation. '
+        'Only modes within that limit are available. '
+        'For a stretched picture, set the monitor aspect setting to Original or Aspect.')
+    label.pack(fill='x')
+    listing = tk.Listbox(root, exportselection=False, height=8, font=('DejaVu Sans', 13))
+    allowed_modes = [mode for mode in info['modes'] if mode_allowed(mode)]
+    options = ['auto'] + allowed_modes
+    listing.insert('end', 'Automatic (recommended): ' + info['best'])
+    for mode in allowed_modes: listing.insert('end', mode)
+    listing.selection_set(0)
+    listing.pack(fill='both', expand=True, padx=12)
+    status = ttk.Label(root, padding=12, wraplength=560, text='D-pad / arrows choose; A / Enter apply; B / Esc cancel. No choice: continue in 20 seconds.')
+    status.pack(fill='x')
+    buttons = ttk.Frame(root, padding=10)
+    buttons.pack(fill='x')
+    def finish(keep=False):
+        if timer[0]: root.after_cancel(timer[0])
+        if poll_timer[0]: root.after_cancel(poll_timer[0])
+        if phase[0] == 'confirm' and not keep:
+            apply(info, original)
+        if keep:
+            saved[info['monitor']] = pref[0]
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(saved, indent=2) + '\n')
+        root.destroy()
+    def choose():
+        if phase[0] == 'confirm':
+            finish(True)
+            return
+        pref[0] = options[listing.curselection()[0] if listing.curselection() else 0]
+        desired[0] = info['best'] if pref[0] == 'auto' else pref[0]
+        if desired[0] == original:
+            finish(True)
+            return
+        if timer[0]: root.after_cancel(timer[0])
+        try: apply(info, desired[0])
+        except Exception as error:
+            status.configure(text='Could not change resolution: ' + str(error))
+            timer[0] = root.after(15000, finish)
+            return
+        phase[0] = 'confirm'
+        listing.pack_forget()
+        confirm_button.configure(text='Keep this resolution')
+        label.configure(text='Can you read this screen? A / Enter keeps this resolution. B / Esc reverts. No answer: revert in 15 seconds.')
+        status.configure(text='Selected: ' + desired[0])
+        timer[0] = root.after(15000, finish)
+    confirm_button = ttk.Button(buttons, text='Apply', command=choose)
+    confirm_button.pack(side='left')
+    ttk.Button(buttons, text='Cancel / revert', command=finish).pack(side='right')
+    root.bind('<Return>', lambda e: choose())
+    root.bind('<Escape>', lambda e: finish())
+    root.protocol('WM_DELETE_WINDOW', finish)
+    listing.focus_set()
+    timer[0] = root.after(20000, finish)
+    try:
+        spec = importlib.util.spec_from_file_location('apocalypi_launcher', '/opt/apocalypi/launcher.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        pad = module.Pad()
+    except Exception:
+        pad = None
+    def poll():
+        try:
+            if pad:
+                for action in pad.actions():
+                    if action in ('open', 'submit'):
+                        choose()
+                        if not root.winfo_exists(): return
+                    elif action in ('back', 'quit'):
+                        finish()
+                        return
+                    elif phase[0] == 'choose' and action in ('up', 'down'):
+                        index = max(0, min(len(options) - 1, (listing.curselection() or (0,))[0] + (1 if action == 'down' else -1)))
+                        listing.selection_clear(0, 'end'); listing.selection_set(index); listing.see(index)
+            poll_timer[0] = root.after(80, poll)
+        except tk.TclError:
+            return
+    poll_timer[0] = root.after(80, poll)
+    root.mainloop()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--startup', action='store_true')
+    parser.add_argument('--choose', action='store_true')
+    parser.add_argument('--inspect', action='store_true')
+    parser.add_argument('--safe', action='store_true', help='Apply the low-memory mode and reset this monitor to Automatic')
+    args = parser.parse_args()
+    info = parse_display(subprocess.check_output(['xrandr', '--props'], text=True, timeout=8))
+    if args.inspect:
+        print(json.dumps(info, indent=2)); return
+    path, saved = preferences()
+    if args.safe:
+        low = [m for m in info['modes'] if int(m.split('x')[0]) <= 1024 and int(m.split('x')[1]) <= 768]
+        safe = min(low or info['modes'], key=lambda m: int(m.split('x')[0])*int(m.split('x')[1]))
+        apply(info, safe)
+        saved[info['monitor']] = 'auto'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(saved, indent=2) + '\n')
+        print('Safe display mode:', safe)
+        return
+    selected = saved.get(info['monitor'])
+    if selected is not None and selected != 'auto' and not mode_allowed(selected):
+        selected = saved[info['monitor']] = 'auto'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(saved, indent=2) + '\n')
+    # A first-time monitor or canceled selector must never leave ES at a
+    # higher mode selected automatically by firmware/X before our startup.
+    if not mode_allowed(info['current']):
+        apply(info, info['best'])
+        info['current'] = info['best']
+    if args.startup and (selected == 'auto' or selected in info['modes']):
+        mode = info['best'] if selected == 'auto' else selected
+        if mode != info['current']: apply(info, mode)
+    elif args.startup and info['preferred'] and not args.choose:
+        apply(info, info['best'])
+    else:
+        selector(info, path, saved)
+
+
+if __name__ == '__main__':
+    main()

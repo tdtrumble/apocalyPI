@@ -1,0 +1,20 @@
+{
+  "release_id": "REPLACE_WITH_RELEASE_VERSION",
+  "catalog_sha256": "REPLACE_WITH_CATALOG_DIGEST",
+  "master_sha256": "REPLACE_WITH_MASTER_DIGEST",
+  "profile_sha256": "REPLACE_WITH_PROFILE_DIGEST",
+  "plan_sha256": "REPLACE_WITH_PLAN_DIGEST",
+  "titles_sha256": "REPLACE_WITH_TITLES_DIGEST",
+  "pi1_boot": false,
+  "controller_navigation": false,
+  "desktop_navigation": false,
+  "shutdown": false,
+  "storage_failure": false,
+  "swap_failure": false,
+  "power_sources": false,
+  "inventory": false,
+  "catalog_titles": false,
+  "rights": false,
+  "printer_fold_test": false,
+  "emergency_review": false
+}

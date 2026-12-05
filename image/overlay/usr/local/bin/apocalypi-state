@@ -1,0 +1,40 @@
+#!/bin/bash
+# One state path for applications, backed by data when healthy or RAM otherwise.
+set -euo pipefail
+source /etc/apocalypi-storage.conf
+state=/var/lib/apocalypi
+template=/usr/share/apocalypi/state
+if [[ -f /run/apocalypi-storage-mode ]] && mountpoint -q "$state"; then exit 0; fi
+mkdir -p "$state"
+mountpoint -q "$state" || mount -t tmpfs -o size=24m,mode=0755 tmpfs "$state"
+mode=temporary
+prepare() {
+    local base=$1 path dest name
+    for name in saves savestates settings 'User Files'; do
+        mkdir -p "$base/$name" || return 1
+        if [[ $(stat -c %u:%g "$base/$name") != "$APOCALYPI_UID:$APOCALYPI_GID" ]]; then
+            chown "$APOCALYPI_UID:$APOCALYPI_GID" "$base/$name" || return 1
+        fi
+    done
+    for path in "$template/settings"/* "$template/settings"/.[!.]*; do
+        [[ -e "$path" ]] || continue
+        dest="$base/settings/$(basename "$path")"
+        if [[ ! -e "$dest" ]]; then
+            cp -a "$path" "$dest" || return 1
+            chown -R "$APOCALYPI_UID:$APOCALYPI_GID" "$dest" || return 1
+        fi
+    done
+}
+# A failed fsck/mount is deliberately not a required dependency of this service.
+if mountpoint -q /data && findmnt -n -o OPTIONS /data | grep -qw rw; then
+    if mkdir -p /data/apocalypi && touch /data/apocalypi/.write-test; then
+        rm -f /data/apocalypi/.write-test
+        if prepare /data/apocalypi && /usr/local/bin/apocalypi-check-state /data/apocalypi && mount --bind /data/apocalypi "$state"; then
+            mode=persistent
+        fi
+    fi
+fi
+# Seed only missing settings; do not traverse User Files or rewrite their ownership.
+if [[ $mode == temporary ]]; then prepare "$state"; fi
+echo "$mode" > /run/apocalypi-storage-mode
+chmod 644 /run/apocalypi-storage-mode

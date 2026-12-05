@@ -1,0 +1,40 @@
+#!/bin/bash
+# One X server owns the display for the entire login. No ES restart loop.
+export SDL_VIDEODRIVER=x11
+export PYTHONUNBUFFERED=1
+xset s off -dpms 2>/dev/null || true
+/usr/local/bin/apocalypi-input-defaults >>"$HOME/.local/state/apocalypi/input-defaults.log" 2>&1 || true
+matchbox-window-manager -use_cursor yes &
+wm=$!
+if ! /usr/local/bin/apocalypi-display --startup >>"$HOME/.local/state/apocalypi/display.log" 2>&1; then
+    /usr/local/bin/apocalypi-message --timeout 15 "No safe display mode is available for EmulationStation. See ~/.local/state/apocalypi/display.log for this image's hardware limits." || true
+    kill "$wm" 2>/dev/null || true
+    wait "$wm" 2>/dev/null || true
+    exec /usr/bin/startlxde-pi
+fi
+if [[ $(cat /run/apocalypi-storage-mode 2>/dev/null) != persistent ]]; then
+    /usr/local/bin/apocalypi-message --timeout 15 "Writable data storage is unavailable. Controller mappings, settings and new saves are TEMPORARY this session. Press Enter to continue. Run apocalypi-diagnostics from a terminal for details." || true
+fi
+# RetroPie's outer /usr/bin wrapper returns tput's status instead of ES's.
+/usr/local/bin/apocalypi-controller-setup --unknown >>"$HOME/.local/state/apocalypi/controller-setup.log" 2>&1 || true
+# Its inner launcher retains restart/shutdown handling and the real exit code.
+export TTY="${TTY:-1}"
+es_launcher=/opt/retropie/supplementary/emulationstation/emulationstation.sh
+printf '\nStarting ES at %s\n' "$(date -Is)" >>"$HOME/.local/state/apocalypi/emulationstation.log"
+"$es_launcher" --max-vram 24 >>"$HOME/.local/state/apocalypi/emulationstation.log" 2>&1
+status=$?
+printf 'ES exited with status %s at %s\n' "$status" "$(date -Is)" >>"$HOME/.local/state/apocalypi/emulationstation.log"
+if [[ $status != 0 ]]; then
+    echo 'Retrying ES once in the safe display mode.' >>"$HOME/.local/state/apocalypi/emulationstation.log"
+    if /usr/local/bin/apocalypi-display --safe >>"$HOME/.local/state/apocalypi/display.log" 2>&1; then
+        "$es_launcher" --max-vram 24 >>"$HOME/.local/state/apocalypi/emulationstation.log" 2>&1
+        status=$?
+        printf 'ES safe-mode exit status: %s\n' "$status" >>"$HOME/.local/state/apocalypi/emulationstation.log"
+    fi
+fi
+if [[ $status != 0 ]]; then
+    /usr/local/bin/apocalypi-message "EmulationStation exited ($status). The desktop will open. Logs: ~/.local/state/apocalypi" || true
+fi
+kill "$wm" 2>/dev/null || true
+wait "$wm" 2>/dev/null || true
+exec /usr/bin/startlxde-pi

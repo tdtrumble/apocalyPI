@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Preserve saved controls, then seed exact offline USB controller profiles."""
+import argparse
+import copy
+from pathlib import Path
+import sys
+from types import SimpleNamespace
+import xml.etree.ElementTree as ET
+
+runtime = Path('/opt/apocalypi')
+if not runtime.is_dir():
+    runtime = Path(__file__).resolve().parents[3] / 'opt/apocalypi'
+sys.path.insert(0, str(runtime))
+from controller_input import SDL2, guid_key, load_database, resolve, save_config
+
+
+def devices():
+    backend = SDL2()
+    try:
+        return [(d.get_name(), d.get_guid()) for d in backend.devices().values()]
+    finally:
+        backend.close()
+
+
+def configure(config, profile, detected, database=None, integrate=False):
+    defaults = ET.parse(profile).getroot()
+    database = load_database(profile.parent / 'gamecontrollerdb-usb.txt') if database is None else database
+    tree = ET.parse(config) if config.exists() else ET.ElementTree(ET.Element('inputList'))
+    changed = False
+    if not any(c.get('type') == 'keyboard' for c in tree.findall('inputConfig')):
+        tree.getroot().append(copy.deepcopy(defaults.find("inputConfig[@type='keyboard']")))
+        changed = True
+    for entry in defaults.findall("inputConfig[@type='joystick']"):
+        if not any(guid_key(c.get('deviceGUID', '')) == guid_key(entry.get('deviceGUID')) for c in tree.findall('inputConfig')):
+            tree.getroot().append(copy.deepcopy(entry))
+            changed = True
+    if changed:
+        config.parent.mkdir(parents=True, exist_ok=True)
+        if config.exists():
+            backup = config.with_name(config.name + '.before-controller-profiles')
+            if not backup.exists():
+                import shutil
+                shutil.copy2(config, backup)
+        staged = config.with_suffix('.cfg.new')
+        tree.write(staged, encoding='utf-8', xml_declaration=True)
+        staged.replace(config)
+    for name, guid in detected:
+        device = SimpleNamespace(get_guid=lambda g=guid: g, get_name=lambda n=name: n)
+        entry, source = resolve(device, tree.findall("inputConfig[@type='joystick']"), database)
+        if entry is None:
+            print('Controller needs button setup:', name, guid, flush=True)
+            continue
+        if entry.get('deviceGUID') != guid:
+            entry = copy.deepcopy(entry)
+            entry.set('deviceGUID', guid)
+            entry.set('deviceName', name)
+        if save_config(entry, config, integrate=integrate):
+            tree = ET.parse(config)
+            changed = True
+            print('Controller configured from', source + ':', name, guid, flush=True)
+    return changed
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--inspect', action='store_true')
+    args = parser.parse_args()
+    detected = devices()
+    print('Connected SDL2 gamepads:', detected)
+    if not args.inspect:
+        print('Input defaults updated:', configure(Path.home() / '.emulationstation/es_input.cfg',
+              Path('/usr/share/apocalypi/input-defaults.xml'), detected, integrate=True))

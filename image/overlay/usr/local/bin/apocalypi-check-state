@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Reject damaged essential frontend settings before selecting persistent state."""
+from pathlib import Path
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+
+def check(state):
+    settings = Path(state) / 'settings'
+    es = settings / 'emulationstation'
+    if ET.parse(es / 'es_systems.cfg').getroot().tag != 'systemList':
+        raise ValueError('Invalid EmulationStation systems configuration')
+    inputs = es / 'es_input.cfg'
+    if inputs.exists():
+        ET.parse(inputs)
+    options = es / 'es_settings.cfg'
+    text = re.sub(r'<\?xml[^>]*\?>', '', options.read_text())
+    ET.fromstring('<settings>' + text + '</settings>')
+    if not (settings / 'retropie/all/retroarch.cfg').read_text().strip():
+        raise ValueError('Empty RetroArch configuration')
+
+
+if __name__ == '__main__':
+    try:
+        check(sys.argv[1])
+    except (OSError, ValueError, ET.ParseError) as error:
+        print('Essential state unavailable: ' + str(error), file=sys.stderr)
+        raise SystemExit(1)

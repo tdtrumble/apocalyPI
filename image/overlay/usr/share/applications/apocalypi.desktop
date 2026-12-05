@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=apocalyPI Library
+Comment=Browse the entire offline catalog
+Exec=/usr/local/bin/apocalypi-desktop
+Icon=accessories-dictionary
+Terminal=false
+Categories=Education;Utility;
+StartupNotify=true

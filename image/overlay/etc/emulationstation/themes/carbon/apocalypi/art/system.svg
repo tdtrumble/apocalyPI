@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160">
+  <g fill="none" stroke="#eee9d8" stroke-width="6" stroke-linejoin="round">
+    <path d="M18 34Q48 20 78 36Q108 20 138 34V126Q108 112 78 128Q48 112 18 126Z"/>
+    <path d="M78 36V128M34 54L61 58M34 76L61 80M94 58L122 54M94 80L122 76"/>
+  </g>
+  <text x="164" y="94" font-family="DejaVu Sans,sans-serif" font-size="66" font-weight="bold" fill="#eee9d8">apocalyPI</text>
+  <text x="168" y="128" font-family="DejaVu Sans,sans-serif" font-size="22" letter-spacing="4" fill="#afc7bb">OFFLINE LIBRARY</text>
+</svg>

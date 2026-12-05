@@ -1,0 +1,6 @@
+#!/bin/bash
+# Keep a single display server through ES, games, library and desktop.
+# Starting/stopping X between launches can strand the Pi 1 KMS display.
+mkdir -p "$HOME/.local/state/apocalypi"
+exec startx /usr/local/bin/apocalypi-session-x -- :0 vt1 -keeptty -nolisten tcp \
+    >>"$HOME/.local/state/apocalypi/session.log" 2>&1

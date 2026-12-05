@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><title>apocalyPI operating booklet</title></head><body>
+<toc/>
+<h1>1. Introduction and pouch contents</h1>
+<p>When the internet goes away, knowledge does not have to disappear with it. apocalyPI is a pocket-sized offline reference computer designed to help you survive emergencies, maintain essential equipment, and rebuild when normal services are unavailable. It contains practical reference books, medical and repair guides, maps, educational material and literature, with support for classic video games. No internet connection or subscription is required to use the stored library.</p>
+<p>The device is built around a Raspberry Pi 1 Model B with a full-size SD card. It is not a phone, radio receiver or GPS receiver by itself. It needs electricity, a compatible screen and a way to control it.</p>
+<h2>Inside your pouch</h2>
+<p>apocalyPI computer, with its prepared SD card installed.</p>
+<p>USB-A to micro-USB power cord.</p>
+<p>USB gamepad for games and library navigation.</p>
+<p>Faraday cage pouch for storing the computer and reducing exposure to electromagnetic interference.</p>
+<h2>What you will need</h2>
+<p>A TV or monitor, with an HDMI cable or compatible composite video cable (yellow RCA plug).</p>
+<p>A source of regulated 5-volt USB power.</p>
+<p>Power for the screen itself.</p>
+<p>Optional: USB keyboard and mouse for desktop use. A powered USB hub may be needed for extra devices.</p>
+<h2>Protect your computer</h2>
+<p>Keep it dry and away from extreme heat. Store it unplugged in the closed Faraday pouch when not in use. Do not operate the computer inside a sealed pouch. Keep a backup of the SD card if possible.</p>
+<h2>How the Faraday pouch works</h2>
+<p>The booklet's upper-corner hole is for attachment to an existing external pouch loop or tab. Punch only the paper booklet. Do not pierce the Faraday pouch or run an attachment cord through its closure.</p>
+<p>The pouch's conductive shielding surrounds the computer and reduces electromagnetic energy reaching it by reflecting energy and carrying induced currents around the enclosure. Protection depends on the shielding forming a continuous enclosure, including at the opening.</p>
+<p>Shut down the computer and disconnect every cable before putting it entirely inside. Fold the included pouch's Velcro seal over twice, then press it firmly closed along its full length. Both folds must stay secured, with no gaps.</p>
+<p>There must be no holes, punctures, tears or damaged seams in the pouch. No wires or cables may run into or out of it, including power, USB or video cables. Openings can let electromagnetic energy in; a cable crossing the enclosure can carry it inside. Check the pouch and closure each time. The pouch is not a guarantee against an electromagnetic pulse, lightning, water or fire.</p>
+<h1>2. Connecting and using apocalyPI</h1>
+<h2>Getting started</h2>
+<p>1. Remove the computer from its protective pouch and check that the SD card is seated.</p>
+<p>2. Connect the TV or monitor to the HDMI port. For an older television with a yellow composite video input, use a compatible RCA video cable. Select the matching input on the screen.</p>
+<p>3. Plug the gamepad into a full-size USB port on the computer. Alternatively, connect a USB keyboard and mouse.</p>
+<p>4. Connect the small end of the supplied power cord to the micro-USB power port. Plug the large end into a suitable USB power source. The computer starts automatically.</p>
+<p>5. Wait for EmulationStation to appear. The original Pi is slow by modern standards; allow time for startup and opening large references.</p>
+<h2>Slow responses and the activity light</h2>
+<p>This is a low-powered computer. Startup, Wikipedia, maps and large documents can take time, and the screen may appear to hang while loading. Press a button once, then wait rather than repeatedly opening the same item.</p>
+<p>The green ACT light beside the red power light flashes during SD-card reads and writes. Irregular flashing usually means storage work is continuing; give the device time. It does not guarantee that an application is responding, and a quiet light can also be normal while the processor is busy. Repeating flash patterns during failed startup may indicate a boot error.</p>
+<p>The library shows elapsed loading time. Press B on the controller or Esc on a keyboard to cancel loading. Avoid unplugging power while the card is active; use orderly shutdown whenever possible.</p>
+<diagram kind="ports"/>
+<h2>Access the survival library</h2>
+<p>The supplied gamepad has a preset mapping and should work without a setup wizard. Connect it before startup. Saved custom mappings take priority. If you substitute a different model, configure that controller in EmulationStation and map Select as Hotkey Enable. A hotkey is a button you hold while pressing another button; Select alone still works normally in games. Hold Select and press Start to exit a game and return to EmulationStation. This combination is for games; in the library, Select alone closes the library.</p>
+<diagram kind="hotkey"/>
+<p>A USB keyboard and mouse remain usable alongside the gamepad. Default EmulationStation keyboard controls are arrow keys, Enter to open, Esc to go back and F1 for its menu. In games, the factory keyboard exit is Esc, with no hotkey modifier required; F1 opens the RetroArch menu. If you remap keyboard controls later, use your saved bindings.</p>
+<p>Choose apocalyPI Library in EmulationStation, then Open Library. Use the D-pad to move, A to open and B to go back. X switches to links or changes PDF zoom; L/R changes PDF pages. Y opens an on-screen search keyboard; Start confirms a search. Select closes the library. Keyboard controls are also shown on the library screen: arrows to move, Enter to open, Esc to return or cancel loading, Ctrl+F to search, Tab to change focus, Page Up/Page Down for PDF pages and plus/minus to zoom.</p>
+<h2>Follow links and open maps</h2>
+<p>In a text article or ZIM archive, X selects the visible article-links and illustrations list. Use the D-pad to choose an item and A to open it; B returns to the previous page. X switches back to reading text. X does not automatically open a map. For the LIB-004 terrain article, select its map illustration or full-resolution map link and press A. On a keyboard, Tab changes focus and Enter opens a selected link.</p>
+<p>In LIB-114 and other ZIM collections, Y opens archive search; type a topic with the on-screen keyboard and press Start to search. Press X to select the resulting article links, then D-pad and A to open one. The native reader displays text and collected links without running website scripts. Navit maps start inside the selected region; D-pad pans, L/R zooms, and Select returns to the library.</p>
+<h2>Screen size</h2>
+<p>Startup detects supported monitor modes. When the monitor does not provide a preferred usable mode, a screen selector appears. Choose Automatic or a listed resolution using D-pad and A, then confirm Keep within 15 seconds; otherwise the old mode is restored. The choice is remembered for that monitor. Use Screen in the library to change it later. EmulationStation adopts a changed resolution on its next startup.</p>
+<p>A monitor's native panel resolution can exceed what this Pi supports. If the whole picture is stretched, choose Original or Aspect in the monitor's own picture settings. A software resolution change cannot guarantee that the monitor will preserve proportions.</p>
+<h2>Use the desktop</h2>
+<p>Quit EmulationStation to reach the Raspberry Pi OS desktop. Open the apocalyPI shortcut to reach a simpler catalog designed for keyboard and mouse use. Select the desired reference to open its reader. The desktop is useful when you need to type a search or work with a detailed document.</p>
+<h2>User Files</h2>
+<p>Choose User Files in either library interface. Open a folder or supported document with A on the gamepad, Enter, or a double-click. B or Esc returns. Search filters the current folder only. Your books, maps, pictures and documents stay separate from the original library; they are not automatically indexed or categorized.</p>
+<p>On the desktop, open the User Files folder in your home folder to copy files from a USB drive using the file manager. Eject the USB drive before unplugging it. A keyboard, mouse and possibly a powered USB hub are additional equipment. Unsupported formats may need another application.</p>
+<p>Saves, save states and settings normally survive shutdown. If writable storage fails, the device uses temporary memory and shows a warning in User Files. Temporary files, new saves and settings disappear when power is removed. The original library remains protected; back up important user files separately.</p>
+<h2>Play classic games</h2>
+<p>From EmulationStation, choose Game Boy, Game Boy Color, NES, Game Gear or TurboGrafx-16, then select an installed game. Hold Select and press Start to leave a game with the included controller. On an unmodified keyboard setup, press Esc. Only systems with installed games appear. The project supplies no commercial ROMs. Conserve power for essential references.</p>
+<h2>Turn off safely</h2>
+<p>Close the library with Select or Close library. In EmulationStation, press Start, choose Quit, then Shutdown System and confirm. From the desktop, use its shutdown menu. Wait for shutdown to finish and SD activity to stop, then disconnect power. Never remove the SD card while powered.</p>
+<diagram kind="shutdown"/>
+<h2>If something goes wrong</h2>
+<p>No picture: check screen power, input selection and video cable.</p>
+<p>No startup or repeated restarts: try a fully charged power source and a short, reliable cord.</p>
+<p>Controller not responding: reconnect it or try a keyboard.</p>
+<p>Reference will not open: return to the catalog and try another source.</p>
+<h1>3. When disaster strikes</h1>
+<p>Respond to the actual danger first. A widespread disaster does not necessarily mean rescue or public services are gone forever. Follow reliable emergency instructions whenever available. Do not delay lifesaving actions to start the computer.</p>
+<h2>First minutes and hours</h2>
+<p>1. Get to safety. Leave fires, unstable buildings, floodwater and other immediate hazards. If a nuclear detonation occurs, get inside a substantial building, move to its basement or center, and stay inside unless authorities direct otherwise or the building is unsafe.</p>
+<p>2. Account for people. Check family and companions, call emergency services if possible, and give first aid within your abilities. Control serious bleeding with direct pressure.</p>
+<p>3. Find safe shelter. Protect everyone from dangerous heat, cold, rain, wind and smoke.</p>
+<p>4. Obtain safe drinking water. Use sealed supplies first. Do not assume clear water is safe. Boiling or disinfecting water does not remove chemical or radioactive contamination.</p>
+<p>5. Gather information. Use a battery radio or working communications, identify the hazard and decide whether remaining in place or evacuating is safer.</p>
+<h2>First days</h2>
+<p>Inventory water, food, medicines, batteries, fuel and tools. Prioritize essential needs and vulnerable people.</p>
+<p>Establish sanitation: safe waste disposal, handwashing and separation of waste from water and food.</p>
+<p>Eat perishable foods only while they remain safely stored; use shelf-stable supplies as needed.</p>
+<p>Find a reliable power source and preserve battery charge for essential tasks.</p>
+<p>Coordinate with trustworthy neighbors and local responders. Establish a meeting point and communication plan.</p>
+<h2>Weeks and beyond</h2>
+<p>Build sustainable sources of water, food, shelter and energy.</p>
+<p>Develop useful skills: gardening, maintenance, repair, first aid and communications.</p>
+<p>Share knowledge, organize work fairly, teach children and maintain community cooperation.</p>
+<p>Use the library to solve specific problems. Prefer current authoritative guidance to historical or unverified advice.</p>
+<p>Start with Survival and community, First aid and health, Water and sanitation, Shelter and practical crafts, and Knowledge and maps in the resource index. Keep critical instructions on paper too.</p>
+<h1>4. Power without the grid</h1>
+<p>The apocalyPI needs regulated 5-volt DC power through its micro-USB port. Look for a USB-A output marked 5V and rated for at least 1.2 amps (1.2A); 2A or more is preferable when accessories are connected. A higher current rating is fine, but higher voltage can destroy the computer. Never connect it directly to a car battery, wall outlet, bare solar panel or unregulated generator.</p>
+<p>The display needs its own compatible power source. A small low-power display is easier to run than a large television. Charge and test your equipment before an emergency.</p>
+<h2>Conventional USB charger</h2>
+<p>Connect a reputable regulated 5V USB wall charger rated for at least 1.2A, preferably 2A, to a working outlet. Use the supplied USB-A to micro-USB cord. The charger and all alternative power equipment below are additional equipment unless explicitly packed with your kit.</p>
+<diagram kind="wall"/>
+<h2>A. USB power bank</h2>
+<p>Plug the supplied cord into the power bank and the Pi. Turn on the bank if necessary. Recharge it whenever electricity becomes available. Some banks automatically shut off when a device draws too little power; test yours first.</p>
+<diagram kind="bank"/>
+<h2>B. Vehicle power</h2>
+<p>Use a 12V vehicle USB charging adapter in the vehicle accessory socket. Plug the supplied cord into the adapter. Avoid draining the starting battery. Never run a vehicle in a garage or enclosed space.</p>
+<diagram kind="vehicle"/>
+<h2>Vehicle battery with converter</h2>
+<p>Use a ready-made fused battery-to-USB adapter rated for the battery voltage and regulated 5V output. Follow its polarity and fuse instructions. Have a qualified person make battery connections: short circuits can cause fire or burns. A bare battery, clamp lead or voltage divider is not a safe USB power supply.</p>
+<diagram kind="battery"/>
+<h2>C. Portable solar charger</h2>
+<p>Use a solar charger with a regulated 5V USB output. Put the panel in direct sunlight. Prefer charging a USB power bank first, then running the Pi from the bank so passing clouds do not interrupt operation. Keep batteries and the Pi out of direct heat.</p>
+<diagram kind="solar"/>
+<h2>D. Larger solar panel and battery</h2>
+<p>Use a compatible solar charge controller and battery system, then a regulated 5V USB adapter designed for that battery voltage. Do not connect the panel or battery directly to the Pi. Follow the equipment instructions and use appropriate fuses.</p>
+<diagram kind="solar-battery"/>
+<h2>E. AA batteries</h2>
+<p>Use a battery holder or emergency charger specifically designed to provide regulated 5V USB output. Install the specified battery type and number, then plug in the supplied cord. Do not connect loose batteries straight to the Pi; ordinary AA battery packs do not necessarily supply a safe or stable voltage. Never mix old and new cells or battery types.</p>
+<diagram kind="aa"/>
+<h2>F. Portable power station or generator</h2>
+<p>If a portable power station has a regulated 5V USB output, connect the cord directly. Otherwise, use a normal USB wall charger plugged into its AC outlet. A fuel generator can also supply a compatible wall charger. Operate fuel generators outdoors at least 20 feet from doors, windows and vents, with exhaust directed away from buildings. Never connect a generator to house wiring without proper transfer equipment.</p>
+<diagram kind="generator"/>
+<h2>G. Hand-crank or pedal generator</h2>
+<p>Use a generator designed to charge USB power banks. Charge the bank, then plug the Pi into it. Direct cranking is unlikely to give steady power; small emergency radios may provide too little energy to run a computer.</p>
+<diagram kind="crank"/>
+<h2>H. Another working USB device</h2>
+<p>A powered computer, television or other device may have a USB port capable of supplying enough 5V power. Check its output rating first. Many older USB ports supply too little current; if the Pi restarts or behaves erratically, use another source.</p>
+<diagram kind="usb"/>
+<h2>Make your power last</h2>
+<p>Turn off the Pi and screen when not needed.</p>
+<p>Write down or print frequently used instructions.</p>
+<p>Use a small efficient display and avoid unnecessary USB accessories.</p>
+<p>Keep rechargeable batteries charged when possible. Never charge damaged or swollen batteries.</p>
+<p>Do not cut or splice the supplied cord unless you have the proper tools and know how to verify a regulated supply and polarity. Use a ready-made USB adapter whenever possible.</p>
+<p>If the power supply is unstable, stop using it. Repeated sudden power loss can damage the SD card filesystem.</p>
+<h1>5. Offline resource index</h1>
+<p>Find these catalog IDs and titles in the apocalyPI library. The generated index includes selected installed files only; large map and archive collections are described together. Different editions or file formats may share a title. Maps do not show live hazards or your location without extra compatible equipment.</p>
+<index/>
+</body></html>
